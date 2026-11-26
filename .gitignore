@@ -1,0 +1,16 @@
+.env
+.env.*
+.DS_Store
+.wrangler/
+node_modules/
+
+# 本地史料与处理目录。
+/qianlong/
+/wanli/*
+!/wanli/site/
+/wanli/site/build-local.mjs
+/wanli/site/examples/
+
+# 构建产物包含本地地图配置。
+/wanli/site/dist/
+/wanli/site/dist-sample/
