@@ -29,7 +29,11 @@ python3 -m http.server 8787 --bind 127.0.0.1 --directory wanli/site/dist
 
 打开 [http://127.0.0.1:8787/](http://127.0.0.1:8787/)。如果网页 Key 配置了安全密钥，构建前将 `AMAP_WEB_JS_SERVICE_HOST` 设为以 `/_AMapService` 结尾的代理地址。[高德 JS API 配置说明](https://lbs.amap.com/api/javascript-api-v2/guide/abc/jscode)
 
-Vercel 项目名为 `life-coordinates`，从仓库根目录构建，静态产物目录为 `wanli/site/dist`。所需环境变量为 `AMAP_WEB_JS_KEY`。[Vercel 构建配置](vercel.json)
+## 发布
+
+Vercel 的 `zero-tang/life-coordinates` 项目连接此 GitHub 仓库。推送到 `main` 会自动构建并更新生产站点。
+
+项目从仓库根目录构建，静态产物目录为 `wanli/site/dist`。构建需要在 Vercel 中配置 `AMAP_WEB_JS_KEY`。[Vercel 构建配置](vercel.json)
 
 ## 来源项目
 
