@@ -65,6 +65,26 @@ function validateData(data) {
       errors.push(label + '.sources 每个来源都需要 label');
     }
   });
+  if (data.featuredTrip) {
+    const journeys = data.trips || [];
+    const tripIds = new Set(journeys.map((trip) => trip.id));
+    const featuredIds = journeys.flatMap((trip) => trip.eventIds);
+    if (!tripIds.has(data.featuredTrip) || tripIds.size !== journeys.length) {
+      errors.push('出巡需要唯一标识和有效的首页行程');
+    }
+    if (featuredIds.length !== ids.size || new Set(featuredIds).size !== ids.size) {
+      errors.push('每条出巡史事必须归入一条行程');
+    }
+    for (const trip of journeys) {
+      if (!trip.group || !trip.overview || !trip.period || trip.eventIds.length < 2
+          || trip.eventIds.some((id) => !ids.has(id))) errors.push('出巡数据不完整：' + trip.id);
+    }
+    for (const event of data.events) {
+      if (!event.sources?.some((source) => source?.excerpt && source.url)) {
+        errors.push('出巡史事缺少原文和出处：' + event.id);
+      }
+    }
+  }
   return errors;
 }
 
@@ -76,9 +96,14 @@ function assertValid(data) {
 function renderSources(sources) {
   return sources.map((source) => {
     const label = escapeHtml(source.label);
-    return source.url
+    const link = source.url
       ? '<a href="' + escapeHtml(source.url) + '" target="_blank" rel="noreferrer">' + label + '</a>'
       : '<span>' + label + '</span>';
+    if (!source.excerpt && !source.note) return link;
+    return '<div class="evidence">' + link
+      + (source.note ? '<div class="source-note">' + escapeHtml(source.note) + '</div>' : '')
+      + (source.excerpt ? '<blockquote>' + escapeHtml(source.excerpt) + '</blockquote>' : '')
+      + '</div>';
   }).join('');
 }
 
@@ -99,7 +124,8 @@ function renderCard(event, index) {
       + '<h3>' + escapeHtml(event.title) + '</h3>'
       + (event.purpose ? '<span class="event-purpose">' + escapeHtml(event.purpose) + '</span>' : '')
       + (event.description !== event.title ? '<p>' + escapeHtml(event.description) + '</p>' : '')
-      + '<details><summary>史料来源</summary><div class="sources">' + renderSources(event.sources) + '</div></details>'
+      + (event.stay ? '<div class="event-stay">' + escapeHtml(event.stay) + '</div>' : '')
+      + '<details><summary>' + (event.sources.some((source) => source.excerpt) ? '查看原文与出处' : '史料来源') + '</summary><div class="sources">' + renderSources(event.sources) + '</div></details>'
       + (event.quote ? '<blockquote>' + escapeHtml(event.quote) + '</blockquote>' : '')
       + '<a class="amap-link" href="' + escapeHtml(amapUrl) + '" target="_blank" rel="noreferrer">在高德地图查看现代位置 ↗</a>'
       + '</article>';
@@ -122,6 +148,17 @@ function renderPortraitGallery(person, events) {
     + '</section>';
 }
 
+// 行程导读随所选出巡更新，并与地图共用同一份史事数据。
+function renderJourney(trip) {
+  const reading = trip.reading;
+  return '<p class="journey-period">' + escapeHtml(trip.period) + '</p>'
+    + '<p class="journey-overview">' + escapeHtml(trip.overview) + '</p>'
+    + (trip.sources?.length ? '<details><summary>行程史料</summary><div class="sources">'
+      + renderSources(trip.sources) + '</div></details>' : '')
+    + (reading ? '<details class="journey-reading"><summary>' + escapeHtml(reading.title) + '</summary><p>'
+      + escapeHtml(reading.body) + '</p><div class="sources">' + renderSources(reading.sources) + '</div></details>' : '');
+}
+
 function renderHtml(data) {
   const pageSize = 36;
   const runtimeData = structuredClone(data);
@@ -138,15 +175,23 @@ function renderHtml(data) {
   )).join('');
   const profile = data.profile;
   const trips = data.trips || [];
-  const tripFilter = trips.length ? '<label class="trip-picker">按行程<select id="tripFilter"><option value="">全部行程</option>'
-    + trips.map((trip) => '<option value="' + escapeHtml(trip.id) + '">' + escapeHtml(trip.year + ' · ' + trip.name) + '</option>').join('')
-    + '</select></label>' : '';
+  const featured = trips.find((trip) => trip.id === data.featuredTrip);
+  const eventsById = new Map(data.events.map((event) => [event.id, event]));
+  const initialEvents = featured ? featured.eventIds.map((id) => eventsById.get(id)) : data.events;
+  const option = (trip) => '<option value="' + escapeHtml(trip.id) + '"'
+    + (trip === featured ? ' selected' : '') + '>' + escapeHtml(trip.year + ' · ' + trip.name) + '</option>';
+  const tripOptions = featured
+    ? [...new Set(trips.map((trip) => trip.group))].map((group) => '<optgroup label="' + escapeHtml(group) + '">'
+      + trips.filter((trip) => trip.group === group).map(option).join('') + '</optgroup>').join('')
+    : '<option value="">全部行程</option>' + trips.map(option).join('');
+  const tripFilter = trips.length ? '<label class="trip-picker">' + (featured ? '选择出巡' : '按行程')
+    + '<select id="tripFilter">' + tripOptions + '</select></label>' : '';
   const unmapped = data.unmappedEvents || [];
   const unmappedList = unmapped.length ? '<details class="unmapped"><summary>暂未定位 · ' + unmapped.length + ' 条</summary>'
     + '<ul>' + unmapped.slice(0, pageSize).map((event) => '<li><strong>' + escapeHtml(event.title) + '</strong><span>'
       + escapeHtml([event.year, event.locationStatus].filter(Boolean).join(' · ')) + '</span><p>' + escapeHtml(event.description) + '</p><div class="sources">'
       + renderSources(event.sources) + '</div></li>').join('') + '</ul>'
-    + '<a href="./unlocated.json">完整记录数据</a></details>' : '';
+    + '<a href="' + (profile === 'qianlong' ? '/qianlong/' : './') + 'unlocated.json">完整记录数据</a></details>' : '';
 
   return `<!doctype html>
 <html lang="zh-CN">
@@ -201,11 +246,21 @@ function renderHtml(data) {
     .trip-picker{display:flex;align-items:center;gap:12px;margin-top:12px;font-size:12px}.trip-picker select,.load-more{font:inherit;border:1px solid currentColor;border-radius:3px;background:transparent;color:inherit;padding:7px 10px}.trip-picker select{min-width:0;max-width:80%}.trip-picker option{color:#2a241e;background:#faf7f0}.load-more{display:block;margin:12px auto;cursor:pointer}.load-more[hidden]{display:none}.timeline-card blockquote{margin:10px 0 0;padding-left:9px;border-left:2px solid #a66f46;font-size:12px;line-height:1.6;overflow-wrap:anywhere}
     .event-purpose{display:inline-block;border:1px solid currentColor;border-radius:3px;padding:2px 6px;font-size:11px}.unmapped{margin:18px 0;font-size:12px}.unmapped summary{cursor:pointer}.unmapped ul{list-style:none;padding:0}.unmapped li{padding:12px 0;border-bottom:1px solid var(--line)}.unmapped li span{display:block;margin-top:3px}.unmapped p{margin:5px 0}.unmapped>a{color:inherit}
     @media(max-width:560px){.map-stage header .person-nav{gap:8px}.map-stage .map-status{top:120px}}
+    .journey-intro{border-bottom:1px solid rgba(185,133,52,.35);padding:2px 2px 17px;font-size:13px;line-height:1.75}
+    .journey-intro p{margin:0 0 9px}.journey-period{font-weight:700}.journey-intro summary{cursor:pointer;font-size:12px}
+    .journey-reading{margin-top:9px;border-left:2px solid var(--museum-gold);padding-left:11px}
+    .journey-reading summary{font-weight:700}.journey-reading p{margin-top:6px}
+    .journey-intro .evidence blockquote{margin:4px 0 8px;padding-left:9px;border-left:1px solid var(--museum-gold)}
+    .event-stay{margin-top:9px;font-size:12px;line-height:1.65}.source-note{margin-top:3px;font-size:12px;line-height:1.65}
+    .timeline-card .evidence+.evidence{margin-top:7px}.timeline-card .evidence blockquote{margin-top:4px}
+    .journey-link{display:inline-block;margin-top:11px;color:inherit;font-size:12px;text-underline-offset:3px}
+    [data-journeys] .play-panel .now-year{font-size:14px}
+    @media(max-width:900px){[data-journeys] .map-stage{height:52vh;min-height:350px}}
     @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
   </style>
 </head>
 <body>
-  <main class="shell" data-theme="light">
+  <main class="shell" data-theme="light"${featured ? ' data-journeys' : ''}>
     <section class="map-stage" data-map-theme="light" aria-label="${escapeHtml(data.person.name)}足迹地图">
       <header>
         <div>${profile ? '<nav class="person-nav" aria-label="人物切换"><a href="/">人生经纬</a><a href="/wanli/"' + (profile === 'wanli' ? ' aria-current="page"' : '') + '>万历</a><a href="/qianlong/"' + (profile === 'qianlong' ? ' aria-current="page"' : '') + '>乾隆</a></nav>' : '<div class="eyebrow">LifeTrace · 人生经纬</div>'}<h1 class="title">${escapeHtml(data.person.title || data.person.name)}</h1><p class="subtitle">${escapeHtml(data.person.name)} ${escapeHtml(data.person.courtesyName ? '· 字' + data.person.courtesyName : '')} ${escapeHtml(data.person.years || '')}</p></div>
@@ -214,12 +269,18 @@ function renderHtml(data) {
       <div id="amapMap" role="application" aria-label="真实高德地图上的人生足迹"></div>
       <div class="map-vignette"></div>
       <div class="map-status" id="mapStatus">正在加载高德 JS API 2.0…</div>
-      <div class="stats"><div class="stat"><strong>${data.events.length}</strong><span>人生事件</span></div><div class="stat"><strong>${locations}</strong><span>地点节点</span></div><div class="stat"><strong>${phases.length}</strong><span>人生阶段</span></div></div>
-      <div class="play-panel"><div class="play-actions"><button class="play" id="playButton">▶ 播放足迹</button><button class="reset" id="resetButton" type="button" aria-label="重置人生足迹播放">↺ 重置</button><select class="speed" id="speed" aria-label="播放速度"><option value="0.65">0.6×</option><option value="1" selected>1×</option><option value="1.8">1.8×</option></select><span class="now-year" id="nowYear">${escapeHtml(data.events[0].year)}</span></div><div class="progress-line"><div class="route-progress" id="routeProgress" role="progressbar" aria-label="人生足迹播放进度" aria-valuemin="1" aria-valuemax="${data.events.length}" aria-valuenow="1"><i id="progressFill" style="width:${100 / data.events.length}%"></i></div><span id="progressText">1 / ${data.events.length}</span></div></div>
+      ${featured ? '' : '<div class="stats"><div class="stat"><strong>' + data.events.length + '</strong><span>人生事件</span></div><div class="stat"><strong>' + locations + '</strong><span>地点节点</span></div><div class="stat"><strong>' + phases.length + '</strong><span>人生阶段</span></div></div>'}
+      <div class="play-panel"><div class="play-actions"><button class="play" id="playButton">${featured ? '▶ 播放行程' : '▶ 播放足迹'}</button><button class="reset" id="resetButton" type="button" aria-label="重置播放">↺ 重置</button><select class="speed" id="speed" aria-label="播放速度"><option value="0.65">0.6×</option><option value="1" selected>1×</option><option value="1.8">1.8×</option></select><span class="now-year" id="nowYear">${escapeHtml(initialEvents[0].year)}</span></div><div class="progress-line"><div class="route-progress" id="routeProgress" role="progressbar" aria-label="播放进度" aria-valuemin="1" aria-valuemax="${initialEvents.length}" aria-valuenow="1"><i id="progressFill" style="width:${100 / initialEvents.length}%"></i></div><span id="progressText">1 / ${initialEvents.length}</span></div></div>
     </section>
     <aside>
-      <div class="side-head"><h2>足迹记录</h2><p class="summary">${escapeHtml(data.person.summary)}${profile ? ' <a href="./routes.json">跨城行程数据</a>' : ''}${data.coverage ? ' · <a href="./coverage.json">史料覆盖清单</a>' : ''}</p><div class="filters" aria-label="按阶段筛选">${filters}</div>${tripFilter}</div>
-      <div class="timeline">${renderPortraitGallery(data.person, data.events)}<div class="timeline-heading"><span>足迹时间线</span><b id="visibleCount" aria-live="polite">${data.events.length} 条记录</b></div><div id="timelineCards">${data.events.slice(0, pageSize).map(renderCard).join('')}</div><button class="load-more" id="loadMore" type="button"${data.events.length <= pageSize ? ' hidden' : ''}>显示更多足迹</button>${unmappedList}</div>
+      <div class="side-head">${featured
+        ? '<h2>乾隆出巡</h2>' + tripFilter + '<a class="journey-link" href="/qianlong/footprints/">浏览全部足迹</a>'
+        : '<h2>足迹记录</h2><p class="summary">' + escapeHtml(data.person.summary)
+          + (profile ? ' <a href="' + (profile === 'qianlong' ? '/qianlong/' : './') + 'routes.json">跨城行程数据</a>' : '')
+          + (data.coverage ? ' · <a href="/qianlong/coverage.json">史料覆盖清单</a>' : '')
+          + (profile === 'qianlong' ? ' · <a href="/qianlong/">查看乾隆出巡</a>' : '')
+          + '</p><div class="filters" aria-label="按阶段筛选">' + filters + '</div>' + tripFilter}</div>
+      <div class="timeline">${renderPortraitGallery(data.person, data.events)}${featured ? '<section class="journey-intro" id="journeyIntro" aria-label="行程导读">' + renderJourney(featured) + '</section>' : ''}<div class="timeline-heading"><span>${featured ? '沿途史事' : '足迹时间线'}</span><b id="visibleCount" aria-live="polite">${initialEvents.length} 条${featured ? '史事' : '记录'}</b></div><div id="timelineCards">${initialEvents.slice(0, pageSize).map(renderCard).join('')}</div><button class="load-more" id="loadMore" type="button"${initialEvents.length <= pageSize ? ' hidden' : ''}>显示更多足迹</button>${unmappedList}</div>
       <div class="footnote"><a href="https://github.com/ZeroTang05/imperial-life-traces" rel="noreferrer">开源项目</a> · <a href="/LICENSE">MIT 许可证</a></div>
     </aside>
   </main>
@@ -232,6 +293,7 @@ function renderHtml(data) {
     ${escapeHtml.toString()}
     ${renderSources.toString()}
     ${renderCard.toString()}
+    ${renderJourney.toString()}
     const CONFIG=window.__LIFETRACE_AMAP_CONFIG__;
     const shell=document.querySelector('.shell');
     const mapElement=document.getElementById('amapMap');
@@ -254,13 +316,14 @@ function renderHtml(data) {
     const timelineCards=document.getElementById('timelineCards');
     const loadMore=document.getElementById('loadMore');
     const tripFilter=document.getElementById('tripFilter');
+    const journeyIntro=document.getElementById('journeyIntro');
     const filterButtons = [...document.querySelectorAll('.filter')];
     const allIndexes = DATA.events.map((_, index) => index);
     const indexesById = new Map(DATA.events.map((event, index) => [event.id, index]));
     const tripIndexes = new Map((DATA.trips || []).map((trip) => [trip.id, trip.eventIds.map((id) => indexesById.get(id))]));
     const coordinateKeys = DATA.events.map((event) => event.coordinates.join(','));
-    let visibleIndexes = allIndexes;
-    let map,infoWindow,route,current=0,playing=false,timer=null,theme=readStoredTheme(),galleryIndex=0,galleryFrame=null,galleryLoopTimer=null;
+    let visibleIndexes = DATA.featuredTrip ? tripIndexes.get(DATA.featuredTrip) : allIndexes;
+    let map,infoWindow,route,current=visibleIndexes[0],playing=false,timer=null,theme=readStoredTheme(),galleryIndex=0,galleryFrame=null,galleryLoopTimer=null;
     const markers = new Map();
 
     function readStoredTheme(){try{const stored=localStorage.getItem('life-trace-map-theme');return stored==='dark'||stored==='light'?stored:'light'}catch{return 'light'}}
@@ -299,7 +362,9 @@ function renderHtml(data) {
         marker.getContent().classList.toggle('active', index === current);
         marker.setzIndex(index === current ? 10000 : 100 + index);
       });
-      const path = visibleIndexes.slice(0, visibleIndexes.indexOf(current) + 1)
+      // 出巡页始终画出本次出巡的史事顺序，播放时移动选中地图点。
+      const routeIndexes = journeyIntro ? visibleIndexes : visibleIndexes.slice(0, visibleIndexes.indexOf(current) + 1);
+      const path = routeIndexes
         .filter((index, position, indexes) => position === 0 || coordinateKeys[index] !== coordinateKeys[indexes[position - 1]])
         .map((index) => DATA.events[index].coordinates);
       if (path.length > 1) {
@@ -320,7 +385,10 @@ function renderHtml(data) {
     }
     function fitVisible() {
       if (!map || !markers.size) return;
-      const padding = innerWidth <= 560 ? [100, 28, 128, 28] : [118, 78, 135, 78];
+      // 出巡页为标题和播放栏预留纵向空间。高德按上、下、左、右接收留白。
+      const padding = journeyIntro
+        ? (innerWidth <= 560 ? [124, 157, 28, 44] : [152, 158, 68, 68])
+        : (innerWidth <= 560 ? [100, 28, 128, 28] : [118, 78, 135, 78]);
       const points = new Set(visibleIndexes.map((index) => coordinateKeys[index]));
       map.setFitView([...points].map((key) => markers.get(key)), true, padding, 13);
     }
@@ -357,12 +425,13 @@ function renderHtml(data) {
       syncMapState(focus);
       if (scroll && innerWidth > 900) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
-    function stop(){playing=false;clearTimeout(timer);playButton.textContent='▶ 播放足迹'}
+    function stop(){playing=false;clearTimeout(timer);playButton.textContent=journeyIntro?'▶ 播放行程':'▶ 播放足迹'}
     function selectFilter(phase, trip = '') {
       stop();
       visibleIndexes = trip ? tripIndexes.get(trip) : phase === '全部阶段' ? allIndexes
         : allIndexes.filter((index) => DATA.events[index].phase === phase);
       if (tripFilter) tripFilter.value = trip;
+      if (journeyIntro) journeyIntro.innerHTML = renderJourney(DATA.trips.find((item) => item.id === trip));
       filterButtons.forEach((button) => {
         const selected = !trip && button.dataset.phase === phase;
         button.classList.toggle('active', selected);
@@ -370,9 +439,10 @@ function renderHtml(data) {
       });
       timelineCards.replaceChildren();
       appendCards(pageSize);
-      visibleCount.textContent = visibleIndexes.length + ' 条记录';
+      visibleCount.textContent = visibleIndexes.length + (journeyIntro ? ' 条史事' : ' 条记录');
       if (infoWindow) infoWindow.close();
-      activate(visibleIndexes[0], true, false);
+      activate(visibleIndexes[0], !journeyIntro, false);
+      if (journeyIntro) timelineCards.closest('aside').scrollTop = 0;
       fitVisible();
     }
     function step() {
@@ -389,7 +459,7 @@ function renderHtml(data) {
     async function initAmap(){
       try{
         const AMap=await loadAmap();
-        map=new AMap.Map('amapMap',{center:DATA.events[0].coordinates,zoom:10,zooms:[3,18],mapStyle:mapStyleForTheme(theme),viewMode:'2D',resizeEnable:true});
+        map=new AMap.Map('amapMap',{center:DATA.events[current].coordinates,zoom:10,zooms:[3,18],mapStyle:mapStyleForTheme(theme),viewMode:'2D',resizeEnable:true});
         window.__LIFETRACE_MAP__=map;
         map.on('complete',()=>{mapElement.dataset.amapReady='true';window.__LIFETRACE_AMAP_READY__=true;setStatus('高德 JS API 2.0 已连接 · 可缩放拖动','ready')});
         infoWindow=new AMap.InfoWindow({offset:new AMap.Pixel(0,-18),closeWhenClickMap:true});
@@ -403,8 +473,8 @@ function renderHtml(data) {
         });
         map.addControl(new AMap.Scale());
         map.addControl(new AMap.ToolBar({position:{right:'20px',bottom:'145px'}}));
+        activate(current,false,false);
         fitVisible();
-        activate(visibleIndexes[0],false,false);
         showGallerySlide(0,false);
       }catch(error){mapElement.dataset.amapReady='false';window.__LIFETRACE_AMAP_READY__=false;setStatus(error.message,'error')}
     }
@@ -414,7 +484,10 @@ function renderHtml(data) {
       if(card&&!event.target.closest('a,summary'))activate(indexesById.get(card.dataset.eventId),false,true);
     });
     loadMore.addEventListener('click',()=>appendCards(timelineCards.children.length + pageSize));
-    tripFilter?.addEventListener('change',()=>selectFilter('全部阶段',tripFilter.value));
+    tripFilter?.addEventListener('change',()=>{
+      selectFilter('全部阶段',tripFilter.value);
+      if (journeyIntro) history.replaceState(null, '', '#' + tripFilter.value);
+    });
     themeButtons.forEach((button)=>button.addEventListener('click',()=>applyTheme(button.dataset.mapThemeOption)));
     playButton.addEventListener('click', () => {
       if (playing) {
@@ -427,7 +500,7 @@ function renderHtml(data) {
       playButton.textContent = 'Ⅱ 暂停';
       step();
     });
-    resetButton.addEventListener('click', () => selectFilter('全部阶段'));
+    resetButton.addEventListener('click', () => selectFilter('全部阶段', journeyIntro ? tripFilter.value : ''));
     document.querySelectorAll('[data-gallery-direction]').forEach((button)=>button.addEventListener('click',()=>showGallerySlide(galleryIndex+Number(button.dataset.galleryDirection),true)));
     if(portraitTrack)portraitTrack.addEventListener('scroll',()=>{cancelAnimationFrame(galleryFrame);clearTimeout(galleryLoopTimer);galleryFrame=requestAnimationFrame(()=>{const physicalIndex=Math.round(portraitTrack.scrollLeft/Math.max(1,portraitTrack.clientWidth));const index=physicalIndex===0?gallerySlides.length-1:physicalIndex===gallerySlides.length+1?0:physicalIndex-1;if(index>=0&&index<gallerySlides.length)updateGalleryMeta(index)});galleryLoopTimer=setTimeout(normalizeGalleryLoop,160)});
     filterButtons.forEach((button) => {
@@ -437,6 +510,15 @@ function renderHtml(data) {
     setupGalleryLoop();
     showGallerySlide(0,false);
     applyTheme(theme,false);
+    if (journeyIntro) {
+      // 分享地址直接打开对应行程，没有有效标识时显示首页行程。
+      const selectFromHash = () => {
+        const id = location.hash.slice(1);
+        selectFilter('全部阶段', tripIndexes.has(id) ? id : DATA.featuredTrip);
+      };
+      if (location.hash) selectFromHash();
+      window.addEventListener('hashchange', selectFromHash);
+    }
     initAmap();
   </script>
 </body>

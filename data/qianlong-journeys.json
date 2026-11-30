@@ -1,0 +1,4720 @@
+{
+  "profile": "qianlong",
+  "person": {
+    "name": "爱新觉罗·弘历",
+    "title": "乾隆出巡地图",
+    "years": "1711—1799"
+  },
+  "coordinateSystem": "GCJ-02",
+  "featuredTrip": "south-1751",
+  "trips": [
+    {
+      "id": "south-1751",
+      "year": 1751,
+      "name": "第一次南巡",
+      "group": "南巡",
+      "period": "乾隆十六年正月十三日至五月初四（农历）",
+      "overview": "乾隆奉皇太后从北京南下。渡黄河时察看堤防，进苏州后接见准噶尔使臣，过钱塘江到绍兴祭禹。北返时，他在江宁祭明孝陵并陪皇太后看织造机房。",
+      "sources": [
+        {
+          "label": "《钦定南巡盛典》卷首下 · 六次程途",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首下"
+        },
+        {
+          "label": "国立故宫博物院 · 《御驾南巡　规划河工》",
+          "url": "https://theme.npm.edu.tw/Academic/ChineseArtDownload.ashx?bid=3362&eid=0",
+          "note": "附表并列《南巡纪程图》和《乾隆朝起居注册》的营站，记载二月二十一、二十二日驻苏州府行宫。"
+        },
+        {
+          "label": "中国国家博物馆 · 徐扬《乾隆南巡图》",
+          "url": "https://www.chnmuseum.cn/Portals/0/web/zt/digitalexhi/",
+          "note": "徐扬在首次南巡时于苏州呈献画册。现存图卷是他后来奉命绘制的。"
+        }
+      ],
+      "eventIds": [
+        "south-1751-3c4a39d3623608b5",
+        "south-1751-69bd749f4b2987fe",
+        "south-1751-d58011055aed5fce",
+        "south-1751-01ea57f60b07a3be",
+        "south-1751-f49a2fd55fa19857",
+        "south-1751-7edc02c6140ba6a3",
+        "south-1751-d599d506de10e993",
+        "south-1751-d8f21877f5856184",
+        "south-1751-d89cd0e13e392026",
+        "south-1751-69a17153f23b9112"
+      ]
+    },
+    {
+      "id": "south-1757",
+      "year": 1757,
+      "name": "第二次南巡",
+      "group": "南巡",
+      "period": "乾隆二十二年正月至四月（农历）",
+      "overview": "乾隆再次奉皇太后赴江南。他去程渡黄河察看控水设施，抵浙江后检阅水师，北返时从徐州一路查到韩庄闸。",
+      "sources": [
+        {
+          "label": "《钦定南巡盛典》卷首下 · 六次程途",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首下"
+        },
+        {
+          "label": "御制《南巡记》 · 河工与海塘",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        }
+      ],
+      "eventIds": [
+        "south-1757-cabf547d9d11ed0b",
+        "south-1757-b0059c2a51845338",
+        "south-1757-87070946765896e7",
+        "south-1757-e1ca7810f2161513",
+        "south-1757-92a2d299e800ef14",
+        "south-1757-def02569b1435346"
+      ]
+    },
+    {
+      "id": "south-1762",
+      "year": 1762,
+      "name": "第三次南巡",
+      "group": "南巡",
+      "period": "乾隆二十七年正月至五月（农历）",
+      "overview": "这一趟在清口、海宁和徐州留下了可以追踪的治水决定。乾隆现场看过水势后，分别给洪泽湖出水、海塘石坝和徐州分洪规定做法。",
+      "sources": [
+        {
+          "label": "《钦定南巡盛典》卷首下 · 六次程途",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首下"
+        },
+        {
+          "label": "御制《南巡记》 · 河工与海塘",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        }
+      ],
+      "eventIds": [
+        "south-1762-3f2de12458f9ce14",
+        "south-1762-b13c6ac4b18cb5e4",
+        "south-1762-cd27e0b92f2544e4",
+        "south-1762-fe4c82e0ffb38314",
+        "south-1762-230d2becfaad3cb9",
+        "south-1762-9bf6e949bcd17b04",
+        "south-1762-63470808f1ac5c92"
+      ]
+    },
+    {
+      "id": "south-1765",
+      "year": 1765,
+      "name": "第四次南巡",
+      "group": "南巡",
+      "period": "乾隆三十年正月至四月（农历）",
+      "overview": "这一趟先看清口的水工，再在镇江和杭州阅兵。入浙江后，乾隆先到海宁看堤塘，再进杭州省城。离杭州前，他命人在水路护送剪发的继后先回京。",
+      "sources": [
+        {
+          "label": "《钦定南巡盛典》卷首下 · 六次程途",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首下"
+        },
+        {
+          "label": "御制《南巡记》 · 河工与海塘",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        },
+        {
+          "label": "《上谕档》 · 故宫博物院论文转引",
+          "url": "https://www.dpm.org.cn/Uploads/pdf/2193/T00023_00.pdf",
+          "note": "文中转录闰二月十八日派福隆安随护皇后由水路先行回京的上谕。"
+        }
+      ],
+      "eventIds": [
+        "south-1765-4ebf5608ff095009",
+        "south-1765-b21678389f4d1628",
+        "south-1765-0a7649e5723424a7",
+        "south-1765-2d3cd53c419bac41",
+        "south-1765-2596501097defd52",
+        "south-1765-dfeeae53695e6028",
+        "south-1765-7dd4340c95bde991"
+      ],
+      "reading": {
+        "title": "传说与史料｜乾隆夜里微服登岸？",
+        "body": "通俗小说写乾隆深夜换装登岸，继后劝阻后被遣回。故宫博物院研究者把小说的地点和次序与档案对读，指出它把江宁和杭州的先后写颠倒了。清宫《上谕档》能核实的是闰二月十八日命福隆安护送继后从杭州先回京。后来乾隆的上谕提到继后在杭州的举动，留下了皇帝一方的说法。小说中的夜游和争执细节缺少同时代史料印证。",
+        "sources": [
+          {
+            "label": "故宫博物院 · 《乾隆皇帝曾微服出行吗》",
+            "url": "https://www.dpm.org.cn/research_talk/248000.html"
+          },
+          {
+            "label": "《上谕档》 · 故宫博物院论文转引",
+            "url": "https://www.dpm.org.cn/Uploads/pdf/2193/T00023_00.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "south-1780",
+      "year": 1780,
+      "name": "第五次南巡",
+      "group": "南巡",
+      "period": "乾隆四十五年正月至五月（农历）",
+      "overview": "距离上次南巡已经十五年。乾隆重查淮安水工和浙江海塘，见海宁部分石塘裂损，要求修补险段并勘估把合适的柴塘改建成石塘。",
+      "sources": [
+        {
+          "label": "《钦定南巡盛典》卷首下 · 六次程途",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首下"
+        },
+        {
+          "label": "御制《南巡记》 · 河工与海塘",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        }
+      ],
+      "eventIds": [
+        "south-1780-0df939edfc52aae6",
+        "south-1780-0a263f097f2c4a7b",
+        "south-1780-8f600cff251aa4f3",
+        "south-1780-bf5b18c0d720f403",
+        "south-1780-4f72004bb04d42a8"
+      ]
+    },
+    {
+      "id": "south-1784",
+      "year": 1784,
+      "name": "第六次南巡",
+      "group": "南巡",
+      "period": "乾隆四十九年正月至四月（农历）",
+      "overview": "乾隆最后一次南巡，复查此前兴建的河工、海塘，并决定沿老盐仓已建石塘继续向西接筑。在这次巡途中，他写下《南巡记》，回顾历次南巡的治水决定。",
+      "sources": [
+        {
+          "label": "《钦定南巡盛典》卷首下 · 六次程途",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首下"
+        },
+        {
+          "label": "御制《南巡记》 · 河工与海塘",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        },
+        {
+          "label": "《钦定南巡盛典》卷三十 · 第六次南巡上谕",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷030"
+        }
+      ],
+      "eventIds": [
+        "south-1784-56a2a6e1fa643aa7",
+        "south-1784-399ceff8985b621a",
+        "south-1784-6b6fcfc5c1a4c0ca",
+        "south-1784-45fba011b6d20e1d",
+        "south-1784-dcc11c3eae66bd71",
+        "south-1784-56fcdd387ded5201"
+      ]
+    },
+    {
+      "id": "east-1743",
+      "year": 1743,
+      "name": "第一次盛京东巡",
+      "group": "盛京东巡",
+      "period": "乾隆八年七月至十月（农历）",
+      "overview": "乾隆奉皇太后从热河向东，经木兰行围，再到兴京和盛京祭祖。祭礼告成后，他在盛京宫殿受贺、设宴，再由山海关方向回京。",
+      "sources": [
+        {
+          "label": "沈阳故宫博物院 · 清帝东巡",
+          "url": "https://www.sypm.org.cn/shjy_4/7.html"
+        },
+        {
+          "label": "故宫博物院 · 《乾隆第一次东巡盛京驻跸处考》",
+          "url": "https://www.dpm.org.cn/court/talk/205557.html"
+        }
+      ],
+      "eventIds": [
+        "east-1743-5436f9d758c5e8ed",
+        "east-1743-8d8c7b8742306cd8",
+        "east-1743-5b677b553097095d",
+        "east-1743-4e7a2b2297c01ec5",
+        "east-1743-54d2237072d3d350",
+        "east-1743-212b0bf34120017a",
+        "east-1743-ff0b4216c0098227"
+      ]
+    },
+    {
+      "id": "east-1754",
+      "year": 1754,
+      "name": "第二次盛京东巡",
+      "group": "盛京东巡",
+      "period": "乾隆十九年五月至十月（农历）",
+      "overview": "乾隆五月奉皇太后自京师赴热河，七月从避暑山庄东行。九月在兴京和盛京完成祖陵祭礼，之后在清宁宫祭神，取山海关方向回京。",
+      "sources": [
+        {
+          "label": "沈阳故宫博物院 · 清帝东巡",
+          "url": "https://www.sypm.org.cn/shjy_4/7.html"
+        }
+      ],
+      "eventIds": [
+        "east-1754-dbea90098c684eea",
+        "east-1754-4292e58d09d5408f",
+        "east-1754-440bb151e42aa3e6",
+        "east-1754-5b4206e5851a8daa",
+        "east-1754-395d60bba728f2d1"
+      ]
+    },
+    {
+      "id": "east-1778",
+      "year": 1778,
+      "name": "第三次盛京东巡",
+      "group": "盛京东巡",
+      "period": "乾隆四十三年七月启程，九月自盛京回銮（农历）",
+      "overview": "乾隆出山海关，经过广宁祭北镇，再赴清室三陵。在盛京，他接受官员和朝鲜使臣行礼，分别检阅盛京、吉林官员的射艺。",
+      "sources": [
+        {
+          "label": "沈阳故宫博物院 · 清帝东巡",
+          "url": "https://www.sypm.org.cn/shjy_4/7.html"
+        }
+      ],
+      "eventIds": [
+        "east-1778-9742dda3d73c5a08",
+        "east-1778-edfc253efc904e53",
+        "east-1778-62f304e2e828c12e",
+        "east-1778-a9fe10aa86154dec",
+        "east-1778-1b15131808127a36"
+      ]
+    },
+    {
+      "id": "east-1783",
+      "year": 1783,
+      "name": "第四次盛京东巡",
+      "group": "盛京东巡",
+      "period": "乾隆四十八年八月至十月（农历）",
+      "overview": "乾隆最后一次东巡从热河出发，途中由蒙古王公接驾，继而祭拜三陵。在盛京太庙，他检阅历代玉册玉宝，临行前设宴款待官员、蒙古王公和朝鲜使臣。",
+      "sources": [
+        {
+          "label": "沈阳故宫博物院 · 清帝东巡",
+          "url": "https://www.sypm.org.cn/shjy_4/7.html"
+        }
+      ],
+      "eventIds": [
+        "east-1783-760083d651f2ab69",
+        "east-1783-11119bad91fdb903",
+        "east-1783-029917727691b93a",
+        "east-1783-a58d9fd59ecfeff9",
+        "east-1783-12831443d80d579a"
+      ]
+    },
+    {
+      "id": "mulan-1741",
+      "year": 1741,
+      "name": "第一次木兰秋狝",
+      "group": "北巡与木兰",
+      "period": "乾隆六年七月至九月（农历）",
+      "overview": "乾隆奉皇太后出京，在古北口检阅驻军，随后在木兰同八旗和蒙古官兵行围。实录还留下了他如何处理沿途庄稼受损、怎样评判各部骑射的上谕。",
+      "sources": [
+        {
+          "label": "国立故宫博物院 · 《故宫学术季刊》",
+          "url": "https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4755",
+          "note": "乾隆六年首次秋猎及其后赴热河、木兰的记载。"
+        },
+        {
+          "label": "故宫博物院 · 乾隆皇帝年表",
+          "url": "https://www.dpm.org.cn/court/lineage/226263.html"
+        }
+      ],
+      "eventIds": [
+        "mulan-1741-2b8fa3e30cc45227",
+        "mulan-1741-e1eb36a0802d3b8a",
+        "mulan-1741-b246375eaaf23544",
+        "mulan-1741-b5ff30592f610978",
+        "mulan-1741-c9e7e59c8c5fed8e"
+      ]
+    },
+    {
+      "id": "rehe-1780",
+      "year": 1780,
+      "name": "热河七旬万寿",
+      "group": "北巡与木兰",
+      "period": "乾隆四十五年五月至八月（农历）",
+      "overview": "南巡回京后，乾隆于五月另赴热河。六世班禅从日喀则远道来觐，皇帝在山庄召见、赐宴，并在承德举办七旬寿典。",
+      "sources": [
+        {
+          "label": "故宫博物院 · 六世班禅唐卡",
+          "url": "https://www.dpm.org.cn/collection/religion/230988.html",
+          "note": "画背题记记载了班禅来觐和乾隆命画院绘像的时间。"
+        },
+        {
+          "label": "故宫博物院 · 银鎏金六世班禅像",
+          "url": "https://www.dpm.org.cn/collection/religion/234217.html",
+          "note": "乾隆为班禅来觐在承德营建须弥福寿庙，供班禅下榻。"
+        }
+      ],
+      "eventIds": [
+        "rehe-1780-4d99916c663c2c51",
+        "rehe-1780-8b7a43c18e56ebc4",
+        "rehe-1780-aaac60299159517b",
+        "rehe-1780-784f887f89ae5e78",
+        "rehe-1780-b06cebba742127e3"
+      ]
+    },
+    {
+      "id": "rehe-1793",
+      "year": 1793,
+      "name": "热河会见马戛尔尼",
+      "group": "北巡与木兰",
+      "period": "乾隆五十八年五月至八月（农历）",
+      "overview": "乾隆五月赴热河，八月在避暑山庄接见马戛尔尼带领的英国使团。使团呈递乔治三世国书，乾隆赐宴并回赠礼物。",
+      "sources": [
+        {
+          "label": "故宫博物院 · 马戛尔尼",
+          "url": "https://www.dpm.org.cn/lemmas/245204.html"
+        },
+        {
+          "label": "故宫博物院 · 《论清代有关乾隆朝英使觐见礼的记述变化》",
+          "url": "https://www.dpm.org.cn/journal/246757.html"
+        },
+        {
+          "label": "英国图书馆 · 马戛尔尼使团往来文书",
+          "url": "https://searcharchives.bl.uk/catalog/041-000175334",
+          "note": "档案目录列有乾隆给乔治三世的回信和对英方请求的答复。"
+        }
+      ],
+      "eventIds": [
+        "rehe-1793-f32bfea3502bfb5c",
+        "rehe-1793-77981acdd8b7bd6f",
+        "rehe-1793-77981acdd8b7bd6f-followup",
+        "rehe-1793-15093203cc9a6bea"
+      ],
+      "reading": {
+        "title": "史料辨读｜马戛尔尼行了什么礼？",
+        "body": "清廷实录写正副使在万树园入觐、同日赐宴，礼节动作记得简略。英国使团留下了亲历者的记述，清宫档案和后来著述的措辞也有变化。关于究竟如何跪拜，可以从两边的原始记录和记载流变入手。",
+        "sources": [
+          {
+            "label": "故宫博物院 · 《论清代有关乾隆朝英使觐见礼的记述变化》",
+            "url": "https://www.dpm.org.cn/journal/246757.html"
+          },
+          {
+            "label": "英国图书馆 · 马戛尔尼使团往来文书",
+            "url": "https://searcharchives.bl.uk/catalog/041-000175334"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rehe-1797",
+      "year": 1797,
+      "name": "太上皇与嘉庆同赴热河",
+      "group": "北巡与木兰",
+      "period": "嘉庆二年五月至八月（农历）",
+      "overview": "乾隆退位后仍出京。嘉庆二年，他与嘉庆皇帝一起从圆明园到热河，同行拜谒文庙、永佑寺，再一同返京。",
+      "sources": [
+        {
+          "label": "故宫博物院 · 乾隆皇帝年表",
+          "url": "https://www.dpm.org.cn/court/lineage/226263.html"
+        }
+      ],
+      "eventIds": [
+        "rehe-1797-66c9c8bb9fc787c2",
+        "rehe-1797-27740aa111c05ef6",
+        "rehe-1797-8e8b0b56eacf3ba2"
+      ]
+    },
+    {
+      "id": "wutai-1746",
+      "year": 1746,
+      "name": "第一次西巡五台山",
+      "group": "五台山西巡",
+      "period": "乾隆十一年九月至十月（农历）",
+      "overview": "乾隆从香山启程，奉皇太后先祭雍正泰陵，再首次到五台山。回程经正定查看河堤，经过庆都时，决定把县名改回望都。",
+      "sources": [
+        {
+          "label": "故宫博物院 · 《钦定清凉山志》",
+          "url": "https://www.dpm.org.cn/ancient/hall/149095.html",
+          "note": "该志补辑了乾隆六次巡幸五台山的记载。"
+        },
+        {
+          "label": "故宫博物院 · 碧玉《御制清凉山记》册",
+          "url": "https://www.dpm.org.cn/collection/seal/260017.html",
+          "note": "乾隆的《清凉山记》回顾清宫礼佛，与蒙古、藏传佛教上层的关系可从册页说明中追溯。"
+        }
+      ],
+      "eventIds": [
+        "wutai-1746-26f64ae55e997765",
+        "wutai-1746-943291b3b1bcdc96",
+        "wutai-1746-27bec9d18a54387b",
+        "wutai-1746-d4348647661bd263",
+        "wutai-1746-45dad2ad70539104",
+        "wutai-1746-3aa1272eac02b99e"
+      ]
+    },
+    {
+      "id": "wutai-1792",
+      "year": 1792,
+      "name": "第六次西巡五台山",
+      "group": "五台山西巡",
+      "period": "乾隆五十七年三月至四月（农历）",
+      "overview": "乾隆晚年再到五台山。先祭父母陵寝，在台怀拈香，之后因为行宫夜间的岗哨和巡更出了纰漏，下令追究随行官员。",
+      "sources": [
+        {
+          "label": "故宫博物院 · 《钦定清凉山志》",
+          "url": "https://www.dpm.org.cn/ancient/hall/149095.html",
+          "note": "该志补辑了乾隆六次巡幸五台山的记载。"
+        },
+        {
+          "label": "故宫博物院 · 碧玉《御制清凉山记》册",
+          "url": "https://www.dpm.org.cn/collection/seal/260017.html",
+          "note": "乾隆的《清凉山记》回顾清宫礼佛，与蒙古、藏传佛教上层的关系可从册页说明中追溯。"
+        }
+      ],
+      "eventIds": [
+        "wutai-1792-9236d9d1c8fae43d",
+        "wutai-1792-b725f80627fd9daf",
+        "wutai-1792-4544adb55b2ca3c7",
+        "wutai-1792-5207b9494ac5d339",
+        "wutai-1792-e6c43848610eb6ea"
+      ],
+      "reading": {
+        "title": "史料辨读｜「夤夜独行」是什么意思？",
+        "body": "追究行宫漏设岗哨时，乾隆在上谕中以「即朕夤夜独行」设想自己深夜外出，接着责问随从怎么能因此省掉岗哨和巡更。这段话留下的是对行营规矩的重申，属设想语气。可以和同一条上谕开头关于北墙缺岗的实情对照读。",
+        "sources": [
+          {
+            "label": "《清实录》乾隆朝实录 卷之一千三百九十九 乾隆五十七年三月",
+            "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71399.html",
+            "excerpt": "即朕夤夜独行。亦复何虞"
+          },
+          {
+            "label": "《清实录》乾隆朝实录 卷之一千三百九十九 乾隆五十七年三月",
+            "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71399.html",
+            "excerpt": "竟不设堆拨。不行传筹。有是理乎"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shandong-1748",
+      "year": 1748,
+      "name": "山东东巡",
+      "group": "地方巡幸与河工",
+      "period": "乾隆十三年二月至三月（农历）",
+      "overview": "乾隆奉皇太后东巡山东，先到曲阜祭孔，再登泰山、赴济南阅兵。回程抵德州时，孝贤皇后在舟中去世，成为这趟出巡的转折。",
+      "sources": [
+        {
+          "label": "故宫博物院 · 《乾隆家庭面面观》",
+          "url": "https://www.dpm.org.cn/court/talk/204892.html"
+        }
+      ],
+      "eventIds": [
+        "shandong-1748-2a1102f9d7078411",
+        "shandong-1748-b7d29f4fa6bfbedb",
+        "shandong-1748-4f4ef7e2877c610b",
+        "shandong-1748-4b44417bf251a2ff",
+        "shandong-1748-7d6ad7f8160103cf",
+        "shandong-1748-6fb2ca913554f5ae",
+        "shandong-1748-4f957d532017f9e6"
+      ]
+    },
+    {
+      "id": "henan-1750",
+      "year": 1750,
+      "name": "巡河南与登封祭中岳",
+      "group": "地方巡幸与河工",
+      "period": "乾隆十五年九月至十一月（农历）",
+      "overview": "乾隆从直隶南下，经安阳、汤阴、辉县和洛阳到登封。他在少林寺行宫停驻，拜访嵩阳书院，亲祭中岳。沿途看到部分州县秋收不好，又追加减免税粮。",
+      "sources": [
+        {
+          "label": "故宫博物院 · 乾隆皇帝年表",
+          "url": "https://www.dpm.org.cn/court/lineage/226263.html"
+        },
+        {
+          "label": "河南省政府 · 登封少林寺",
+          "url": "https://ytsc.rootinhenan.gov.cn/sitesources/ytsc/page_pc/hnly/zywh/articlec31a075ac00d4b6a9c2fc9dbb4395e4d.html"
+        }
+      ],
+      "eventIds": [
+        "henan-1750-1170fd34cab38a03",
+        "henan-1750-2c2491de963a54de",
+        "henan-1750-92b4715b8035e08c",
+        "henan-1750-8003f252c5d1a21a",
+        "henan-1750-a1c3507448b41843",
+        "henan-1750-c7052001c2135315",
+        "henan-1750-2c39b2cd48d75997",
+        "henan-1750-e07b9edbeb13711a",
+        "henan-1750-6eea264294e4bc1b"
+      ]
+    },
+    {
+      "id": "tianjin-1773",
+      "year": 1773,
+      "name": "巡天津与文安水乡",
+      "group": "地方巡幸与河工",
+      "period": "乾隆三十八年三月（农历）",
+      "overview": "这次近畿巡行从京畿永定河查到天津。回程经文安大洼，乾隆根据几次到访所见的积水变化，下令按水情减免田赋。",
+      "sources": [],
+      "eventIds": [
+        "tianjin-1773-14bef2b78f4304a5",
+        "tianjin-1773-9f6453d91ab2b05f",
+        "tianjin-1773-9c25d6dc254badaa",
+        "tianjin-1773-6f5a82fca4ca2a38",
+        "tianjin-1773-342076f9d25869bb"
+      ]
+    },
+    {
+      "id": "shandong-1790",
+      "year": 1790,
+      "name": "晚年巡山东与运河回銮",
+      "group": "地方巡幸与河工",
+      "period": "乾隆五十五年二月至四月（农历）",
+      "overview": "乾隆过德州浮桥时查看运粮船，随后登泰山、到曲阜祭孔。回程从济宁登舟北返，他专门下令让粮船和商船在御舟经过后立即通行。",
+      "sources": [
+        {
+          "label": "故宫博物院 · 乾隆皇帝年表",
+          "url": "https://www.dpm.org.cn/court/lineage/226263.html"
+        }
+      ],
+      "eventIds": [
+        "shandong-1790-99d0c85d11b105f4",
+        "shandong-1790-6a501ae33add81b0",
+        "shandong-1790-39845a7e8ca3104f",
+        "shandong-1790-f77c827c111aefc3",
+        "shandong-1790-087c42438db24df7",
+        "shandong-1790-b2f3c95d769a3c36",
+        "shandong-1790-857dfe16dadb23b9"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "place": "京师",
+      "modernPlace": "北京市",
+      "coordinates": [
+        116.407387,
+        39.904179
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "south-1751-3c4a39d3623608b5",
+      "year": "乾隆十六年正月十三日",
+      "date": "乾隆十六年正月辛亥",
+      "phase": "第一次南巡",
+      "title": "奉皇太后自京师南下",
+      "description": "乾隆奉母后钮祜禄氏出京。朝廷沿用康熙南巡旧例，巡幸江南和浙江。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十 乾隆十六年正月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70380.html",
+          "excerpt": "奉皇太后南巡。车驾发京师"
+        },
+        {
+          "label": "《钦定南巡盛典》卷首下 · 六次程途",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首下"
+        }
+      ],
+      "footprintId": "ql-3c4a39d3623608b5"
+    },
+    {
+      "place": "兰山、郯城 · 今临沂",
+      "modernPlace": "山东省临沂市郯城县",
+      "coordinates": [
+        118.390701,
+        34.619281
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1751-69bd749f4b2987fe",
+      "year": "乾隆十六年二月初三",
+      "date": "乾隆十六年二月辛未",
+      "phase": "第一次南巡",
+      "title": "见临沂一带民困，下令加赈一月",
+      "description": "经过兰山、郯城，乾隆认为两县受灾后的民生比别处更困窘，下令对两县最贫和次贫的人家都多赈济一个月。对他未经过、灾情较轻的其他五处，只给最贫户加赈。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十二 乾隆十六年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70382.html",
+          "excerpt": "清跸所经。见兰山、郯城、二县。民气似逊他处"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十二 乾隆十六年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70382.html",
+          "excerpt": "著将兰山、郯城、二县。极次贫民。俱加赈一月"
+        }
+      ],
+      "footprintId": "ql-69bd749f4b2987fe"
+    },
+    {
+      "place": "淮安 · 天妃闸",
+      "modernPlace": "江苏省淮安市清江浦区",
+      "coordinates": [
+        119.026662,
+        33.552579
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1751-d58011055aed5fce",
+      "year": "乾隆十六年二月初八",
+      "date": "乾隆十六年二月丙子",
+      "phase": "第一次南巡",
+      "title": "渡黄河，到天妃闸察看堤防",
+      "description": "乾隆先到皇太后船上问安，渡黄河后察看天妃闸的埽工。埽是用枝条等扎成、沉压在水边护岸的工程构件。次日又巡视高家堰堤。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十二 乾隆十六年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70382.html",
+          "excerpt": "渡黄河。至天妃闸、阅下埽"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十二 乾隆十六年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70382.html",
+          "excerpt": "阅高家堰堤"
+        },
+        {
+          "label": "大都会艺术博物馆 · 《乾隆南巡图》第四卷",
+          "url": "https://www.metmuseum.org/art/collection/search/49251",
+          "note": "画卷以黄河、淮河交汇处为主题，可对照阅读首次南巡的渡河与察工记录。"
+        }
+      ],
+      "footprintId": "ql-d58011055aed5fce"
+    },
+    {
+      "place": "苏州府行宫",
+      "modernPlace": "江苏省苏州市姑苏区",
+      "coordinates": [
+        120.617367,
+        31.335648
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1751-01ea57f60b07a3be",
+      "year": "乾隆十六年二月二十五日",
+      "date": "乾隆十六年二月二十五日",
+      "phase": "第一次南巡",
+      "title": "在苏州接见准噶尔使臣",
+      "description": "准噶尔使臣额尔钦等在苏州府行宫进贡，乾隆当天赐食。三天后，他给准噶尔首领喇嘛达尔扎下敕书，规定肃州的贸易货量以乾隆十三年的规模为上限，超额的货物由边境驳回。乾隆在苏州还收到监生徐扬进献的画册。徐扬后来入宫，奉命把这次南巡画成十二卷。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十三 乾隆十六年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70383.html",
+          "excerpt": "准噶尔使臣额尔钦等入贡。觐于苏州府行宫"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十三 乾隆十六年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70383.html",
+          "excerpt": "是日驻跸苏州府行宫"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十三 乾隆十六年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70383.html",
+          "excerpt": "是日、驻跸灵岩山行宫"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十三 乾隆十六年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70383.html",
+          "excerpt": "是日御舟驻跸南斗圩"
+        },
+        {
+          "label": "国立故宫博物院 · 《御驾南巡　规划河工》",
+          "url": "https://theme.npm.edu.tw/Academic/ChineseArtDownload.ashx?bid=3362&eid=0",
+          "note": "附表并列《南巡纪程图》和《乾隆朝起居注册》的营站，记载二月二十一、二十二日驻苏州府行宫。"
+        },
+        {
+          "label": "中国国家博物馆 · 徐扬《乾隆南巡图》",
+          "url": "https://www.chnmuseum.cn/Portals/0/web/zt/digitalexhi/",
+          "note": "徐扬在首次南巡时于苏州呈献画册。现存图卷是他后来奉命绘制的。"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十三 乾隆十六年二月 · 癸巳",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70383.html",
+          "excerpt": "赐扈从王公大臣等、暨准噶尔使臣额尔钦等食"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十三 乾隆十六年二月 · 丙申",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70383.html",
+          "excerpt": "嗣后肃州贸易。毋得过乾隆十三年货物之数"
+        }
+      ],
+      "footprintId": "ql-01ea57f60b07a3be",
+      "stay": "苏州和灵岩一带停留5日，二月二十一日到府行宫，二十五日接见使臣，二十六日御舟驻吴江南斗圩。"
+    },
+    {
+      "place": "杭州 · 敷文书院",
+      "modernPlace": "浙江省杭州市上城区",
+      "coordinates": [
+        120.19732,
+        30.226543
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1751-f49a2fd55fa19857",
+      "year": "乾隆十六年三月初三",
+      "date": "乾隆十六年三月庚子",
+      "phase": "第一次南巡",
+      "title": "到敷文书院，登观潮楼",
+      "description": "乾隆到杭州敷文书院，同日登观潮楼。到访书院前，他已下令把武英殿新刊的《十三经》《二十二史》各一部赐给这所书院，并同样赐给苏州紫阳书院、江宁钟山书院。此行在杭州以西湖边的圣因寺行宫为驻地，后来渡钱塘江赴绍兴。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十四 乾隆十六年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70384.html",
+          "excerpt": "上幸敷文书院"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十四 乾隆十六年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70384.html",
+          "excerpt": "幸观潮楼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十四 乾隆十六年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70384.html",
+          "excerpt": "是日驻跸圣因寺行宫。至壬寅皆如之"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十四 乾隆十六年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70384.html",
+          "excerpt": "是日。御舟驻跸转塘村"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十四 乾隆十六年三月 · 戊戌",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70384.html",
+          "excerpt": "各赐武英殿新刊十三经、二十二史。一部"
+        }
+      ],
+      "footprintId": "ql-f49a2fd55fa19857",
+      "stay": "本次驻圣因寺行宫的连续记载为三月戊戌至壬寅，共5日。"
+    },
+    {
+      "place": "绍兴 · 禹陵",
+      "modernPlace": "浙江省绍兴市柯桥区",
+      "coordinates": [
+        120.495532,
+        30.083039
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1751-7edc02c6140ba6a3",
+      "year": "乾隆十六年三月初八",
+      "date": "乾隆十六年三月乙巳",
+      "phase": "第一次南巡",
+      "title": "在绍兴亲祭禹陵",
+      "description": "乾隆在会稽山禹陵行三跪九叩礼，次日奉皇太后渡钱塘江回杭州。祭礼之后，他命督抚从世居陵旁的姒氏族人中选一人，授世袭八品官，负责禹陵祭祀。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十四 乾隆十六年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70384.html",
+          "excerpt": "上亲祭禹陵。行三跪九叩礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十四 乾隆十六年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70384.html",
+          "excerpt": "上奉皇太后回銮。渡钱塘江"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十四 乾隆十六年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70384.html",
+          "excerpt": "是日。御舟驻跸绍与府西。翼日如之"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十四 乾隆十六年三月 · 丁未",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70384.html",
+          "excerpt": "应世予八品官奉祀。该督抚择其有品行者一人充之"
+        }
+      ],
+      "footprintId": "ql-7edc02c6140ba6a3",
+      "stay": "绍兴府西的驻舟记载从三月甲辰至乙巳，共2日。"
+    },
+    {
+      "place": "江宁 · 明孝陵",
+      "modernPlace": "江苏省南京市玄武区",
+      "coordinates": [
+        118.797779,
+        32.048644
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1751-d599d506de10e993",
+      "year": "乾隆十六年三月二十五日",
+      "date": "乾隆十六年三月壬戌",
+      "phase": "第一次南巡",
+      "title": "祭明孝陵，陪太后看织造",
+      "description": "乾隆祭明太祖朱元璋，题匾「开基定制」。同日，他陪皇太后去看江宁织造机房。皇家织物生产就在这次祭陵后的城市行程中。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十五 乾隆十六年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70385.html",
+          "excerpt": "○壬戌。上祭明太祖陵。行三跪九叩礼。御书扁曰开基定制"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十五 乾隆十六年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70385.html",
+          "excerpt": "○奉皇太后临视织造机房"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十五 乾隆十六年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70385.html",
+          "excerpt": "○是日、驻跸江宁府行宫。至甲子皆如之"
+        }
+      ],
+      "footprintId": "ql-d599d506de10e993",
+      "stay": "江宁府行宫从三月辛酉至甲子均有驻跸记载，共4日。"
+    },
+    {
+      "place": "淮安 · 蒋家坝",
+      "modernPlace": "江苏省淮安市洪泽湖东岸",
+      "coordinates": [
+        119.113166,
+        33.551495
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "south-1751-d8f21877f5856184",
+      "year": "乾隆十六年四月初六",
+      "date": "乾隆十六年四月癸酉",
+      "phase": "第一次南巡",
+      "title": "在蒋家坝阅堤，追问泄洪伤田",
+      "description": "乾隆沿高家堰一路看到蒋家坝，担心打开天然坝泄洪会淹没下游州县，命立碑禁止开坝。他另定了五座滚坝的开坝次序。仁、义、礼三坝过水深达三尺五寸，若仍压不住涨水，就先挖开智坝坝顶的封土，必要时再开信坝。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十六 乾隆十六年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70386.html",
+          "excerpt": "癸酉上至蒋家坝阅视堤工"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十六 乾隆十六年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70386.html",
+          "excerpt": "天然坝当立石永禁开放。以杜绝妄见"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十六 乾隆十六年四月 · 丁丑",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70386.html",
+          "excerpt": "必仁义礼三坝。已过水三尺五寸。犹不足以减盛涨。则启智坝之土。仍不减。乃次及于信"
+        }
+      ],
+      "footprintId": "ql-d8f21877f5856184"
+    },
+    {
+      "place": "泰安 · 岱庙",
+      "modernPlace": "山东省泰安市泰山区岱庙",
+      "coordinates": [
+        117.131309,
+        36.194025
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "south-1751-d89cd0e13e392026",
+      "year": "乾隆十六年四月十九日",
+      "date": "乾隆十六年四月丙戌",
+      "phase": "第一次南巡",
+      "title": "经山东北返，到泰安岱庙瞻礼",
+      "description": "离开江南后，乾隆经山东陆路回京，在泰安到岱庙瞻礼。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十七 乾隆十六年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70387.html",
+          "excerpt": "丙戌。上到泰安府、岱庙瞻礼"
+        },
+        {
+          "label": "故宫博物院 · 乾隆六次南巡",
+          "url": "https://www.dpm.org.cn/Uploads/pdf/1611/T00023_00.pdf"
+        }
+      ],
+      "footprintId": "ql-d89cd0e13e392026"
+    },
+    {
+      "place": "北京 · 畅春园",
+      "modernPlace": "北京市海淀区",
+      "coordinates": [
+        116.2977,
+        39.959893
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1751-69a17153f23b9112",
+      "year": "乾隆十六年五月初四",
+      "date": "乾隆十六年五月初四日",
+      "phase": "第一次南巡",
+      "title": "回到京师，调拨仓米平抑米价",
+      "description": "五月初四回銮后，乾隆让皇太后住在畅春园。得知京师米价仍偏高，他下令再拨仓米十万石，按早先的办法平价出售。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十八 乾隆十六年五月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70388.html",
+          "excerpt": "庚子。上回銮。奉皇太后居畅春园"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八十八 乾隆十六年五月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70388.html",
+          "excerpt": "著再拨米十万石。照前所办平粜章程办理。以裕民食"
+        }
+      ],
+      "footprintId": "ql-69a17153f23b9112"
+    },
+    {
+      "place": "京师",
+      "modernPlace": "北京市",
+      "coordinates": [
+        116.407387,
+        39.904179
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "south-1757-cabf547d9d11ed0b",
+      "year": "乾隆二十二年正月十一日",
+      "date": "乾隆二十二年正月癸卯",
+      "phase": "第二次南巡",
+      "title": "第二次奉皇太后出京",
+      "description": "车驾从京师出发。乾隆在淮安一带换乘御舟，继续南下。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十 乾隆二十二年正月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70530.html",
+          "excerpt": "上奉皇太后南巡。车驾发京师"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十二 乾隆二十二年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70532.html",
+          "excerpt": "是日、御舟驻跸直隶厂"
+        }
+      ],
+      "footprintId": "ql-cabf547d9d11ed0b"
+    },
+    {
+      "place": "淮安 · 天妃闸",
+      "modernPlace": "江苏省淮安市清江浦区",
+      "coordinates": [
+        119.026662,
+        33.552579
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1757-b0059c2a51845338",
+      "year": "乾隆二十二年二月初五",
+      "date": "乾隆二十二年二月丁卯",
+      "phase": "第二次南巡",
+      "title": "在天妃闸查看木龙",
+      "description": "乾隆到天妃闸看用来护岸的木龙。同日他追论已故河道总督高斌的功过，称高斌曾规定徐州水尺达七尺才开毛城铺分洪，又指出其任内张家马路等处曾决口。他仍命把高斌与靳辅等一同入祠祭祀，次日又命明代治河官员潘季驯与陈瑄一同受祭。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十二 乾隆二十二年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70532.html",
+          "excerpt": "至天妃闸阅木龙"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十六 乾隆二十二年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70536.html",
+          "excerpt": "兹者、翠华南幸。于高堰、清口、及徐州等处工程。亲临阅视"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十二 乾隆二十二年二月 · 丁卯",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70532.html",
+          "excerpt": "高斌设立徐州水志。至七尺方开"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十二 乾隆二十二年二月 · 丁卯",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70532.html",
+          "excerpt": "可与靳辅、齐苏勒、嵇曾筠。一并祠祀"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十二 乾隆二十二年二月 · 戊辰",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70532.html",
+          "excerpt": "其以潘季驯与陈瑄并祀。有司春秋致祭"
+        }
+      ],
+      "footprintId": "ql-b0059c2a51845338"
+    },
+    {
+      "place": "海宁 · 观潮楼",
+      "modernPlace": "浙江省嘉兴市海宁市",
+      "coordinates": [
+        120.680224,
+        30.511536
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1757-87070946765896e7",
+      "year": "乾隆二十二年三月初三",
+      "date": "乾隆二十二年三月甲午",
+      "phase": "第二次南巡",
+      "title": "在观潮楼检阅水师",
+      "description": "乾隆在海宁的观潮楼阅看水师。杭州行程中，他驻在西湖边的圣因寺行宫。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十四 乾隆二十二年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70534.html",
+          "excerpt": "甲午。上至观潮楼阅水师"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十三 乾隆二十二年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70533.html",
+          "excerpt": "是日驻跸圣因寺行宫。至三月丙申皆如之"
+        },
+        {
+          "label": "《钦定南巡盛典》卷首下 · 六次程途",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首下"
+        }
+      ],
+      "footprintId": "ql-87070946765896e7",
+      "stay": "这一阶段在杭州圣因寺行宫的连续驻跸记载为二月二十八日至三月初五，共7日。"
+    },
+    {
+      "place": "江宁 · 明孝陵",
+      "modernPlace": "江苏省南京市玄武区",
+      "coordinates": [
+        118.797779,
+        32.048644
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1757-e1ca7810f2161513",
+      "year": "乾隆二十二年三月十九日",
+      "date": "乾隆二十二年三月庚戌",
+      "phase": "第二次南巡",
+      "title": "在江宁向明太祖陵奠酒",
+      "description": "回程抵江宁后，乾隆亲往明孝陵，把酒祭奠明太祖。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十五 乾隆二十二年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70535.html",
+          "excerpt": "○庚戌。上诣明太祖陵奠酒"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十五 乾隆二十二年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70535.html",
+          "excerpt": "○是日、驻跸江宁府行宫。至辛亥皆如之"
+        }
+      ],
+      "footprintId": "ql-e1ca7810f2161513",
+      "stay": "实录记江宁府行宫从三月己酉至辛亥驻跸，共3日。"
+    },
+    {
+      "place": "韩庄闸",
+      "modernPlace": "山东省济宁市微山县",
+      "coordinates": [
+        117.129188,
+        34.806657
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1757-92a2d299e800ef14",
+      "year": "乾隆二十二年四月初六",
+      "date": "乾隆二十二年四月丁卯",
+      "phase": "第二次南巡",
+      "title": "回程查荆山桥和韩庄闸",
+      "description": "乾隆北返到徐州，查看荆山桥和韩庄闸，见到当地灾民困顿。河南巡抚图勒炳阿此前称邻近四县灾情轻，夏邑百姓张钦却在路上向乾隆申诉赈济不周。乾隆密派官员观音保微服查访夏邑、商丘、虞城、永城。观音保回报四县连年歉收，多处灾田仍泡在水里。乾隆先下令革去巡抚和两县知县的官职，次日免去四县历年旧欠。夏邑另案查出吴三桂檄文的抄本之后，乾隆改令巡抚和两名知县留任，瞒报灾情一事仍交有关部门议处，四县继续办理赈济。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十六 乾隆二十二年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70536.html",
+          "excerpt": "上渡河、至荆山桥、韩庄闸、阅河工"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十六 乾隆二十二年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70536.html",
+          "excerpt": "上渡河、至荆山桥、韩庄闸、阅河工"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十六 乾隆二十二年四月 · 戊辰",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70536.html",
+          "excerpt": "朕昨至徐州、见该处情形。灾黎实堪悯恻"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十七 乾隆二十二年四月 · 己卯",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70537.html",
+          "excerpt": "随遣步军统领衙门员外观音保、微服前往。密行访查"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十七 乾隆二十二年四月 · 庚辰",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70537.html",
+          "excerpt": "历年旧欠钱粮银谷。著一并加恩概予豁免"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十七 乾隆二十二年四月 · 辛巳",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70537.html",
+          "excerpt": "其讳灾处分。仍著交部分别照例查议"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十七 乾隆二十二年四月 · 辛巳",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70537.html",
+          "excerpt": "其四邑灾务。仍著方观承、会同图勒炳阿、妥协查办"
+        },
+        {
+          "label": "《清高宗实录》卷五百三十七（识典古籍）",
+          "url": "https://www.shidianguji.com/book/LS0027/chapter/1kenszdvc9vka",
+          "note": "四月己卯、庚辰、辛巳三日上谕，连续记下密访、免除旧欠、撤回革职令和继续赈灾的经过。"
+        }
+      ],
+      "footprintId": "ql-92a2d299e800ef14"
+    },
+    {
+      "place": "圆明园",
+      "modernPlace": "北京市海淀区",
+      "coordinates": [
+        116.2977,
+        39.959893
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1757-def02569b1435346",
+      "year": "乾隆二十二年四月二十六日",
+      "date": "乾隆二十二年四月丁亥",
+      "phase": "第二次南巡",
+      "title": "还至圆明园",
+      "description": "回程的巡河结束后，乾隆返回北京。实录以抵达圆明园记下这次南巡的归程。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之五百三十七 乾隆二十二年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70537.html",
+          "excerpt": "上回銮。至圆明园"
+        }
+      ],
+      "footprintId": "ql-def02569b1435346"
+    },
+    {
+      "place": "京师",
+      "modernPlace": "北京市",
+      "coordinates": [
+        116.407387,
+        39.904179
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "south-1762-3f2de12458f9ce14",
+      "year": "乾隆二十七年正月十二日",
+      "date": "乾隆二十七年正月丙午",
+      "phase": "第三次南巡",
+      "title": "奉皇太后出京，三下江南",
+      "description": "出京首日驻黄新庄。南下进入江苏后，他亲自查看黄淮交汇处的河工。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十二 乾隆二十七年正月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70652.html",
+          "excerpt": "上奉皇太后南巡。车驾发京师"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十二 乾隆二十七年正月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70652.html",
+          "excerpt": "驻跸黄新庄行宫"
+        }
+      ],
+      "footprintId": "ql-3f2de12458f9ce14"
+    },
+    {
+      "place": "淮安 · 清口",
+      "modernPlace": "江苏省淮安市淮阴区",
+      "coordinates": [
+        119.034895,
+        33.632588
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1762-b13c6ac4b18cb5e4",
+      "year": "乾隆二十七年二月初八",
+      "date": "乾隆二十七年二月壬申",
+      "phase": "第三次南巡",
+      "title": "到清口看东坝与惠济闸",
+      "description": "去程阅看东坝和闸门。返程再查水利后，他按高堰五坝的水位标尺规定清口开口宽度，每上涨一尺就加开十丈，给洪泽湖泄洪留出通道。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十四 乾隆二十七年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70654.html",
+          "excerpt": "阅清口东坝。惠济闸"
+        },
+        {
+          "label": "御制《南巡记》 · 河工与海塘",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十八 乾隆二十七年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70658.html",
+          "excerpt": "若其溯源挈要。为釜底抽薪之策。则莫如广疏清口"
+        }
+      ],
+      "footprintId": "ql-b13c6ac4b18cb5e4"
+    },
+    {
+      "place": "苏州府文庙",
+      "modernPlace": "江苏省苏州市姑苏区苏州文庙",
+      "coordinates": [
+        120.623381,
+        31.295298
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "south-1762-cd27e0b92f2544e4",
+      "year": "乾隆二十七年二月二十四日",
+      "date": "乾隆二十七年二月戊子",
+      "phase": "第三次南巡",
+      "title": "到苏州府文庙行礼",
+      "description": "乾隆在苏州拜谒府学文庙。另据回程上谕，他驻苏州时已命刘统勋等勘查洪泽湖向长江和大海泄水的路线。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十五 乾隆二十七年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70655.html",
+          "excerpt": "上诣苏州府文庙行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十八 乾隆二十七年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70658.html",
+          "excerpt": "昨驻跸苏城时。先命大学士刘统勋、协办大学士兆惠、会同督、抚。河臣。将归江归海各路。详勘标志"
+        }
+      ],
+      "footprintId": "ql-cd27e0b92f2544e4"
+    },
+    {
+      "place": "海宁 · 尖山、塔山",
+      "modernPlace": "浙江省嘉兴市海宁市",
+      "coordinates": [
+        120.680224,
+        30.511536
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1762-fe4c82e0ffb38314",
+      "year": "乾隆二十七年三月初四",
+      "date": "乾隆二十七年三月丁酉",
+      "phase": "第三次南巡",
+      "title": "在尖山、塔山间查看旧石坝",
+      "description": "乾隆见尖山与塔山之间的旧坝伸入海中，正挡在急流迎面冲来的地方。他命督抚先用竹篓加护，或用木柜排砌，随时修补。等沙滩淤长、急流离坝远些，再换成条石坝，并把命令刻在塔山。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十六 乾隆二十七年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70656.html",
+          "excerpt": "尖山塔山之间。旧有石坝。朕今亲临阅视"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十六 乾隆二十七年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70656.html",
+          "excerpt": "上至海宁。阅海塘"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十六 乾隆二十七年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70656.html",
+          "excerpt": "是日、驻跸海宁县行宫。翼日如之"
+        },
+        {
+          "label": "御制《南巡记》 · 河工与海塘",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十六 乾隆二十七年三月 · 丁酉",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70656.html",
+          "excerpt": "或多用竹篓加镶。或改用木柜排砌"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十六 乾隆二十七年三月 · 丁酉",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70656.html",
+          "excerpt": "如将来涨沙渐远。宜即改筑条石坝工"
+        }
+      ],
+      "footprintId": "ql-fe4c82e0ffb38314",
+      "stay": "三月初二到海宁，初二、初三驻海宁行宫，初四阅旧坝后回到杭州。"
+    },
+    {
+      "place": "江宁 · 明孝陵",
+      "modernPlace": "江苏省南京市玄武区",
+      "coordinates": [
+        118.797779,
+        32.048644
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1762-230d2becfaad3cb9",
+      "year": "乾隆二十七年三月二十六日",
+      "date": "乾隆二十七年三月二十六日",
+      "phase": "第三次南巡",
+      "title": "在江宁亲祭明孝陵",
+      "description": "到江宁后，乾隆亲往明太祖陵举行祭礼。",
+      "sources": [
+        {
+          "label": "中研院《清高宗实录》卷六百五十七　乾隆二十七年三月下 · 乾隆27年03月26日(p.355-2)",
+          "url": "https://hanchi.ihp.sinica.edu.tw/mql/login.html",
+          "excerpt": "上親祭明太祖陵"
+        },
+        {
+          "label": "中研院《清高宗实录》卷六百五十七　乾隆二十七年三月下 · 007(p.355-2)",
+          "url": "https://hanchi.ihp.sinica.edu.tw/mql/login.html",
+          "excerpt": "是日。駐蹕江寧府行宮至庚申皆如之"
+        }
+      ],
+      "footprintId": "ql-230d2becfaad3cb9",
+      "stay": "江宁府行宫自三月二十五日至二十七日有连续驻跸记载，共3日。"
+    },
+    {
+      "place": "淮安 · 高家堰",
+      "modernPlace": "江苏省淮安市洪泽湖东岸",
+      "coordinates": [
+        119.113166,
+        33.551495
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "south-1762-9bf6e949bcd17b04",
+      "year": "乾隆二十七年四月初七",
+      "date": "乾隆二十七年四月庚午",
+      "phase": "第三次南巡",
+      "title": "回程再看高家堰，落实洪泽湖排水方案",
+      "description": "乾隆在苏州先派刘统勋、兆惠等勘查洪泽湖向长江和大海泄水的路线，北返时亲自按路查看。金湾的新引河宽十五丈，河底只有八丈。他认为泄水仍慢，命把河底挖宽到十丈，并挖深下游地势偏高的一段。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十八 乾隆二十七年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70658.html",
+          "excerpt": "阅高家堰"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十八 乾隆二十七年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70658.html",
+          "excerpt": "惟金湾滚坝。宽五十丈。而新挑引河。仅宽十五丈。底宽八丈。未能畅达"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十八 乾隆二十七年四月 · 己巳",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70658.html",
+          "excerpt": "底宽八丈。未能畅达。应再为展宽。以河底十丈为率"
+        }
+      ],
+      "footprintId": "ql-9bf6e949bcd17b04"
+    },
+    {
+      "place": "徐州 · 黄河岸",
+      "modernPlace": "江苏省徐州市",
+      "coordinates": [
+        117.283752,
+        34.204224
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "south-1762-63470808f1ac5c92",
+      "year": "乾隆二十七年四月十三日",
+      "date": "乾隆二十七年四月丙子",
+      "phase": "第三次南巡",
+      "title": "查徐州新堤，规定唐家湾何时分洪",
+      "description": "乾隆在徐州同总督、巡抚和河道总督商定分洪办法。他担心在北岸新堤另建泄水石坝会使泥沙淤进微山湖和荆山桥一带，改用唐家湾已有的引河。徐城水尺到一丈一尺时不必开河，达到一丈一尺五寸以上才开，滩水退后再堵。达到开河条件时，官员可以边办边报。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十八 乾隆二十七年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70658.html",
+          "excerpt": "上阅黄河岸新堤"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十八 乾隆二十七年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70658.html",
+          "excerpt": "若长至一丈一尺五寸以上。再将引河开放。俟漫滩水落。即行堵闭"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之六百五十八 乾隆二十七年四月 · 丙子",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70658.html",
+          "excerpt": "长水一丈一尺。无庸开放。若长至一丈一尺五寸以上。再将引河开放"
+        }
+      ],
+      "footprintId": "ql-63470808f1ac5c92"
+    },
+    {
+      "place": "京师",
+      "modernPlace": "北京市",
+      "coordinates": [
+        116.407387,
+        39.904179
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "south-1765-4ebf5608ff095009",
+      "year": "乾隆三十年正月十六日",
+      "date": "乾隆三十年正月壬戌",
+      "phase": "第四次南巡",
+      "title": "第四次奉皇太后自京师南下",
+      "description": "乾隆与皇太后出京。行程经过黄淮水系，再沿运河南下。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百二十七 乾隆三十年正月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70727.html",
+          "excerpt": "上奉皇太后南巡。车驾发京师"
+        }
+      ],
+      "footprintId": "ql-4ebf5608ff095009"
+    },
+    {
+      "place": "淮安 · 清口",
+      "modernPlace": "江苏省淮安市淮阴区",
+      "coordinates": [
+        119.034895,
+        33.632588
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1765-b21678389f4d1628",
+      "year": "乾隆三十年二月十二日",
+      "date": "乾隆三十年二月戊子",
+      "phase": "第四次南巡",
+      "title": "逐项察看清口工程",
+      "description": "乾隆到黄淮交汇处，看了东坝、护岸的木龙和惠济闸，当日御舟驻直隶厂。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百二十八 乾隆三十年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70728.html",
+          "excerpt": "阅清口东坝。木龙。惠济闸"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百二十八 乾隆三十年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70728.html",
+          "excerpt": "是日、御舟驻跸直隶厂"
+        }
+      ],
+      "footprintId": "ql-b21678389f4d1628"
+    },
+    {
+      "place": "镇江 · 京口",
+      "modernPlace": "江苏省镇江市京口区",
+      "coordinates": [
+        119.470186,
+        32.198285
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1765-0a7649e5723424a7",
+      "year": "乾隆三十年二月二十一日",
+      "date": "乾隆三十年二月丁酉",
+      "phase": "第四次南巡",
+      "title": "在京口检阅水师",
+      "description": "乾隆在镇江祭江神，驻金山行宫。他连续两天检阅京口水师，第一次阅兵与祭江神在同一天。京口是镇江的旧称。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百二十九 乾隆三十年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70729.html",
+          "excerpt": "上阅京口水师"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百二十九 乾隆三十年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70729.html",
+          "excerpt": "上至京口。祭江神"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百二十九 乾隆三十年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70729.html",
+          "excerpt": "是日、驻跸金山行宫。翼日如之"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百二十九 乾隆三十年二月 · 丙申",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70729.html",
+          "excerpt": "阅京口水师"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百二十九 乾隆三十年二月 · 丁酉",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70729.html",
+          "excerpt": "上阅京口水师"
+        }
+      ],
+      "footprintId": "ql-0a7649e5723424a7",
+      "stay": "二月丙申和丁酉均驻金山行宫，共2日。"
+    },
+    {
+      "place": "海宁 · 海塘",
+      "modernPlace": "浙江省嘉兴市海宁市",
+      "coordinates": [
+        120.680224,
+        30.511536
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1765-2d3cd53c419bac41",
+      "year": "乾隆三十年闰二月初六",
+      "date": "乾隆三十年闰二月辛亥",
+      "phase": "第四次南巡",
+      "title": "到海宁巡阅海塘",
+      "description": "巡驾在入杭州前先到海宁，乾隆亲看沿海堤塘，两天都以安澜园为驻地。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百三十 乾隆三十年闰二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70730.html",
+          "excerpt": "上阅海塘"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百三十 乾隆三十年闰二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70730.html",
+          "excerpt": "是日、驻跸安澜园行宫。翼日如之"
+        },
+        {
+          "label": "《钦定南巡盛典》卷首下 · 六次程途",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首下"
+        }
+      ],
+      "footprintId": "ql-2d3cd53c419bac41",
+      "stay": "闰二月庚戌、辛亥两日驻安澜园，共2日。"
+    },
+    {
+      "place": "杭州府行宫",
+      "modernPlace": "浙江省杭州市上城区",
+      "coordinates": [
+        120.19732,
+        30.226543
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1765-2596501097defd52",
+      "year": "乾隆三十年闰二月初八",
+      "date": "乾隆三十年闰二月癸丑",
+      "phase": "第四次南巡",
+      "title": "在杭州阅兵，转驻西湖边",
+      "description": "乾隆到杭州府行宫后检阅兵马。数日间他还在观潮楼检阅福建水师，随后驻圣因寺行宫。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百三十 乾隆三十年闰二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70730.html",
+          "excerpt": "上阅兵"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百三十 乾隆三十年闰二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70730.html",
+          "excerpt": "是日、驻跸杭州府行宫。翼日如之"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百三十 乾隆三十年闰二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70730.html",
+          "excerpt": "上幸观潮楼。阅福建水师"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百三十 乾隆三十年闰二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70730.html",
+          "excerpt": "是日、驻跸圣因寺行宫。至癸亥皆如之"
+        }
+      ],
+      "footprintId": "ql-2596501097defd52",
+      "stay": "圣因寺行宫自闰二月甲寅至癸亥，共10日。"
+    },
+    {
+      "place": "杭州 · 圣因寺行宫",
+      "modernPlace": "浙江省杭州市西湖区",
+      "coordinates": [
+        120.130396,
+        30.259242
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1765-dfeeae53695e6028",
+      "year": "乾隆三十年闰二月十八日",
+      "date": "乾隆三十年闰二月十八日",
+      "phase": "第四次南巡",
+      "title": "命福隆安护送继后先行回京",
+      "description": "继后随驾到杭州后剪发。闰二月十八日，乾隆命额驸福隆安护送她走水路先回京。第二天他才奉皇太后启程北返。次年继后去世，乾隆在上谕中追述杭州发生变故，称保留了皇后的名号，命内务府按皇贵妃的礼制办丧。",
+      "sources": [
+        {
+          "label": "《上谕档》 · 故宫博物院论文转引",
+          "url": "https://www.dpm.org.cn/Uploads/pdf/2193/T00023_00.pdf",
+          "note": "文中转录闰二月十八日派福隆安随护皇后由水路先行回京的上谕。"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百六十四 乾隆三十一年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70764.html",
+          "excerpt": "比至杭州。则举动尤乖正理。迹类疯迷。因令先程回京"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百三十一 乾隆三十年闰二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70731.html",
+          "excerpt": "上奉皇太后自杭州回銮"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百六十四 乾隆三十一年七月 · 癸未",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70764.html",
+          "excerpt": "朕仍存其名号"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百六十四 乾隆三十一年七月 · 癸未",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70764.html",
+          "excerpt": "所有丧仪。止可照皇贵妃例行。交内务府大臣承办"
+        },
+        {
+          "label": "故宫博物院《乾隆皇帝曾微服出行吗》",
+          "url": "https://www.dpm.org.cn/research_talk/248000.html",
+          "note": "文中考述第四次南巡在杭州发生的继后剪发，以及皇后与乾隆先后离开杭州的时间。"
+        }
+      ],
+      "footprintId": "ql-dfeeae53695e6028"
+    },
+    {
+      "place": "江宁 · 明孝陵",
+      "modernPlace": "江苏省南京市玄武区",
+      "coordinates": [
+        118.797779,
+        32.048644
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1765-7dd4340c95bde991",
+      "year": "乾隆三十年三月初七",
+      "date": "乾隆三十年三月壬午",
+      "phase": "第四次南巡",
+      "title": "在江宁奠酒，并查看织造机房",
+      "description": "乾隆北返到江宁，亲往明孝陵奠酒，同日也到织造机房。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百三十二 乾隆三十年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70732.html",
+          "excerpt": "上诣明太祖陵奠酒"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百三十二 乾隆三十年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70732.html",
+          "excerpt": "临视织造机房"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之七百三十二 乾隆三十年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70732.html",
+          "excerpt": "是日、驻跸江宁府行宫至甲申皆如之"
+        }
+      ],
+      "footprintId": "ql-7dd4340c95bde991",
+      "stay": "江宁府行宫自三月辛巳至甲申，共4日。"
+    },
+    {
+      "place": "京师",
+      "modernPlace": "北京市",
+      "coordinates": [
+        116.407387,
+        39.904179
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "south-1780-0df939edfc52aae6",
+      "year": "乾隆四十五年正月十二日",
+      "date": "乾隆四十五年正月辛卯",
+      "phase": "第五次南巡",
+      "title": "隔十五年再下江南",
+      "description": "乾隆自京师出发。沿途两项重点是江南陶庄、清口的治河工程和浙江的护海堤。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千九十八 乾隆四十五年正月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71098.html",
+          "excerpt": "上南巡。车驾发京师"
+        },
+        {
+          "label": "御制《南巡记》 · 河工与海塘",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        }
+      ],
+      "footprintId": "ql-0df939edfc52aae6"
+    },
+    {
+      "place": "淮安 · 陶庄河神庙",
+      "modernPlace": "江苏省淮安市淮阴区",
+      "coordinates": [
+        119.034895,
+        33.632588
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1780-0a263f097f2c4a7b",
+      "year": "乾隆四十五年二月初十",
+      "date": "乾隆四十五年二月初十",
+      "phase": "第五次南巡",
+      "title": "渡黄河，在陶庄河神庙祷告",
+      "description": "乾隆渡过黄河，在香棚和陶庄河神庙祷告。陶庄引河把黄河主流向北引，目的是减少黄水从清口倒灌。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百二 乾隆四十五年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71102.html",
+          "excerpt": "昨初十日渡黄。于香棚、及陶庄河神庙。更益竭诚默吁"
+        },
+        {
+          "label": "御制《南巡记》 · 河工与海塘",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        }
+      ],
+      "footprintId": "ql-0a263f097f2c4a7b"
+    },
+    {
+      "place": "苏州府文庙",
+      "modernPlace": "江苏省苏州市姑苏区苏州文庙",
+      "coordinates": [
+        120.623381,
+        31.295298
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "south-1780-8f600cff251aa4f3",
+      "year": "乾隆四十五年二月二十八日",
+      "date": "乾隆四十五年二月丁丑",
+      "phase": "第五次南巡",
+      "title": "到苏州府文庙行礼",
+      "description": "南下到苏州，乾隆亲赴府学文庙行礼。接下来车驾继续往浙江。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百一 乾隆四十五年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71101.html",
+          "excerpt": "丁丑。上诣苏州府文庙行礼"
+        }
+      ],
+      "footprintId": "ql-8f600cff251aa4f3"
+    },
+    {
+      "place": "海宁 · 海塘",
+      "modernPlace": "浙江省嘉兴市海宁市",
+      "coordinates": [
+        120.680224,
+        30.511536
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1780-bf5b18c0d720f403",
+      "year": "乾隆四十五年三月初三",
+      "date": "乾隆四十五年三月壬午",
+      "phase": "第五次南巡",
+      "title": "在海宁查出裂损，下令改建石塘",
+      "description": "乾隆在海宁看到绕城一段二十余丈的老石塘桩基腐朽，塘身开裂下沉。往东到陈文港另有七段石塘，共约一百五六十丈，塘身也偏薄。他命两处重筑鱼鳞石塘，即用分层错缝的石块砌堤，并在堤脚加铺护坡防冲刷。老盐仓方向四千二百余丈柴塘则由督抚逐段查估，确定哪些能改石、能否赶在秋前完工。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百二 乾隆四十五年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71102.html",
+          "excerpt": "今朕巡幸浙江。入疆伊始。即亲往阅视"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百二 乾隆四十五年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71102.html",
+          "excerpt": "是日、驻跸安澜园行宫。翼日如之"
+        },
+        {
+          "label": "御制《南巡记》 · 河工与海塘",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百二 乾隆四十五年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71102.html",
+          "excerpt": "著将两处塘工。均改建鱼鳞石工。俾一律坚稳。并添建坦水"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百二 乾隆四十五年三月 · 辛巳",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71102.html",
+          "excerpt": "底桩霉朽。兼有裂缝蹲矬之处"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百二 乾隆四十五年三月 · 辛巳",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71102.html",
+          "excerpt": "著将两处塘工。均改建鱼鳞石工。俾一律坚稳。并添建坦水"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百二 乾隆四十五年三月 · 辛巳",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71102.html",
+          "excerpt": "可以改建石塘之处。一并派委诚妥大员。据实逐段勘估"
+        }
+      ],
+      "footprintId": "ql-bf5b18c0d720f403",
+      "stay": "海宁安澜园行宫三月辛巳、壬午两日均有驻跸记录，共2日。"
+    },
+    {
+      "place": "淮安 · 武家墩",
+      "modernPlace": "江苏省淮安市",
+      "coordinates": [
+        119.113166,
+        33.551495
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "south-1780-4f72004bb04d42a8",
+      "year": "乾隆四十五年四月初九",
+      "date": "乾隆四十五年四月丁巳",
+      "phase": "第五次南巡",
+      "title": "回程在武家墩阅高家堰堤工",
+      "description": "乾隆看过洪泽湖高家堰堤，随后要求将原拟加高的矮砖工分年改建为石工。四年后的《南巡记》记下了这项决定。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百四 乾隆四十五年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71104.html",
+          "excerpt": "上至武家墩。阅高家堰堤工"
+        },
+        {
+          "label": "御制《南巡记》 · 河工与海塘",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        }
+      ],
+      "footprintId": "ql-4f72004bb04d42a8"
+    },
+    {
+      "place": "京师",
+      "modernPlace": "北京市",
+      "coordinates": [
+        116.407387,
+        39.904179
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "south-1784-56a2a6e1fa643aa7",
+      "year": "乾隆四十九年正月二十一日",
+      "date": "乾隆四十九年正月丁未",
+      "phase": "第六次南巡",
+      "title": "出京，复查江浙河塘工程",
+      "description": "两江总督萨载等奏报高家堰、徐州石堤等工程进度后，乾隆从京师出发，亲看工程和后续安排。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百九十七 乾隆四十九年正月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71197.html",
+          "excerpt": "上南巡。车驾发京师"
+        },
+        {
+          "label": "《钦定南巡盛典》卷三十 · 第六次南巡上谕",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷030"
+        }
+      ],
+      "footprintId": "ql-56a2a6e1fa643aa7"
+    },
+    {
+      "place": "苏州府文庙",
+      "modernPlace": "江苏省苏州市姑苏区苏州文庙",
+      "coordinates": [
+        120.623381,
+        31.295298
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "south-1784-399ceff8985b621a",
+      "year": "乾隆四十九年三月初十",
+      "date": "乾隆四十九年三月乙未",
+      "phase": "第六次南巡",
+      "title": "在苏州府学文庙行礼",
+      "description": "车驾到苏州，乾隆亲至府学文庙行礼。此后沿运河继续赴浙江。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百 乾隆四十九年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71200.html",
+          "excerpt": "上诣苏州府文庙行礼"
+        }
+      ],
+      "footprintId": "ql-399ceff8985b621a"
+    },
+    {
+      "place": "海宁 · 尖山",
+      "modernPlace": "浙江省嘉兴市海宁市",
+      "coordinates": [
+        120.680224,
+        30.511536
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1784-6b6fcfc5c1a4c0ca",
+      "year": "乾隆四十九年三月十五日",
+      "date": "乾隆四十九年三月庚子",
+      "phase": "第六次南巡",
+      "title": "到尖山观潮，巡看海塘",
+      "description": "乾隆在海宁海神庙行礼，次日到尖山观潮、察看海塘。老盐仓一带的石塘已经完工，他又安排把西面的范公塘薄弱堤段改成石塘。此行浙江巡抚福崧奏报，何永和等两浙盐商愿出六十万两银助修。乾隆准其所请，命把捐银与先前拨出的公款一并用于海塘，完工后核销。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百 乾隆四十九年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71200.html",
+          "excerpt": "上幸尖山。观潮。阅视塘工"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百 乾隆四十九年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71200.html",
+          "excerpt": "上幸海宁州。诣海神庙行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百 乾隆四十九年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71200.html",
+          "excerpt": "是日、驻跸安澜园行宫。翼日如之"
+        },
+        {
+          "label": "御制《南巡记》 · 河工与海塘",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百 乾隆四十九年三月 · 丁酉",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71200.html",
+          "excerpt": "共捐输银六十万两"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百 乾隆四十九年三月 · 丁酉",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71200.html",
+          "excerpt": "连前次陆续发交公项。一并归入海塘工程应用。工竣照例核销"
+        }
+      ],
+      "footprintId": "ql-6b6fcfc5c1a4c0ca",
+      "stay": "海宁安澜园行宫三月己亥、庚子两日均有驻跸记录，共2日。"
+    },
+    {
+      "place": "杭州 · 圣因寺行宫",
+      "modernPlace": "浙江省杭州市西湖区",
+      "coordinates": [
+        120.130396,
+        30.259242
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1784-45fba011b6d20e1d",
+      "year": "乾隆四十九年三月二十四日",
+      "date": "乾隆四十九年三月己酉",
+      "phase": "第六次南巡",
+      "title": "在杭州写下《南巡记》，召皇子听谕",
+      "description": "乾隆在杭州写《南巡记》，回顾清口、陶庄和浙江石塘的工程经过。同日他召皇子和军机大臣，面授一条未公开的安排。杭州行宫和圣因寺都立有康熙的神牌，日后若要安放乾隆自己的神牌，只许放在殿内东室。他命富勒浑、福崧封存上谕，交接官职时一并移交。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百一 乾隆四十九年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71201.html",
+          "excerpt": "己酉。御制南巡记曰"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百一 乾隆四十九年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71201.html",
+          "excerpt": "召见皇子、及军机大臣等"
+        },
+        {
+          "label": "御制《南巡记》 · 《钦定南巡盛典》卷首上",
+          "url": "https://zh.wikisource.org/wiki/欽定南巡盛典_(四庫全書本)/卷首上"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百一 乾隆四十九年三月 · 己酉",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71201.html",
+          "excerpt": "将来设欲供奉。止须于殿内之东室安设"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百一 乾隆四十九年三月 · 己酉",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71201.html",
+          "excerpt": "著将此旨密行封记。交富勒浑、福崧、敬谨供奉。入于交代"
+        }
+      ],
+      "footprintId": "ql-45fba011b6d20e1d",
+      "stay": "本次三月癸卯至己酉驻圣因寺行宫，共7日。"
+    },
+    {
+      "place": "江宁 · 明孝陵",
+      "modernPlace": "江苏省南京市玄武区",
+      "coordinates": [
+        118.797779,
+        32.048644
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "south-1784-dcc11c3eae66bd71",
+      "year": "乾隆四十九年闰三月初九",
+      "date": "乾隆四十九年闰三月甲子",
+      "phase": "第六次南巡",
+      "title": "北返时再谒明孝陵",
+      "description": "从杭州回銮，经江宁时，乾隆再次到明太祖陵行礼。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百二 乾隆四十九年闰三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71202.html",
+          "excerpt": "上诣明太祖陵行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百二 乾隆四十九年闰三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71202.html",
+          "excerpt": "是日、驻跸江宁府行宫。至乙丑皆如之"
+        }
+      ],
+      "footprintId": "ql-dcc11c3eae66bd71",
+      "stay": "江宁府行宫自闰三月壬戌至乙丑，共4日。"
+    },
+    {
+      "place": "淮安 · 陶庄",
+      "modernPlace": "江苏省淮安市",
+      "coordinates": [
+        119.113166,
+        33.551495
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "south-1784-56fcdd387ded5201",
+      "year": "乾隆四十九年闰三月二十一日",
+      "date": "乾隆四十九年闰三月丙子",
+      "phase": "第六次南巡",
+      "title": "在陶庄祭河神后北渡",
+      "description": "回銮时，乾隆同日在武家墩龙王庙、风神庙和陶庄河神庙行礼，祭河神后渡河，御舟泊在新庄。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百三 乾隆四十九年闰三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71203.html",
+          "excerpt": "祭河神。渡河"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百三 乾隆四十九年闰三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71203.html",
+          "excerpt": "上诣武家墩龙王庙、风神庙、行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百三 乾隆四十九年闰三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71203.html",
+          "excerpt": "诣陶庄河神庙行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千二百三 乾隆四十九年闰三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71203.html",
+          "excerpt": "是日、御舟驻跸新庄大营"
+        }
+      ],
+      "footprintId": "ql-56fcdd387ded5201"
+    },
+    {
+      "place": "京畿 · 南石槽",
+      "modernPlace": "北京市顺义区",
+      "coordinates": [
+        116.661474,
+        40.149891
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "east-1743-5436f9d758c5e8ed",
+      "year": "乾隆八年七月初八",
+      "date": "乾隆八年七月戊子",
+      "phase": "第一次盛京东巡",
+      "title": "奉皇太后启銮，先往热河",
+      "description": "七月，乾隆奉皇太后从京师启程，首日驻南石槽，随后经怀柔、密云抵达热河。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百九十六 乾隆八年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70196.html",
+          "excerpt": "○是日、驻跸南石槽"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百九十六 乾隆八年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70196.html",
+          "excerpt": "戊子。上奉皇太后启銮"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百九十六 乾隆八年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70196.html",
+          "excerpt": "○上至热河。诣皇太后行宫问安"
+        }
+      ],
+      "footprintId": "ql-5436f9d758c5e8ed"
+    },
+    {
+      "place": "热河 · 避暑山庄",
+      "modernPlace": "河北省承德市双桥区避暑山庄",
+      "coordinates": [
+        117.941225,
+        40.983925
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "east-1743-8d8c7b8742306cd8",
+      "year": "乾隆八年七月十九日",
+      "date": "乾隆八年七月己亥",
+      "phase": "第一次盛京东巡",
+      "title": "陪皇太后从热河启程",
+      "description": "乾隆在避暑山庄驻留数日，随后奉皇太后启程赴盛京。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百九十七 乾隆八年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70197.html",
+          "excerpt": "上奉皇太后自避署山庄启跸往盛京"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百九十六 乾隆八年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70196.html",
+          "excerpt": "○是日、驻跸避暑山庄。至戊戍皆如之"
+        }
+      ],
+      "footprintId": "ql-8d8c7b8742306cd8",
+      "stay": "离开前，七月乙未至戊戌均驻避暑山庄，共4日。"
+    },
+    {
+      "place": "永安莽喀",
+      "modernPlace": "河北省承德市围场满族蒙古族自治县永安莽喀碑",
+      "coordinates": [
+        117.849333,
+        41.85565
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "east-1743-5b677b553097095d",
+      "year": "乾隆八年七月二十三日",
+      "date": "乾隆八年七月癸卯",
+      "phase": "第一次盛京东巡",
+      "title": "在永安莽喀行围",
+      "description": "东行途中，乾隆在永安莽喀组织围猎。这里是木兰围场一带，本次东巡从塞外线路进入东北。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百九十七 乾隆八年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70197.html",
+          "excerpt": "行围于永安莽喀"
+        },
+        {
+          "label": "沈阳故宫博物院 · 清帝东巡",
+          "url": "https://www.sypm.org.cn/shjy_4/7.html"
+        }
+      ],
+      "footprintId": "ql-5b677b553097095d"
+    },
+    {
+      "place": "兴京 · 永陵",
+      "modernPlace": "辽宁省抚顺市新宾满族自治县清永陵",
+      "coordinates": [
+        124.802472,
+        41.709975
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "east-1743-4e7a2b2297c01ec5",
+      "year": "乾隆八年九月十六日",
+      "date": "乾隆八年九月乙未",
+      "phase": "第一次盛京东巡",
+      "title": "奉皇太后与皇后同谒永陵",
+      "description": "乾隆陪皇太后、率皇后到永陵祭拜清室先祖，奠酒举哀。次日举行大飨礼，也就是规格较高的祭祖礼。乾隆上香、三次献酒，第一次献酒时还奠帛、读祝，随后观看焚烧祝文。礼成后他入陵寝，在明楼前面朝西举哀，随行王公官员一同举哀。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "上奉皇太后率皇后谒永陵。行礼。祭酒。举哀。如仪"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "上诣永陵行大飨礼。步入启运门"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月 · 丙申",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "初献。奠帛、爵、读祝毕"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月 · 丙申",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "至明楼前。西向立。举哀。王以下各官、咸举哀"
+        }
+      ],
+      "footprintId": "ql-4e7a2b2297c01ec5",
+      "stay": "九月乙未、丙申两日均有在永陵举行祭礼的记载。"
+    },
+    {
+      "place": "盛京 · 昭陵",
+      "modernPlace": "辽宁省沈阳市皇姑区",
+      "coordinates": [
+        123.441468,
+        41.824574
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "east-1743-54d2237072d3d350",
+      "year": "乾隆八年九月二十四日",
+      "date": "乾隆八年九月癸卯",
+      "phase": "第一次盛京东巡",
+      "title": "谒完福陵、昭陵，进入盛京",
+      "description": "继永陵之后，乾隆先在努尔哈赤的福陵致祭，再到皇太极的昭陵行大飨礼。礼毕奉皇太后入盛京，官员穿朝服迎接。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "奉皇太后入盛京。盛京文武官咸朝服跪迎"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "上诣福陵行大飨礼。如祭永陵仪"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "上诣昭陵行大飨礼。如祭福陵仪"
+        },
+        {
+          "label": "沈阳故宫博物院 · 清帝东巡",
+          "url": "https://www.sypm.org.cn/shjy_4/7.html"
+        }
+      ],
+      "footprintId": "ql-54d2237072d3d350"
+    },
+    {
+      "place": "盛京皇宫 · 大政殿",
+      "modernPlace": "辽宁省沈阳市沈河区",
+      "coordinates": [
+        123.45884,
+        41.795688
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "east-1743-212b0bf34120017a",
+      "year": "乾隆八年九月二十五日",
+      "date": "乾隆八年九月甲辰",
+      "phase": "第一次盛京东巡",
+      "title": "在崇政殿受贺、在大政殿赐宴",
+      "description": "祭祖礼成次日，乾隆先率王公大臣向皇太后行庆贺礼，再到崇政殿受贺，赐宴给王公大臣和朝鲜使臣。随后在大政殿宴请盛京文武官员，也赐宴给当地父老。他为这场盛京筵宴写了十章《世德舞辞》，并下诏宽免奉天府所属地方次年应交的地丁银。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "御大政殿。赐盛京文武官员宴。及父老酺"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "上以恭谒祖陵礼成。率王大臣等、诣皇太后宫行庆贺礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "御崇政殿受贺"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "奉皇太后入盛京。盛京文武官咸朝服跪迎"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百二 乾隆八年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70202.html",
+          "excerpt": "上恭奉皇太后自盛京回銮"
+        },
+        {
+          "label": "沈阳故宫博物院 · 清帝东巡",
+          "url": "https://www.sypm.org.cn/shjy_4/7.html"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月 · 甲辰",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "御制盛京筵宴世德舞辞"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百一 乾隆八年九月 · 甲辰",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70201.html",
+          "excerpt": "奉天府属、应徵乾隆九年分、地丁银两。著宽免"
+        }
+      ],
+      "footprintId": "ql-212b0bf34120017a",
+      "stay": "九月二十四日入盛京，十月初二启程回銮。"
+    },
+    {
+      "place": "山海关 · 望海楼",
+      "modernPlace": "河北省秦皇岛市山海关区",
+      "coordinates": [
+        119.775187,
+        39.978882
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "east-1743-ff0b4216c0098227",
+      "year": "乾隆八年十月十六日",
+      "date": "乾隆八年十月乙丑",
+      "phase": "第一次盛京东巡",
+      "title": "北地祭祖归来，在山海关登望海楼",
+      "description": "自盛京回銮途中，乾隆登山海关望海楼，当天住在文殊庵一带。后来奉皇太后还宫。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百三 乾隆八年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70203.html",
+          "excerpt": "是日、登望海楼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百三 乾隆八年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70203.html",
+          "excerpt": "驻跸文殊庵"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百三 乾隆八年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70203.html",
+          "excerpt": "接驾官员、于午门前按翼排班。跪迎皇太后圣驾。上奉皇太后还宫"
+        }
+      ],
+      "footprintId": "ql-ff0b4216c0098227"
+    },
+    {
+      "place": "圆明园",
+      "modernPlace": "北京市海淀区圆明园遗址公园",
+      "coordinates": [
+        116.300875,
+        40.006502
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "east-1754-dbea90098c684eea",
+      "year": "乾隆十九年五月初六",
+      "date": "乾隆十九年五月甲申",
+      "phase": "第二次盛京东巡",
+      "title": "从圆明园启程赴热河",
+      "description": "乾隆与皇太后自圆明园启程。实录在这一天已经以巡幸盛京记述此行。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之四百六十四 乾隆十九年五月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70464.html",
+          "excerpt": "上奉皇太后巡幸盛京。自圆明园启銮"
+        }
+      ],
+      "footprintId": "ql-dbea90098c684eea"
+    },
+    {
+      "place": "避暑山庄",
+      "modernPlace": "河北省承德市双桥区避暑山庄",
+      "coordinates": [
+        117.941225,
+        40.983925
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "east-1754-4292e58d09d5408f",
+      "year": "乾隆十九年七月初五",
+      "date": "乾隆十九年七月壬午",
+      "phase": "第二次盛京东巡",
+      "title": "从避暑山庄转赴祖陵",
+      "description": "到热河后，乾隆七月再次启程，陪皇太后从避暑山庄前往盛京拜谒祖陵。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之四百六十八 乾隆十九年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70468.html",
+          "excerpt": "上奉皇太后自避暑山庄启銮。诣盛京谒陵"
+        }
+      ],
+      "footprintId": "ql-4292e58d09d5408f"
+    },
+    {
+      "place": "兴京 · 永陵",
+      "modernPlace": "辽宁省抚顺市新宾满族自治县清永陵",
+      "coordinates": [
+        124.802472,
+        41.709975
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "east-1754-440bb151e42aa3e6",
+      "year": "乾隆十九年九月初五",
+      "date": "乾隆十九年九月辛巳",
+      "phase": "第二次盛京东巡",
+      "title": "再谒兴京永陵",
+      "description": "乾隆与皇太后、皇后在永陵行礼、祭酒、举哀。次日再行大飨礼。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之四百七十二 乾隆十九年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70472.html",
+          "excerpt": "辛巳。上奉皇太后率皇后谒永陵。行礼、祭酒、举哀、如仪"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之四百七十二 乾隆十九年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70472.html",
+          "excerpt": "壬午。上诣永陵。行大飨礼"
+        }
+      ],
+      "footprintId": "ql-440bb151e42aa3e6"
+    },
+    {
+      "place": "盛京 · 昭陵",
+      "modernPlace": "辽宁省沈阳市皇姑区",
+      "coordinates": [
+        123.441468,
+        41.824574
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "east-1754-5b4206e5851a8daa",
+      "year": "乾隆十九年九月十一日",
+      "date": "乾隆十九年九月丁亥",
+      "phase": "第二次盛京东巡",
+      "title": "在福陵和昭陵同日行大飨礼",
+      "description": "从兴京到盛京后，乾隆先拜谒清太祖的福陵和清太宗的昭陵，次日同一天在两陵行大飨礼。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之四百七十二 乾隆十九年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70472.html",
+          "excerpt": "丁亥。上诣福陵、昭陵、行大飨礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之四百七十二 乾隆十九年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70472.html",
+          "excerpt": "丙戌。谒福陵、昭陵。如谒永陵仪"
+        }
+      ],
+      "footprintId": "ql-5b4206e5851a8daa"
+    },
+    {
+      "place": "盛京皇宫 · 清宁宫",
+      "modernPlace": "辽宁省沈阳市沈河区",
+      "coordinates": [
+        123.45884,
+        41.795688
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "east-1754-395d60bba728f2d1",
+      "year": "乾隆十九年九月十三日",
+      "date": "乾隆十九年九月己丑",
+      "phase": "第二次盛京东巡",
+      "title": "在盛京清宁宫祭神",
+      "description": "谒陵礼结束后，乾隆在崇政殿宴请朝鲜使臣和归附清廷的准噶尔官员，另在大政殿宴请宗室。他还命地方官依旧例赏赐奉天、吉林七十岁以上的旗籍居民。次日，他按宫中旧俗到清宁宫祭神。数日后奉皇太后回京。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之四百七十二 乾隆十九年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70472.html",
+          "excerpt": "己丑。上诣清宁宫祭神"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之四百七十三 乾隆十九年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70473.html",
+          "excerpt": "甲午。上自盛京、奉皇太后启銮。回京师"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之四百七十四 乾隆十九年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70474.html",
+          "excerpt": "是日、驻跸文殊庵大营"
+        },
+        {
+          "label": "沈阳故宫博物院 · 清帝东巡",
+          "url": "https://www.sypm.org.cn/shjy_4/7.html"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之四百七十二 乾隆十九年九月 · 戊子",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70472.html",
+          "excerpt": "及朝鲜国使臣、准噶尔输诚之宰桑等宴"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之四百七十二 乾隆十九年九月 · 戊子",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70472.html",
+          "excerpt": "其奉天吉林所属旗民男妇。自年七十以上。悉照从前恩诏之例。分别赏赉"
+        }
+      ],
+      "footprintId": "ql-395d60bba728f2d1"
+    },
+    {
+      "place": "广宁 · 北镇庙",
+      "modernPlace": "辽宁省锦州市北镇市北镇庙",
+      "coordinates": [
+        121.762057,
+        41.594962
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "east-1778-9742dda3d73c5a08",
+      "year": "乾隆四十三年八月初八",
+      "date": "乾隆四十三年八月乙丑",
+      "phase": "第三次盛京东巡",
+      "title": "经山海关，在广宁北镇庙行礼",
+      "description": "乾隆经山海关入辽西，到广宁北镇庙行礼。沿海东行时，他还命庄亲王永瑺代祭北海神，并让直隶总督周元理到山海关澄海楼附近选址、绘图，筹建北海神庙。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十四 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71064.html",
+          "excerpt": "上诣北镇庙行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十四 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71064.html",
+          "excerpt": "朕恭谒祖陵。道出山海关。经过各处城垣"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十四 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71064.html",
+          "excerpt": "是日、驻跸广宁城南大营。翼日如之"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十四 乾隆四十三年八月 · 己未",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71064.html",
+          "excerpt": "派庄亲王永瑺、行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十四 乾隆四十三年八月 · 己未",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71064.html",
+          "excerpt": "于山海关澄海楼相近处所。度地建立北海神庙"
+        }
+      ],
+      "footprintId": "ql-9742dda3d73c5a08",
+      "stay": "实录记八月乙丑仍驻广宁城南大营，丙寅亦在此。"
+    },
+    {
+      "place": "兴京 · 永陵",
+      "modernPlace": "辽宁省抚顺市新宾满族自治县清永陵",
+      "coordinates": [
+        124.802472,
+        41.709975
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "east-1778-edfc253efc904e53",
+      "year": "乾隆四十三年八月十七日",
+      "date": "乾隆四十三年八月甲戌",
+      "phase": "第三次盛京东巡",
+      "title": "在永陵碑亭前下轿步行",
+      "description": "乾隆在到达碑亭前下轿，步入启运门，在陵寝前亲自奠祭。翌日行大飨礼，并到显佑宫行礼。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十五 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71065.html",
+          "excerpt": "甲戌。上谒永陵。未至碑亭。即降舆恸哭。步入启运门。诣宝城前行礼。躬奠哀恸"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十五 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71065.html",
+          "excerpt": "乙亥。上诣永陵。行大飨礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十五 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71065.html",
+          "excerpt": "诣显佑宫行礼"
+        }
+      ],
+      "footprintId": "ql-edfc253efc904e53"
+    },
+    {
+      "place": "盛京 · 昭陵",
+      "modernPlace": "辽宁省沈阳市皇姑区",
+      "coordinates": [
+        123.441468,
+        41.824574
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "east-1778-62f304e2e828c12e",
+      "year": "乾隆四十三年八月二十四日",
+      "date": "乾隆四十三年八月辛巳",
+      "phase": "第三次盛京东巡",
+      "title": "在福陵和昭陵先后致祭",
+      "description": "乾隆八月二十二日到福陵亲奠，次日行大飨礼并转谒昭陵，再次日于昭陵行大飨礼。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十五 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71065.html",
+          "excerpt": "辛巳。上诣昭陵、行大飨礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十五 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71065.html",
+          "excerpt": "己卯。上谒福陵。未至碑亭。即降舆恸哭。步入隆恩门。诣宝城前行礼。躬奠哀恸"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十五 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71065.html",
+          "excerpt": "上诣福陵。行大飨礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十五 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71065.html",
+          "excerpt": "即往谒昭陵。未至碑亭。即降舆恸哭。步入隆恩门。诣宝城前行礼。躬奠哀恸"
+        }
+      ],
+      "footprintId": "ql-62f304e2e828c12e"
+    },
+    {
+      "place": "盛京皇宫 · 崇政殿",
+      "modernPlace": "辽宁省沈阳市沈河区",
+      "coordinates": [
+        123.45884,
+        41.795688
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "east-1778-a9fe10aa86154dec",
+      "year": "乾隆四十三年八月二十五日",
+      "date": "乾隆四十三年八月壬午",
+      "phase": "第三次盛京东巡",
+      "title": "在崇政殿接见朝鲜使臣",
+      "description": "三陵祭礼结束后，乾隆在崇政殿接见王公、盛京官员和朝鲜使臣。当时仍在为母亲守丧，他暂停宴礼，也曾提前通知朝鲜可以免派使臣。朝鲜国王仍遣使带表文和贡物来问安，乾隆在殿上赐茶，亲题「东藩济美」匾赐给国王，并另赏陪臣。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十五 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71065.html",
+          "excerpt": "壬午。上御崇政殿。扈从王公大臣、并盛京宗室、觉罗、将军、官员、及朝鲜使臣行礼。赐茶"
+        },
+        {
+          "label": "沈阳故宫博物院 · 清帝东巡",
+          "url": "https://www.sypm.org.cn/shjy_4/7.html"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十五 乾隆四十三年八月 · 壬午",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71065.html",
+          "excerpt": "本年以尚在二十七月之内。停止宴礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十五 乾隆四十三年八月 · 壬午",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71065.html",
+          "excerpt": "御书扁曰东藩济美"
+        }
+      ],
+      "footprintId": "ql-a9fe10aa86154dec"
+    },
+    {
+      "place": "盛京皇宫 · 大政殿",
+      "modernPlace": "辽宁省沈阳市沈河区",
+      "coordinates": [
+        123.45884,
+        41.795688
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "east-1778-1b15131808127a36",
+      "year": "乾隆四十三年八月二十八日",
+      "date": "乾隆四十三年八月乙酉",
+      "phase": "第三次盛京东巡",
+      "title": "在大政殿连续两日阅射",
+      "description": "乾隆在大政殿先看盛京官员射箭，次日看吉林官员射箭，两天均按表现颁赏。此行他还过问盛京各地坍塌的城墙。盛京将军弘晌等报了十八处待修城墙，计划分三批修葺，乾隆准议，并派迈拉逊、德成到沿途驻地领受指示，再随当地官员勘估。同年九月，他在清宁宫祭神后启程返京。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十五 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71065.html",
+          "excerpt": "御大政殿。阅盛京官员射。奖赏有差"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十五 乾隆四十三年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71065.html",
+          "excerpt": "丙戌。上御大政殿。阅吉林官员射。奖赏有差"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十六 乾隆四十三年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71066.html",
+          "excerpt": "乾隆四十三年。戊戌。九月。丁亥朔。上诣清宁宫祭神"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十六 乾隆四十三年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71066.html",
+          "excerpt": "戊子。上自盛京启銮。回京师"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十四 乾隆四十三年八月 · 己巳",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71064.html",
+          "excerpt": "各属城垣必应修筑。共有十八处。分为三次修葺"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千六十四 乾隆四十三年八月 · 己巳",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71064.html",
+          "excerpt": "此项工程。著派迈拉逊、德成、督办"
+        }
+      ],
+      "footprintId": "ql-1b15131808127a36"
+    },
+    {
+      "place": "热河 · 惠迪吉门",
+      "modernPlace": "河北省承德市",
+      "coordinates": [
+        117.962749,
+        40.952942
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "east-1783-760083d651f2ab69",
+      "year": "乾隆四十八年八月十六日",
+      "date": "乾隆四十八年八月乙亥",
+      "phase": "第四次盛京东巡",
+      "title": "由热河启程，第四次赴盛京",
+      "description": "八月，乾隆从热河惠迪吉门启程，赴盛京恭谒祖陵。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十七 乾隆四十八年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71187.html",
+          "excerpt": "上东巡盛京。恭谒祖陵。自热河惠迪吉门启銮"
+        }
+      ],
+      "footprintId": "ql-760083d651f2ab69"
+    },
+    {
+      "place": "喀喇沁 · 广慧寺行宫",
+      "modernPlace": "辽宁省朝阳市喀喇沁左翼蒙古族自治县",
+      "coordinates": [
+        119.741223,
+        41.12815
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "east-1783-11119bad91fdb903",
+      "year": "乾隆四十八年八月二十二日",
+      "date": "乾隆四十八年八月辛巳",
+      "phase": "第四次盛京东巡",
+      "title": "在喀喇沁王公接驾时观看马技",
+      "description": "乾隆住在广慧寺行宫期间，喀喇沁郡王喇特纳锡第等前来接驾，在行宫东门外搭起大毡帐陪宴。宴后乾隆观看「诈马」等马上技艺，分别颁赏。此后科尔沁亲王与巴林郡王接驾时，也在驻地搭帐陪宴、安排马技表演。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十七 乾隆四十八年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71187.html",
+          "excerpt": "喀喇沁郡王喇特纳锡第等迎驾。于行宫东门外设大毡庐。侍上宴毕。阅诈马诸技。赏赉有差"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十七 乾隆四十八年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71187.html",
+          "excerpt": "是日、驻跸叶博受村广慧寺行宫"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十七 乾隆四十八年八月 · 庚辰",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71187.html",
+          "excerpt": "喀喇沁郡王喇特纳锡第等迎驾"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十七 乾隆四十八年八月 · 丁亥",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71187.html",
+          "excerpt": "科尔沁亲王恭格喇布坦、巴林郡王巴图等迎驾"
+        }
+      ],
+      "footprintId": "ql-11119bad91fdb903"
+    },
+    {
+      "place": "兴京 · 永陵",
+      "modernPlace": "辽宁省抚顺市新宾满族自治县清永陵",
+      "coordinates": [
+        124.802472,
+        41.709975
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "east-1783-029917727691b93a",
+      "year": "乾隆四十八年九月初十",
+      "date": "乾隆四十八年九月初十",
+      "phase": "第四次盛京东巡",
+      "title": "到兴京永陵亲奠",
+      "description": "九月初十，乾隆在到碑亭前下轿，从启运门步入陵寝亲自奠祭，次日行大飨礼。",
+      "sources": [
+        {
+          "label": "中研院《清高宗实录》卷一千一百八十八　乾隆四十八年九月上 · 乾隆48年09月10日(p.891-2)",
+          "url": "https://hanchi.ihp.sinica.edu.tw/mql/login.html",
+          "excerpt": "上謁永陵｡未至碑亭｡即降輿慟哭｡步入啟運門｡詣寳城前行禮｡躬奠哀慟"
+        },
+        {
+          "label": "中研院《清高宗实录》卷一千一百八十八　乾隆四十八年九月上 · 乾隆48年09月11日(p.892-2)",
+          "url": "https://hanchi.ihp.sinica.edu.tw/mql/login.html",
+          "excerpt": "上詣永陵｡行大饗禮"
+        }
+      ],
+      "footprintId": "ql-029917727691b93a",
+      "stay": "九月初十、十一日两日均有永陵祭礼记载。"
+    },
+    {
+      "place": "盛京 · 太庙",
+      "modernPlace": "辽宁省沈阳市沈河区",
+      "coordinates": [
+        123.45884,
+        41.795688
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "east-1783-a58d9fd59ecfeff9",
+      "year": "乾隆四十八年九月十七日",
+      "date": "乾隆四十八年九月乙巳",
+      "phase": "第四次盛京东巡",
+      "title": "祭完三陵，在太庙检阅五朝册宝",
+      "description": "乾隆祭完永陵、福陵和昭陵，同日进盛京太庙行礼，查看努尔哈赤至雍正五朝的玉册、玉宝，也就是册文和印玺。他还命把盛京大清门两旁提醒来者下马的木牌换成石牌，刻满文、汉文、蒙古文、藏文，以及实录称为「回子」的一种文字。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十九 乾隆四十八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71189.html",
+          "excerpt": "至盛京。诣太庙行礼。恭阅奉安五朝册宝"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十九 乾隆四十八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71189.html",
+          "excerpt": "上诣福陵。行大飨礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十九 乾隆四十八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71189.html",
+          "excerpt": "上诣昭陵。行大飨礼"
+        },
+        {
+          "label": "沈阳故宫博物院 · 清帝东巡",
+          "url": "https://www.sypm.org.cn/shjy_4/7.html"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十九 乾隆四十八年九月 · 乙巳",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71189.html",
+          "excerpt": "立有下马木牌。著换立石牌。兼刊清、汉、蒙古、西番、回子、五体字"
+        }
+      ],
+      "footprintId": "ql-a58d9fd59ecfeff9"
+    },
+    {
+      "place": "盛京皇宫 · 大政殿",
+      "modernPlace": "辽宁省沈阳市沈河区",
+      "coordinates": [
+        123.45884,
+        41.795688
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "east-1783-12831443d80d579a",
+      "year": "乾隆四十八年九月二十日",
+      "date": "乾隆四十八年九月戊申",
+      "phase": "第四次盛京东巡",
+      "title": "在大政殿宴请朝鲜使臣和蒙古王公",
+      "description": "九月戊申，乾隆先在崇政殿接受庆贺，同日于大政殿宴请随行官员、蒙古王公、盛京官员及朝鲜使臣，按身份赏赐。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十九 乾隆四十八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71189.html",
+          "excerpt": "御大政殿。赐扈从皇子王公大臣蒙古王贝勒贝子额驸台吉、及盛京文武大臣官员。朝鲜国使臣等宴。并赏赉有差"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十九 乾隆四十八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71189.html",
+          "excerpt": "上御崇政殿。扈从皇子王公大臣官员、并蒙古王贝勒贝子额驸台吉、及盛京文武大臣官员。朝鲜国使臣等。行庆贺礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十九 乾隆四十八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71189.html",
+          "excerpt": "至盛京。诣太庙行礼。恭阅奉安五朝册宝"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百八十九 乾隆四十八年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71189.html",
+          "excerpt": "上自盛京启銮。回京师"
+        }
+      ],
+      "footprintId": "ql-12831443d80d579a",
+      "stay": "九月十七日进入盛京，二十二日启程回京。"
+    },
+    {
+      "place": "圆明园",
+      "modernPlace": "北京市海淀区圆明园遗址公园",
+      "coordinates": [
+        116.300875,
+        40.006502
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "mulan-1741-2b8fa3e30cc45227",
+      "year": "乾隆六年七月二十六日",
+      "date": "乾隆六年七月戊子",
+      "phase": "第一次木兰秋狝",
+      "title": "奉皇太后出京，初举木兰秋狝",
+      "description": "乾隆从圆明园启程。秋狝就是秋季围猎。出京后，他另谕留京百官照常办理政务。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十七 乾隆六年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70147.html",
+          "excerpt": "戊子。上初举木兰秋狝。自圆明园奉皇太后启銮"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十七 乾隆六年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70147.html",
+          "excerpt": "朕因讲武。行围口外。其办理一切政务。与在宫中无异"
+        }
+      ],
+      "footprintId": "ql-2b8fa3e30cc45227"
+    },
+    {
+      "place": "京畿 · 怀柔县",
+      "modernPlace": "北京市怀柔区",
+      "coordinates": [
+        116.631974,
+        40.317003
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "mulan-1741-e1eb36a0802d3b8a",
+      "year": "乾隆六年七月二十七日",
+      "date": "乾隆六年七月己丑",
+      "phase": "第一次木兰秋狝",
+      "title": "在怀柔见沿途禾苗受损，命查田减赋",
+      "description": "车驾安营、整修道路，沿途出现尚未收割的禾苗受损。乾隆下令把行围经过州县当年的额赋减免三成，由总督孙嘉淦按各地损伤程度核办。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十七 乾隆六年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70147.html",
+          "excerpt": "朕此次行围。见道傍田禾未经收获者。不免。稍有损伤"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十七 乾隆六年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70147.html",
+          "excerpt": "著该督孙嘉淦、于应免之三分额赋内。查明分别办理"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十七 乾隆六年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70147.html",
+          "excerpt": "是日、驻跸怀柔县"
+        }
+      ],
+      "footprintId": "ql-e1eb36a0802d3b8a"
+    },
+    {
+      "place": "古北口",
+      "modernPlace": "北京市密云区",
+      "coordinates": [
+        116.843351,
+        40.377058
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "mulan-1741-b246375eaaf23544",
+      "year": "乾隆六年七月三十日",
+      "date": "乾隆六年七月壬辰",
+      "phase": "第一次木兰秋狝",
+      "title": "古北口阅兵，给兵丁发银牌",
+      "description": "乾隆检阅古北口驻军，见队伍齐整，给普通兵丁每人一面银牌，给千总、把总每人两面银牌，给守备等军官每人一面金牌，并赏提督马匹和缎料。他随后要求提督常练骑射，指出这些兵丁队列练得好，骑马射箭还需加强。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十七 乾隆六年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70147.html",
+          "excerpt": "壬辰。上至古北口阅兵"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十七 乾隆六年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70147.html",
+          "excerpt": "兵丁每名赏给银牌一面。以示鼓励"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十七 乾隆六年七月 · 壬辰",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70147.html",
+          "excerpt": "千把总每员赏给银牌二面。兵丁每名赏给银牌一面"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十七 乾隆六年七月 · 壬辰",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70147.html",
+          "excerpt": "而骑射未为长技。该提督当不时训练"
+        }
+      ],
+      "footprintId": "ql-b246375eaaf23544"
+    },
+    {
+      "place": "木兰围场 · 拜布哈昂阿",
+      "modernPlace": "河北省承德市围场满族蒙古族自治县",
+      "coordinates": [
+        117.75934,
+        41.938372
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "mulan-1741-b5ff30592f610978",
+      "year": "乾隆六年八月初十",
+      "date": "乾隆六年八月壬寅",
+      "phase": "第一次木兰秋狝",
+      "title": "在木兰连续行围，合练骑射",
+      "description": "实录连续三天记下围猎，当天行营驻拜布哈昂阿。乾隆事后比较各地随围兵丁，称东三省和察哈尔巴尔虎兵马上动作快、队列整齐，京兵能拉弓骑马，连续围猎时耐力稍逊。他令各管事官员训练步射、骑射和围猎，还要求兵丁练习养马调膘，进围场穿耐磨的布衣、皮衣。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十八 乾隆六年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70148.html",
+          "excerpt": "是日。上行围。至甲辰皆如之"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十八 乾隆六年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70148.html",
+          "excerpt": "驻跸拜布哈昂阿"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十九 乾隆六年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70149.html",
+          "excerpt": "其随围之蒙古兵丁。行列整齐。号令严明。均知奋勉"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十九 乾隆六年八月 · 庚申",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70149.html",
+          "excerpt": "马上熟练。手技便捷。行围整齐"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十九 乾隆六年八月 · 庚申",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70149.html",
+          "excerpt": "围场之内。理宜服用布疋皮革"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百四十九 乾隆六年八月 · 庚申",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70149.html",
+          "excerpt": "留心习学马上技艺。耐受劳苦。及养马调膘之方"
+        }
+      ],
+      "footprintId": "ql-b5ff30592f610978"
+    },
+    {
+      "place": "热河 · 避暑山庄",
+      "modernPlace": "河北省承德市双桥区承德避暑山庄",
+      "coordinates": [
+        117.934794,
+        40.995449
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "mulan-1741-c9e7e59c8c5fed8e",
+      "year": "乾隆六年九月初三",
+      "date": "乾隆六年九月乙丑",
+      "phase": "第一次木兰秋狝",
+      "title": "围猎后回到避暑山庄",
+      "description": "秋狝后，车驾驻在热河避暑山庄。启程前的连续驻跸记载从九月乙丑到己巳。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百五十 乾隆六年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70150.html",
+          "excerpt": "○是日、驻跸避暑山庄。至己巳皆如之"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一百五十 乾隆六年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70150.html",
+          "excerpt": "○奉皇太后自避暑山庄启銮"
+        }
+      ],
+      "footprintId": "ql-c9e7e59c8c5fed8e",
+      "stay": "九月乙丑至己巳驻避暑山庄，共5日，翌日启程。"
+    },
+    {
+      "place": "圆明园",
+      "modernPlace": "北京市海淀区圆明园遗址公园",
+      "coordinates": [
+        116.300875,
+        40.006502
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "rehe-1780-4d99916c663c2c51",
+      "year": "乾隆四十五年五月二十一日",
+      "date": "乾隆四十五年五月己亥",
+      "phase": "热河七旬万寿",
+      "title": "从圆明园启程到热河",
+      "description": "五月，乾隆从圆明园出发赴避暑山庄。六日后到热河文庙行礼，当天开始驻在山庄。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百七 乾隆四十五年五月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71107.html",
+          "excerpt": "己亥。上幸避暑山庄。自圆明园启銮"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百七 乾隆四十五年五月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71107.html",
+          "excerpt": "乙巳。上诣热河文庙行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百七 乾隆四十五年五月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71107.html",
+          "excerpt": "是日、驻跸避暑山庄。至八月癸酉、皆如之"
+        }
+      ],
+      "footprintId": "ql-4d99916c663c2c51"
+    },
+    {
+      "place": "避暑山庄 · 依清旷殿",
+      "modernPlace": "河北省承德市双桥区避暑山庄",
+      "coordinates": [
+        117.941225,
+        40.983925
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "rehe-1780-8b7a43c18e56ebc4",
+      "year": "乾隆四十五年七月二十一日",
+      "date": "乾隆四十五年七月二十一日",
+      "phase": "热河七旬万寿",
+      "title": "在依清旷殿召见六世班禅",
+      "description": "六世班禅从后藏到热河，乾隆在依清旷殿请他就坐，慰问并赐茶。朝廷此前已仿日喀则扎什伦布寺修建须弥福寿庙，供班禅起居。故宫现藏一幅当时的六世班禅画像。画背用满、汉、蒙、藏四种文字题记，写明乾隆命画院绘像留存。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百十一 乾隆四十五年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71111.html",
+          "excerpt": "丁酉。班禅额尔德尼、自后藏入觐。上御依清旷殿召见。赐坐慰问。赐茶"
+        },
+        {
+          "label": "故宫博物院 · 六世班禅唐卡",
+          "url": "https://www.dpm.org.cn/collection/religion/230988.html",
+          "note": "画背题记记载了班禅来觐和乾隆命画院绘像的时间。"
+        },
+        {
+          "label": "故宫博物院藏《六世班禅像唐卡》",
+          "url": "https://www.dpm.org.cn/collection/religion/230988.html",
+          "note": "藏品页录有画背题记，也记载了为班禅在热河修建起居寺院的经过。"
+        }
+      ],
+      "footprintId": "ql-8b7a43c18e56ebc4"
+    },
+    {
+      "place": "避暑山庄 · 万树园",
+      "modernPlace": "河北省承德市双桥区",
+      "coordinates": [
+        117.943121,
+        40.974679
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "rehe-1780-aaac60299159517b",
+      "year": "乾隆四十五年七月二十四日",
+      "date": "乾隆四十五年七月庚子",
+      "phase": "热河七旬万寿",
+      "title": "在万树园设宴款待班禅等人",
+      "description": "初见六世班禅三天后，乾隆在万树园大帐赐宴。席间有杜尔伯特亲王车凌乌巴什、土尔扈特贝子沙喇扣肯，也有喀什噶尔来客及以嘉勒灿囊康为首的金川土司等四十四人。宴后按身份赏给冠服、金银和缎匹。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百十一 乾隆四十五年七月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71111.html",
+          "excerpt": "上御万树园大幄次。赐班禅额尔德尼、及扈从王、公、大臣、蒙古王、公、贝勒、额驸、台吉、杜尔伯特亲王车凌乌巴什、土尔扈特贝子沙喇扣肯、及回部阿奇木伯克贝子色提巴尔第等十一人、喀什噶尔四品噶匝纳齐伯克爱达尔之子乌鲁克等三人、金川木坪宣慰司嘉勒灿囊康等四十四人宴"
+        },
+        {
+          "label": "故宫博物院 · 六世班禅唐卡",
+          "url": "https://www.dpm.org.cn/collection/religion/230988.html",
+          "note": "画背题记记载了班禅来觐和乾隆命画院绘像的时间。"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百十一 乾隆四十五年七月 · 庚子",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71111.html",
+          "excerpt": "金川木坪宣慰司嘉勒灿囊康等四十四人宴"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百十一 乾隆四十五年七月 · 庚子",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71111.html",
+          "excerpt": "赏赉冠服金银缎匹有差"
+        }
+      ],
+      "footprintId": "ql-aaac60299159517b"
+    },
+    {
+      "place": "避暑山庄",
+      "modernPlace": "河北省承德市双桥区承德避暑山庄",
+      "coordinates": [
+        117.934794,
+        40.995449
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "rehe-1780-784f887f89ae5e78",
+      "year": "乾隆四十五年八月十一日",
+      "date": "乾隆四十五年八月丁巳",
+      "phase": "热河七旬万寿",
+      "title": "七旬寿典前接见土尔扈特与朝鲜来使",
+      "description": "乾隆在山庄宫门接见土尔扈特汗和朝鲜使臣。同日郑大进进献许多金器和一千两金锭。乾隆只留一件金器给六世班禅供在佛前，其余全数退还，并传旨责备郑大进。两天后的万寿节，他在澹泊敬诚殿受贺，随后在卷阿胜境赐宴。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百十二 乾隆四十五年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71112.html",
+          "excerpt": "上御避暑山庄宫门。土尔扈特汗策凌纳木扎勒等七人、及朝鲜使臣锦城尉朴明源等三人、入觐"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百十二 乾隆四十五年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71112.html",
+          "excerpt": "行庆贺礼。命随至卷阿胜境赐宴。至壬戌皆如之"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百七 乾隆四十五年五月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71107.html",
+          "excerpt": "是日、驻跸避暑山庄。至八月癸酉、皆如之"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百十三 乾隆四十五年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71113.html",
+          "excerpt": "上自避暑山庄回銮"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百十二 乾隆四十五年八月 · 丁巳",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71112.html",
+          "excerpt": "且复有备赏金锭一千两"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百十二 乾隆四十五年八月 · 丁巳",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71112.html",
+          "excerpt": "除将金器酌留一件。给班禅额尔德尼、为佛前供奉之用。其余金器、金锭、俱著发还"
+        }
+      ],
+      "footprintId": "ql-784f887f89ae5e78",
+      "stay": "实录记乾隆从五月二十七日至八月二十七日驻避暑山庄，八月二十八日启程回銮。"
+    },
+    {
+      "place": "避暑山庄 · 澹泊敬诚殿",
+      "modernPlace": "河北省承德市双桥区承德避暑山庄",
+      "coordinates": [
+        117.934794,
+        40.995449
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "rehe-1780-b06cebba742127e3",
+      "year": "乾隆四十五年八月十三日",
+      "date": "乾隆四十五年八月己未",
+      "phase": "热河七旬万寿",
+      "title": "七旬正寿受贺，写《古稀说》谈归政",
+      "description": "乾隆七旬正寿在澹泊敬诚殿受贺，再到卷阿胜境赐宴。同日所载《古稀说》提到，他原定八十六岁归政，在此以前继续办理朝政。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百十二 乾隆四十五年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71112.html",
+          "excerpt": "己未。万寿节。遣官祭太庙后殿"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百十二 乾隆四十五年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71112.html",
+          "excerpt": "行庆贺礼。命随至卷阿胜境赐宴"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千一百十二 乾隆四十五年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71112.html",
+          "excerpt": "有年至八旬有六即归政。而颐志于宁寿宫"
+        }
+      ],
+      "footprintId": "ql-b06cebba742127e3"
+    },
+    {
+      "place": "圆明园",
+      "modernPlace": "北京市海淀区圆明园遗址公园",
+      "coordinates": [
+        116.300875,
+        40.006502
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "rehe-1793-f32bfea3502bfb5c",
+      "year": "乾隆五十八年五月十六日",
+      "date": "乾隆五十八年五月丁未",
+      "phase": "热河会见马戛尔尼",
+      "title": "从圆明园启程赴热河",
+      "description": "乾隆以赴木兰秋猎为由从圆明园出发。数日后，他已在热河文庙行礼。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千四百二十九 乾隆五十八年五月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71429.html",
+          "excerpt": "上以秋狝木兰自圆明园启銮"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千四百二十九 乾隆五十八年五月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71429.html",
+          "excerpt": "上诣热河文庙行礼"
+        }
+      ],
+      "footprintId": "ql-f32bfea3502bfb5c"
+    },
+    {
+      "place": "避暑山庄 · 万树园",
+      "modernPlace": "河北省承德市双桥区万树园",
+      "coordinates": [
+        117.945216,
+        40.994813
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "rehe-1793-77981acdd8b7bd6f",
+      "year": "乾隆五十八年八月初十",
+      "date": "乾隆五十八年八月初十",
+      "phase": "热河会见马戛尔尼",
+      "title": "在万树园接见马戛尔尼",
+      "description": "1793年9月14日，乾隆在避暑山庄万树园大帐接见英国正使马戛尔尼、副使斯当东，收受国书。使团同清廷随行官员、蒙古王公和缅甸使臣等一起参加宴席。英国王室收藏的资料记载，乾隆亲赠白玛瑙如意给英王，另将两柄玉如意分别赠给正、副使。乾隆还写诗记下这次会面，将英王派使来访写作「效荩诚」，即前来表达忠诚。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千四百三十四 乾隆五十八年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71434.html",
+          "excerpt": "庚午。上御万树园大幄次。＜口英＞咭唎国正使吗嘎口□尔呢。副使嘶当口□东等入觐。并同扈从王公大臣、及蒙古王贝勒贝子公额驸台吉、暨缅甸国使臣等赐宴。赏赉有差"
+        },
+        {
+          "label": "故宫博物院 · 马戛尔尼",
+          "url": "https://www.dpm.org.cn/lemmas/245204.html"
+        },
+        {
+          "label": "故宫博物院 · 《论清代有关乾隆朝英使觐见礼的记述变化》",
+          "url": "https://www.dpm.org.cn/journal/246757.html"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千四百三十四 乾隆五十八年八月 · 庚午",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71434.html",
+          "excerpt": "英＞咭唎今效荩诚"
+        },
+        {
+          "label": "英国王室收藏《如意》",
+          "url": "https://www.rct.uk/collection/stories/the-macartney-embassy-gifts-exchanged-between-george-iii-and-the-qianlong/ruyi-sceptre",
+          "note": "馆方记载了承德初见时的三件礼物，并将条目所展示的如意列为可能的使团赠品。"
+        }
+      ],
+      "footprintId": "ql-77981acdd8b7bd6f"
+    },
+    {
+      "place": "避暑山庄 · 澹泊敬诚殿",
+      "modernPlace": "河北省承德市双桥区承德避暑山庄",
+      "coordinates": [
+        117.934794,
+        40.995449
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "rehe-1793-77981acdd8b7bd6f-followup",
+      "year": "乾隆五十八年八月十三日",
+      "date": "乾隆五十八年八月癸酉",
+      "phase": "热河会见马戛尔尼",
+      "title": "三天后，英使参加万寿庆典",
+      "description": "八月初十单独接见后，初十三万寿节，马戛尔尼使团又和缅甸使臣、蒙古王公等到澹泊敬诚殿行庆贺礼。乾隆随后在卷阿胜境设宴。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千四百三十四 乾隆五十八年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71434.html",
+          "excerpt": "癸酉。万寿节。遣官祭太庙后殿"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千四百三十四 乾隆五十八年八月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71434.html",
+          "excerpt": "行庆贺礼。御卷阿胜境赐食。至乙亥皆如之"
+        }
+      ],
+      "footprintId": "ql-77981acdd8b7bd6f"
+    },
+    {
+      "place": "避暑山庄",
+      "modernPlace": "河北省承德市双桥区承德避暑山庄",
+      "coordinates": [
+        117.934794,
+        40.995449
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "rehe-1793-15093203cc9a6bea",
+      "year": "乾隆五十八年八月二十日",
+      "date": "乾隆五十八年八月二十日",
+      "phase": "热河会见马戛尔尼",
+      "title": "会见使团后，从避暑山庄回銮",
+      "description": "万寿节过后，乾隆从避暑山庄启程回銮。英国使团谋求扩大通商等诉求，最终未获清廷答应。",
+      "sources": [
+        {
+          "label": "故宫博物院 · 马戛尔尼",
+          "url": "https://www.dpm.org.cn/lemmas/245204.html"
+        },
+        {
+          "label": "英国图书馆 · 马戛尔尼使团往来文书",
+          "url": "https://searcharchives.bl.uk/catalog/041-000175334",
+          "note": "档案目录列有乾隆给乔治三世的回信和对英方请求的答复。"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千四百三十五",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71435.html",
+          "excerpt": "庚辰。上自避暑山庄回銮"
+        }
+      ],
+      "footprintId": "ql-15093203cc9a6bea"
+    },
+    {
+      "place": "北京 · 圆明园",
+      "modernPlace": "北京市海淀区圆明园遗址公园",
+      "coordinates": [
+        116.300875,
+        40.006502
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "rehe-1797-66c9c8bb9fc787c2",
+      "year": "嘉庆二年五月二十九日",
+      "date": "嘉庆二年五月戊辰",
+      "phase": "太上皇与嘉庆同赴热河",
+      "title": "以太上皇身份同嘉庆启程",
+      "description": "乾隆已把帝位传给嘉庆。此次二人从圆明园一起启程，第一天驻南石槽，随后经密云进入热河道。",
+      "sources": [
+        {
+          "label": "《清高宗实录》卷一四九六附载 · 嘉庆二年",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71496.html",
+          "excerpt": "太上皇帝同皇帝幸避暑山庄。自圆明园起銮"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千四百九十六 嘉庆二年正月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71496.html",
+          "excerpt": "是日。驻跸南石槽行宫"
+        }
+      ],
+      "footprintId": "ql-66c9c8bb9fc787c2"
+    },
+    {
+      "place": "热河 · 文庙",
+      "modernPlace": "河北省承德市双桥区",
+      "coordinates": [
+        117.943121,
+        40.974679
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "rehe-1797-27740aa111c05ef6",
+      "year": "嘉庆二年六月初五",
+      "date": "嘉庆二年六月甲戌",
+      "phase": "太上皇与嘉庆同赴热河",
+      "title": "到热河后，父子同谒文庙",
+      "description": "到热河后，太上皇与嘉庆在文庙行礼，当日驻避暑山庄。八月离开山庄前，父子又同到永佑寺。",
+      "sources": [
+        {
+          "label": "《清高宗实录》卷一四九六附载 · 嘉庆二年",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71496.html",
+          "excerpt": "太上皇帝同皇帝诣热河文庙行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千四百九十六 嘉庆二年正月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71496.html",
+          "excerpt": "是日。驻跸避暑山庄。至八月已未。皆如之"
+        },
+        {
+          "label": "中研院《清高宗实录》卷一千四百九十七　嘉慶二年七月至十二月 · 嘉慶02年08月23日(p.1045-1)",
+          "url": "https://hanchi.ihp.sinica.edu.tw/mql/login.html",
+          "excerpt": "太上皇帝同皇帝詣永佑寺行禮"
+        }
+      ],
+      "footprintId": "ql-27740aa111c05ef6",
+      "stay": "六月甲戌到避暑山庄，八月庚申从山庄回銮。"
+    },
+    {
+      "place": "热河 · 避暑山庄",
+      "modernPlace": "河北省承德市双桥区避暑山庄",
+      "coordinates": [
+        117.941225,
+        40.983925
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "rehe-1797-8e8b0b56eacf3ba2",
+      "year": "嘉庆二年八月二十四日",
+      "date": "嘉庆二年八月庚申",
+      "phase": "太上皇与嘉庆同赴热河",
+      "title": "同诣永佑寺之后，启程回京",
+      "description": "离开山庄前一天，嘉庆陪太上皇乾隆到永佑寺行礼。八月二十四日父子启程返京。嘉庆朝实录还记下临行这一天的三处活动，先到文庙瞻礼，再到关帝庙、城隍庙拈香。六天后两人到达圆明园。",
+      "sources": [
+        {
+          "label": "中研院《清高宗实录》卷一千四百九十七　嘉慶二年七月至十二月 · 嘉慶02年08月23日(p.1045-1)",
+          "url": "https://hanchi.ihp.sinica.edu.tw/mql/login.html",
+          "excerpt": "太上皇帝同皇帝詣永佑寺行禮"
+        },
+        {
+          "label": "中研院《清高宗实录》卷一千四百九十七　嘉慶二年七月至十二月 · 嘉慶02年08月24日(p.1045-2)",
+          "url": "https://hanchi.ihp.sinica.edu.tw/mql/login.html",
+          "excerpt": "太上皇帝同皇帝自避暑山莊迴鑾"
+        },
+        {
+          "label": "中研院《清高宗实录》卷一千四百九十七　嘉慶二年七月至十二月 · 嘉慶02年08月30日(p.1046-1)",
+          "url": "https://hanchi.ihp.sinica.edu.tw/mql/login.html",
+          "excerpt": "太上皇帝同皇帝還圓明園"
+        },
+        {
+          "label": "《清实录》嘉庆朝实录 卷之二十一 嘉庆二年八月 · 己未",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E5%98%89%E5%BA%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B7021.html",
+          "excerpt": "上侍太上皇帝诣永佑寺行礼"
+        },
+        {
+          "label": "《清实录》嘉庆朝实录 卷之二十一 嘉庆二年八月 · 庚申",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E5%98%89%E5%BA%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B7021.html",
+          "excerpt": "上侍太上皇帝自避暑山庄回銮。诣文庙瞻礼。关帝庙城隍庙拈香"
+        }
+      ],
+      "footprintId": "ql-8e8b0b56eacf3ba2"
+    },
+    {
+      "place": "北京 · 香山静宜园",
+      "modernPlace": "北京市海淀区香山公园",
+      "coordinates": [
+        116.188746,
+        39.990107
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "wutai-1746-26f64ae55e997765",
+      "year": "乾隆十一年九月初十",
+      "date": "乾隆十一年九月癸卯",
+      "phase": "第一次西巡五台山",
+      "title": "从香山静宜园启程",
+      "description": "乾隆陪皇太后从香山的静宜园启程。车驾先赴易州拜谒雍正泰陵，再向五台山区行进。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百七十四 乾隆十一年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70274.html",
+          "excerpt": "上奉皇太后自静宜园启銮"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百七十四 乾隆十一年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70274.html",
+          "excerpt": "幸五台山"
+        }
+      ],
+      "footprintId": "ql-26f64ae55e997765"
+    },
+    {
+      "place": "易州 · 清西陵泰陵",
+      "modernPlace": "河北省保定市易县",
+      "coordinates": [
+        115.497487,
+        39.350219
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "wutai-1746-943291b3b1bcdc96",
+      "year": "乾隆十一年九月十四日",
+      "date": "乾隆十一年九月丁未",
+      "phase": "第一次西巡五台山",
+      "title": "在泰陵步行入陵，亲自奠祭",
+      "description": "乾隆奉皇太后拜祭父亲雍正。未到碑亭便下轿，步入陵门，再到宝城前亲自奠祭。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百七十四 乾隆十一年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70274.html",
+          "excerpt": "上奉皇太后恭谒泰陵。未至碑亭。即降舆恸哭。步入隆恩门。至宝城前行礼躬奠哀恸"
+        }
+      ],
+      "footprintId": "ql-943291b3b1bcdc96"
+    },
+    {
+      "place": "山西 · 五台山",
+      "modernPlace": "山西省忻州市五台县五台山",
+      "coordinates": [
+        113.631938,
+        38.948728
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "wutai-1746-27bec9d18a54387b",
+      "year": "乾隆十一年九月二十三日",
+      "date": "乾隆十一年九月丙辰",
+      "phase": "第一次西巡五台山",
+      "title": "首次驻五台，下令减免来年田赋",
+      "description": "乾隆首次驻五台，在上谕中说随驾供应由官款支出，安营和清整道路仍要用地方人力。他因此下令减免五台县下一年地丁钱粮的三成，交山西巡抚执行。地丁钱粮是官府按定额征收的税赋。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百七十五 乾隆十一年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70275.html",
+          "excerpt": "且五台系初次驻跸"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百七十五 乾隆十一年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70275.html",
+          "excerpt": "著将该县乾隆丁卯年应徵地丁钱粮。蠲免十分之三"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百七十五 乾隆十一年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70275.html",
+          "excerpt": "上奉皇太后自五台回跸"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百七十五 乾隆十一年九月 · 丙辰",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70275.html",
+          "excerpt": "一切供应。皆动支正项"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百七十五 乾隆十一年九月 · 丙辰",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70275.html",
+          "excerpt": "惟是安营除道。未免有资民力"
+        }
+      ],
+      "footprintId": "ql-27bec9d18a54387b",
+      "stay": "九月丙辰已驻五台，庚申离开。"
+    },
+    {
+      "place": "正定 · 滹沱河",
+      "modernPlace": "河北省石家庄市正定县",
+      "coordinates": [
+        114.57043,
+        38.14699
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "wutai-1746-d4348647661bd263",
+      "year": "乾隆十一年十月初五",
+      "date": "乾隆十一年十月丁卯",
+      "phase": "第一次西巡五台山",
+      "title": "回程到正定查看滹沱河堤",
+      "description": "车驾从五台回程进入直隶，在正定查看滹沱河的堤防。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百七十六 乾隆十一年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70276.html",
+          "excerpt": "上阅滹沱河堤工"
+        }
+      ],
+      "footprintId": "ql-d4348647661bd263"
+    },
+    {
+      "place": "庆都县（今望都）",
+      "modernPlace": "河北省保定市望都县",
+      "coordinates": [
+        115.15542,
+        38.696221
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "wutai-1746-45dad2ad70539104",
+      "year": "乾隆十一年十月初八",
+      "date": "乾隆十一年十月庚午",
+      "phase": "第一次西巡五台山",
+      "title": "把庆都县改回望都县",
+      "description": "乾隆在上谕中说，正定回程经过的庆都县与传说中尧母同名，因避讳下令改回旧称望都。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百七十六 乾隆十一年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70276.html",
+          "excerpt": "朕自正定回銮。固城祁水之间。有县焉。与尧母同名。虽述古之义也。触目踟躇。于意弗安。其易之。仍为望都"
+        }
+      ],
+      "footprintId": "ql-45dad2ad70539104"
+    },
+    {
+      "place": "保定 · 莲池书院",
+      "modernPlace": "河北省保定市莲池区莲池书院",
+      "coordinates": [
+        115.499068,
+        38.857779
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "wutai-1746-3aa1272eac02b99e",
+      "year": "乾隆十一年十月初十",
+      "date": "乾隆十一年十月壬申",
+      "phase": "第一次西巡五台山",
+      "title": "在保定阅兵，为书院题匾",
+      "description": "乾隆先在教场阅兵，又赐莲池书院匾额「绪式濂溪」。濂溪是北宋理学家周敦颐的号。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百七十六 乾隆十一年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70276.html",
+          "excerpt": "上幸教场阅兵"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之二百七十六 乾隆十一年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70276.html",
+          "excerpt": "赐莲池书院御书扁曰绪式濂溪"
+        }
+      ],
+      "footprintId": "ql-3aa1272eac02b99e"
+    },
+    {
+      "place": "京师",
+      "modernPlace": "北京市",
+      "coordinates": [
+        116.407387,
+        39.904179
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "wutai-1792-9236d9d1c8fae43d",
+      "year": "乾隆五十七年三月初八",
+      "date": "乾隆五十七年三月丁丑",
+      "phase": "第六次西巡五台山",
+      "title": "启程西巡，先减免沿途田赋",
+      "description": "乾隆出京先祭泰陵、泰东陵，随后赴五台山。他宣布减免沿途地方本年地丁钱粮三成，又免掉大兴、安肃等八州县灾民历年向官府借的米、麦、谷，共三万四千五百五十四石有余。驻五台时，他另把五台县当年免税的比例定为五成。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十八 乾隆五十七年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71398.html",
+          "excerpt": "丁丑。上启銮。谒泰陵、泰东陵。巡幸五台"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十八 乾隆五十七年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71398.html",
+          "excerpt": "所有沿途经过地方。著加恩蠲免本年地丁钱粮十分之三"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十八 乾隆五十七年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71398.html",
+          "excerpt": "朕此次恭谒西陵。巡幸五台。经过直隶地方。已加恩蠲免本年地丁钱粮十分之三。惟念经过各州县、尚有节年因灾出借米谷各项。若仍令一并带徵。小民输将未免拮据。著再加恩将大兴、安肃、新乐、正定、定州、望都、清苑、新城等八州县、未完节年因灾出借米麦谷三万四千五百五十四石零。概行豁免"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十八 乾隆五十七年三月 · 癸未",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71398.html",
+          "excerpt": "未完节年因灾出借米麦谷三万四千五百五十四石零。概行豁免"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十九 乾隆五十七年三月 · 庚寅",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71399.html",
+          "excerpt": "所有五台一县、本年地丁钱粮。著加恩蠲免十分之五"
+        }
+      ],
+      "footprintId": "ql-9236d9d1c8fae43d"
+    },
+    {
+      "place": "易州 · 清西陵",
+      "modernPlace": "河北省保定市易县",
+      "coordinates": [
+        115.497487,
+        39.350219
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "wutai-1792-b725f80627fd9daf",
+      "year": "乾隆五十七年三月十二日",
+      "date": "乾隆五十七年三月辛巳",
+      "phase": "第六次西巡五台山",
+      "title": "先谒泰陵和泰东陵",
+      "description": "乾隆在清西陵拜祭父亲雍正和母亲孝圣宪皇后，均在陵前下轿步行、亲自奠祭。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十八 乾隆五十七年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71398.html",
+          "excerpt": "上谒泰陵、泰东陵。俱未至碑亭。即降舆恸哭。步入隆恩门。诣宝城前行礼。躬奠哀恸"
+        }
+      ],
+      "footprintId": "ql-b725f80627fd9daf"
+    },
+    {
+      "place": "五台山 · 台怀",
+      "modernPlace": "山西省忻州市五台县",
+      "coordinates": [
+        113.255419,
+        38.728056
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "wutai-1792-4544adb55b2ca3c7",
+      "year": "乾隆五十七年三月二十二日",
+      "date": "乾隆五十七年三月辛卯",
+      "phase": "第六次西巡五台山",
+      "title": "翻过长城岭，在台怀两寺拈香",
+      "description": "乾隆翻过长城岭，当日到台怀菩萨顶和殊像寺拈香，下午下雪。驻山期间又逢雨雪，留京官员却说京城只飘了点小雨。乾隆担心京畿春耕缺水，命京城一旦下足雨便由驿马立即报告。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十九 乾隆五十七年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71399.html",
+          "excerpt": "于二十日过长城岭。风日暄和"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十九 乾隆五十七年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71399.html",
+          "excerpt": "即诣菩萨顶殊相寺拈香瞻礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十九 乾隆五十七年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71399.html",
+          "excerpt": "著留京王大臣据实覆奏。以慰廑怀"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十九 乾隆五十七年三月 · 辛卯",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71399.html",
+          "excerpt": "是日、驻跸菩萨顶行宫。至乙未皆如之"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十九 乾隆五十七年三月 · 戊戌",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71399.html",
+          "excerpt": "京师自入春以来。总未得有透雨"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十九 乾隆五十七年三月 · 戊戌",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71399.html",
+          "excerpt": "如日内得有雨泽。即行由驿驰奏"
+        }
+      ],
+      "footprintId": "ql-4544adb55b2ca3c7",
+      "stay": "从辛卯到乙未，《实录》连续五天记为驻菩萨顶行宫。"
+    },
+    {
+      "place": "五台山 · 台麓寺行宫",
+      "modernPlace": "山西省忻州市五台县",
+      "coordinates": [
+        113.255419,
+        38.728056
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "wutai-1792-5207b9494ac5d339",
+      "year": "乾隆五十七年三月二十七日",
+      "date": "乾隆五十七年三月丙申",
+      "phase": "第六次西巡五台山",
+      "title": "追究台麓寺行宫漏设岗哨",
+      "description": "乾隆在返程上谕里说，前一晚台麓寺行宫北墙外没设岗哨，也没按时传更。他命议处负责的前锋统领、护军统领等人，并要求往后每次行围重申这道规矩。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十九 乾隆五十七年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71399.html",
+          "excerpt": "朕昨日驻跸台麓寺行宫。因北垣外并未设堆拨。亦未传筹"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百九十九 乾隆五十七年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71399.html",
+          "excerpt": "著每次行围时。令总理行营事务处。及护军统领等。务将此旨宣示一次"
+        }
+      ],
+      "footprintId": "ql-5207b9494ac5d339"
+    },
+    {
+      "place": "正定 · 滹沱河",
+      "modernPlace": "河北省石家庄市正定县",
+      "coordinates": [
+        114.57043,
+        38.14699
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "wutai-1792-e6c43848610eb6ea",
+      "year": "乾隆五十七年四月初六",
+      "date": "乾隆五十七年四月甲辰",
+      "phase": "第六次西巡五台山",
+      "title": "在正定祭河神、察看滹沱河",
+      "description": "离开五台山后，乾隆到正定，在河神庙行礼并察看滹沱河。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千四百",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71400.html",
+          "excerpt": "上诣河神庙行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千四百",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71400.html",
+          "excerpt": "阅滹沱河"
+        }
+      ],
+      "footprintId": "ql-e6c43848610eb6ea"
+    },
+    {
+      "place": "京师",
+      "modernPlace": "北京市",
+      "coordinates": [
+        116.407387,
+        39.904179
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "shandong-1748-2a1102f9d7078411",
+      "year": "乾隆十三年二月初三",
+      "date": "乾隆十三年二月丁巳",
+      "phase": "山东东巡",
+      "title": "乾隆奉皇太后自京师东巡",
+      "description": "皇太后和孝贤皇后随行，车驾从京师出发，取道直隶前往山东。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百八 乾隆十三年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70308.html",
+          "excerpt": "奉皇太后东巡。车驾发京师"
+        },
+        {
+          "label": "故宫博物院 · 《乾隆家庭面面观》",
+          "url": "https://www.dpm.org.cn/court/talk/204892.html"
+        }
+      ],
+      "footprintId": "ql-2a1102f9d7078411"
+    },
+    {
+      "place": "曲阜 · 孔庙",
+      "modernPlace": "山东省济宁市曲阜市",
+      "coordinates": [
+        116.986212,
+        35.581933
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "shandong-1748-b7d29f4fa6bfbedb",
+      "year": "乾隆十三年二月二十四日",
+      "date": "乾隆十三年二月戊寅",
+      "phase": "山东东巡",
+      "title": "初抵曲阜，为孔庙题匾",
+      "description": "到曲阜的第一天，乾隆走访文庙，为大成殿题「时中立极」，为诗礼堂题「则古称先」。次日正式祭孔。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百九",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70309.html",
+          "excerpt": "驾临曲阜。诣文庙。周览良久"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百九",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70309.html",
+          "excerpt": "御书大成殿扁曰时中立极"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百九",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70309.html",
+          "excerpt": "诗礼堂扁曰则古称先"
+        }
+      ],
+      "footprintId": "ql-b7d29f4fa6bfbedb"
+    },
+    {
+      "place": "曲阜 · 孔庙与孔林",
+      "modernPlace": "山东省济宁市曲阜市",
+      "coordinates": [
+        116.986212,
+        35.581933
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "shandong-1748-4f4ef7e2877c610b",
+      "year": "乾隆十三年二月二十五日",
+      "date": "乾隆十三年二月己卯",
+      "phase": "山东东巡",
+      "title": "在曲阜祭孔，到孔林墓前奠酒",
+      "description": "乾隆到孔庙行释奠礼，即古代祭祀先师的礼仪。随后到孔林，步入孔子墓门，在墓前奠酒行礼。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百九",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70309.html",
+          "excerpt": "上诣先师庙释奠。至大成门。降舆。步入。行三跪九拜礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百九",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70309.html",
+          "excerpt": "驾谒孔林。至墓门。降舆步入。墓前北面跪。三酹酒毕。行三拜礼"
+        }
+      ],
+      "footprintId": "ql-4f4ef7e2877c610b"
+    },
+    {
+      "place": "曲阜 · 诗礼堂",
+      "modernPlace": "山东省济宁市曲阜市",
+      "coordinates": [
+        116.986212,
+        35.581933
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "shandong-1748-4b44417bf251a2ff",
+      "year": "乾隆十三年二月二十五日",
+      "date": "乾隆十三年二月己卯",
+      "phase": "山东东巡",
+      "title": "祭孔当天，在诗礼堂听孔氏后人讲经",
+      "description": "乾隆祭孔后到诗礼堂，听举人孔继汾讲《中庸》里的治国九条准则，听贡生孔继涑讲《周易》临卦。讲完后，他当场训示衍圣公孔昭焕等孔氏后人要修身慎行，又赐宴，赏孔昭焕经史书籍、蟒衣和貂裘等。他也仿康熙旧例把曲柄黄伞留在孔庙供奉。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百九",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70309.html",
+          "excerpt": "上诣诗礼堂。命举人孔继汾进讲中庸凡为天下国家有九经节。贡生孔继涑进讲周易临卦象辞"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百九",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70309.html",
+          "excerpt": "其以曲柄黄伞留于庙中。永光秩祀"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百九 · 己卯",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70309.html",
+          "excerpt": "命举人孔继汾进讲中庸凡为天下国家有九经节。贡生孔继涑进讲周易临卦象辞"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百九 · 己卯",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70309.html",
+          "excerpt": "其务学道敦伦。修身慎行"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百九 · 己卯",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70309.html",
+          "excerpt": "赐衍圣公博士等宴"
+        }
+      ],
+      "footprintId": "ql-4b44417bf251a2ff"
+    },
+    {
+      "place": "泰安 · 岱庙",
+      "modernPlace": "山东省泰安市泰山区岱庙",
+      "coordinates": [
+        117.131309,
+        36.194025
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "shandong-1748-7d6ad7f8160103cf",
+      "year": "乾隆十三年二月二十九日",
+      "date": "乾隆十三年二月二十九日",
+      "phase": "山东东巡",
+      "title": "在岱庙致祭，陪皇太后登泰山",
+      "description": "到泰安后，乾隆先看岱岳庙，次日亲祭泰山神，并奉皇太后的车驾登泰山。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百九",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70309.html",
+          "excerpt": "上诣岱岳庙致祭。奉皇太后銮舆登岱"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百九",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70309.html",
+          "excerpt": "上至泰安府。诣岱岳庙。周览良久"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "今于三月初二日。起銮前往济南"
+        }
+      ],
+      "footprintId": "ql-7d6ad7f8160103cf",
+      "stay": "二月二十八日到泰安，二十九日登山，三月初二启程赴济南。"
+    },
+    {
+      "place": "济南府",
+      "modernPlace": "山东省济南市历下区",
+      "coordinates": [
+        117.07632,
+        36.666395
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "shandong-1748-6fb2ca913554f5ae",
+      "year": "乾隆十三年三月初五",
+      "date": "乾隆十三年三月己丑",
+      "phase": "山东东巡",
+      "title": "在济南阅三营兵，亲自射箭",
+      "description": "乾隆在济南检阅济南、青州、兖州三营兵士，亲自拉弓连发。此行也先后到趵突泉、帝舜庙和历下亭。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "奉皇太后阅济南、青州、兖州、三营兵。上亲御弓矢。连发皆中的"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "驾至济南府。幸趵突泉"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "诣帝舜庙行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "上阅济南府城。幸历下亭"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "上幸趵突泉"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "是日驻跸王家庄"
+        }
+      ],
+      "footprintId": "ql-6fb2ca913554f5ae",
+      "stay": "三月初四到济南府，至初七仍有城内活动记载。"
+    },
+    {
+      "place": "德州 · 舟次",
+      "modernPlace": "山东省德州市德城区",
+      "coordinates": [
+        116.299558,
+        37.451051
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "shandong-1748-4f957d532017f9e6",
+      "year": "乾隆十三年三月十一日",
+      "date": "乾隆十三年三月乙未",
+      "phase": "山东东巡",
+      "title": "孝贤皇后在德州舟中去世",
+      "description": "东巡回程到德州，当夜亥时，孝贤皇后富察氏在舟中去世。乾隆上皇太后御舟禀告，太后亲自前来看视。乾隆命允禄、弘昼陪太后缓行回京。次日他向天下颁谕，追述皇后在济南染病、稍有好转后曾劝他起程，并命丧仪回到京城再办。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "乙未。驾至德州登舟。亥刻。皇后崩。上诣皇太后御舟奏闻"
+        },
+        {
+          "label": "故宫博物院 · 《乾隆家庭面面观》",
+          "url": "https://www.dpm.org.cn/court/talk/204892.html"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "上命庄亲王允禄、和亲王弘昼、恭奉皇太后御舟缓程回京"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "上驻跸德州水次。至丁酉、皆如之"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月 · 丙申",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "忽在济南。微感寒疾。将息数天。已觉渐愈"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月 · 丙申",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "一应典礼。至京举行"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百十 乾隆十三年三月 · 乙未",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70310.html",
+          "excerpt": "上驻跸德州水次。至丁酉、皆如之"
+        }
+      ],
+      "footprintId": "ql-4f957d532017f9e6",
+      "stay": "乾隆在德州水边连续停驻三日。"
+    },
+    {
+      "place": "易州 · 清西陵泰陵",
+      "modernPlace": "河北省保定市易县",
+      "coordinates": [
+        115.497487,
+        39.350219
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "henan-1750-1170fd34cab38a03",
+      "year": "乾隆十五年九月初三",
+      "date": "乾隆十五年九月壬寅",
+      "phase": "巡河南与登封祭中岳",
+      "title": "陪皇太后祭泰陵后南下",
+      "description": "赴河南前，乾隆陪皇太后拜谒雍正的泰陵，未到碑亭便下轿步行，亲自在陵寝前奠祭。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十二 乾隆十五年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70372.html",
+          "excerpt": "上奉皇太后谒泰陵。未至碑亭。即降舆恸哭。步入隆恩门。诣宝城前行礼。躬奠哀恸"
+        }
+      ],
+      "footprintId": "ql-1170fd34cab38a03"
+    },
+    {
+      "place": "正定府",
+      "modernPlace": "河北省石家庄市正定县",
+      "coordinates": [
+        114.57043,
+        38.14699
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "henan-1750-2c2491de963a54de",
+      "year": "乾隆十五年九月初十",
+      "date": "乾隆十五年九月己酉",
+      "phase": "巡河南与登封祭中岳",
+      "title": "在正定府北门外阅兵",
+      "description": "南行经过正定，乾隆前往府城北门外检阅军队。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十二 乾隆十五年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70372.html",
+          "excerpt": "幸正定府北门外阅兵"
+        }
+      ],
+      "footprintId": "ql-2c2491de963a54de"
+    },
+    {
+      "place": "汤阴 · 精忠庙",
+      "modernPlace": "河南省安阳市汤阴县",
+      "coordinates": [
+        114.357686,
+        35.925155
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "henan-1750-92b4715b8035e08c",
+      "year": "乾隆十五年九月十八日",
+      "date": "乾隆十五年九月丁巳",
+      "phase": "巡河南与登封祭中岳",
+      "title": "在安阳行礼，去汤阴岳飞庙",
+      "description": "进入河南，乾隆先到彰德府文庙行礼，同日到汤阴精忠庙。精忠庙纪念南宋将领岳飞。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十三 乾隆十五年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70373.html",
+          "excerpt": "上至彰德府。诣文庙行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十三 乾隆十五年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70373.html",
+          "excerpt": "幸精忠庙"
+        }
+      ],
+      "footprintId": "ql-92b4715b8035e08c"
+    },
+    {
+      "place": "辉县 · 百泉",
+      "modernPlace": "河南省新乡市辉县市",
+      "coordinates": [
+        113.80572,
+        35.462964
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "henan-1750-8003f252c5d1a21a",
+      "year": "乾隆十五年九月二十二日",
+      "date": "乾隆十五年九月辛酉",
+      "phase": "巡河南与登封祭中岳",
+      "title": "为百泉孔子庙与河神庙题匾",
+      "description": "乾隆赐辉县百泉孔子庙「至教永垂」匾，又为河神庙题「利济中州」。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十三 乾隆十五年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70373.html",
+          "excerpt": "御书百泉孔子庙扁曰至教永垂。河神庙、曰利济中州"
+        }
+      ],
+      "footprintId": "ql-8003f252c5d1a21a"
+    },
+    {
+      "place": "河南 · 丰乐镇一带",
+      "modernPlace": "河南省新乡市获嘉县",
+      "coordinates": [
+        113.657551,
+        35.260153
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "henan-1750-a1c3507448b41843",
+      "year": "乾隆十五年九月二十四日",
+      "date": "乾隆十五年九月癸亥",
+      "phase": "巡河南与登封祭中岳",
+      "title": "见晚禾歉收，加免税粮",
+      "description": "乾隆在上谕里区分了夏麦丰收和晚禾歉收两种情况。路过地区原已减免三成税粮，歉收处追加到五成，交巡抚分地核查。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十三 乾隆十五年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70373.html",
+          "excerpt": "数日所过州县。体察农功。夏麦告丰。晚禾觉歉"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十三 乾隆十五年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70373.html",
+          "excerpt": "其歉收之处。著再加恩、统前蠲免十分之五"
+        }
+      ],
+      "footprintId": "ql-a1c3507448b41843"
+    },
+    {
+      "place": "洛阳 · 关林",
+      "modernPlace": "河南省洛阳市洛龙区关林",
+      "coordinates": [
+        112.474575,
+        34.610186
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "henan-1750-c7052001c2135315",
+      "year": "乾隆十五年九月二十九日",
+      "date": "乾隆十五年九月戊辰",
+      "phase": "巡河南与登封祭中岳",
+      "title": "到洛阳关帝庙行礼",
+      "description": "乾隆到洛阳关帝庙行礼，随后车驾往登封。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十三 乾隆十五年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70373.html",
+          "excerpt": "上至关帝庙行礼"
+        }
+      ],
+      "footprintId": "ql-c7052001c2135315"
+    },
+    {
+      "place": "登封 · 少林寺行宫",
+      "modernPlace": "河南省郑州市登封市",
+      "coordinates": [
+        113.05056,
+        34.454877
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "henan-1750-2c39b2cd48d75997",
+      "year": "乾隆十五年九月三十日",
+      "date": "乾隆十五年九月己巳",
+      "phase": "巡河南与登封祭中岳",
+      "title": "在少林寺行宫停驻四天",
+      "description": "少林寺方丈室曾被用作乾隆此行的住所。《实录》记录了他在少林寺行宫连续四日停驻。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十三 乾隆十五年九月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70373.html",
+          "excerpt": "是日、驻跸少林寺行宫。至壬申皆如之"
+        },
+        {
+          "label": "河南省政府 · 登封少林寺",
+          "url": "https://ytsc.rootinhenan.gov.cn/sitesources/ytsc/page_pc/hnly/zywh/articlec31a075ac00d4b6a9c2fc9dbb4395e4d.html"
+        }
+      ],
+      "footprintId": "ql-2c39b2cd48d75997",
+      "stay": "九月己巳至壬申，共4日。"
+    },
+    {
+      "place": "登封 · 嵩阳书院",
+      "modernPlace": "河南省郑州市登封市嵩阳书院",
+      "coordinates": [
+        113.033552,
+        34.480289
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "henan-1750-e07b9edbeb13711a",
+      "year": "乾隆十五年十月初一",
+      "date": "乾隆十五年十月庚午",
+      "phase": "巡河南与登封祭中岳",
+      "title": "访嵩阳书院，次日亲祭中岳",
+      "description": "乾隆先到嵩阳书院，次日到中岳庙祭祀嵩山山神，并巡幸嵩山。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十四 乾隆十五年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70374.html",
+          "excerpt": "○上幸嵩阳书院"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十四 乾隆十五年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70374.html",
+          "excerpt": "○辛未。上诣中岳庙致祭"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十四 乾隆十五年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70374.html",
+          "excerpt": "○幸嵩山"
+        }
+      ],
+      "footprintId": "ql-e07b9edbeb13711a"
+    },
+    {
+      "place": "开封 · 古吹台",
+      "modernPlace": "河南省开封市鼓楼区",
+      "coordinates": [
+        114.348356,
+        34.788473
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "henan-1750-6eea264294e4bc1b",
+      "year": "乾隆十五年十月初九",
+      "date": "乾隆十五年十月戊寅",
+      "phase": "巡河南与登封祭中岳",
+      "title": "在开封阅兵后到古吹台",
+      "description": "乾隆驻开封府行宫，检阅军队，次日到古吹台。驻开封期间，他已在筹备次年的第一次南巡，派兆惠、努三从开封乘驿马先往江浙沿线，复查地方筹备的道路、桥梁，并告诫沿途督抚从简安排供给。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十四 乾隆十五年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70374.html",
+          "excerpt": "○是日。驻跸开封府行宫"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十四 乾隆十五年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70374.html",
+          "excerpt": "丁丑。上阅兵"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十四 乾隆十五年十月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70374.html",
+          "excerpt": "○戊寅。上幸古吹台"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十四 乾隆十五年十月 · 甲戌",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70374.html",
+          "excerpt": "著兆惠、努三、就近自开封府驰驿前往"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之三百七十四 乾隆十五年十月 · 甲戌",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70374.html",
+          "excerpt": "一切供顿。办理务从简朴"
+        }
+      ],
+      "footprintId": "ql-6eea264294e4bc1b"
+    },
+    {
+      "place": "圆明园",
+      "modernPlace": "北京市海淀区",
+      "coordinates": [
+        116.2977,
+        39.959893
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "tianjin-1773-14bef2b78f4304a5",
+      "year": "乾隆三十八年三月初三",
+      "date": "乾隆三十八年三月壬辰",
+      "phase": "巡天津与文安水乡",
+      "title": "从圆明园出发",
+      "description": "乾隆从圆明园出发，先到永定河一带，再由直隶赴天津。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十八 乾隆三十八年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70928.html",
+          "excerpt": "上自圆明园启銮"
+        }
+      ],
+      "footprintId": "ql-14bef2b78f4304a5"
+    },
+    {
+      "place": "京畿 · 永定河堤",
+      "modernPlace": "北京市丰台区",
+      "coordinates": [
+        116.286726,
+        39.858538
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "tianjin-1773-9f6453d91ab2b05f",
+      "year": "乾隆三十八年三月初四",
+      "date": "乾隆三十八年三月癸巳",
+      "phase": "巡天津与文安水乡",
+      "title": "出京第二天察看永定河堤",
+      "description": "乾隆出京第二天看永定河堤，下令在南北两岸堤内近堤脚处及堤内村庄栽柳。他还命延长金门闸的挑水坝，在北村、求贤照样各筑一座，用来把水流引离堤岸。直隶总督周元理后来奏报，柳树在清明前已经种齐，还要查成活数，枯损处补种。天津回程，乾隆又去察看了永定河下口的堤防。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十八 乾隆三十八年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70928.html",
+          "excerpt": "上阅视永定河堤"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "上阅视永定河下口堤"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月 · 己未",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "永定河南北两岸、堤里近根处。俱著种植卧柳"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月 · 己未",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "现令将每汛种柳若干。成活若干。查报"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月 · 己未",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "金门闸挑水坝。再行加长"
+        }
+      ],
+      "footprintId": "ql-9f6453d91ab2b05f"
+    },
+    {
+      "place": "天津府",
+      "modernPlace": "天津市",
+      "coordinates": [
+        117.201509,
+        39.085318
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "tianjin-1773-9c25d6dc254badaa",
+      "year": "乾隆三十八年三月二十日",
+      "date": "乾隆三十八年三月己酉",
+      "phase": "巡天津与文安水乡",
+      "title": "离天津时下谕免除民欠",
+      "description": "乾隆奉皇太后从天津返程。当日上谕追述，此行已免除宛平等沿途二十州县和天津所属地区多年缓征的银、米、豆、谷欠项。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "上奉皇太后自天津回銮"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "业将沿途经过之宛平等二十州县及天津阖属未完节年缓带民欠银米豆谷概予蠲免"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "是日、驻跸天津府行宫。至戊申、皆如之"
+        }
+      ],
+      "footprintId": "ql-9c25d6dc254badaa",
+      "stay": "三月乙巳到戊申驻天津府行宫，共4日，己酉启程回銮。"
+    },
+    {
+      "place": "文安 · 大洼",
+      "modernPlace": "河北省廊坊市文安县",
+      "coordinates": [
+        116.457628,
+        38.873185
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "tianjin-1773-6f5a82fca4ca2a38",
+      "year": "乾隆三十八年三月二十一日",
+      "date": "乾隆三十八年三月庚戌",
+      "phase": "巡天津与文安水乡",
+      "title": "文安大洼积水，改按水情征粮",
+      "description": "乾隆早年经过文安大洼，水退时见过春麦，后来再来又见连片积水。这次他叫直隶总督周元理查明被淹地亩。周元理等回奏，水涨时村民捕鱼，水退后复种稻粱，若每块田永久免税，复耕时容易争田界。乾隆遂按水情定税，水大则全免，水小则减收，退水复耕有收成再照额征缴。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "三十二年、经行阅视。业已遍种春麦"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "此次所见。仍复汪洋一片"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "水大则全行蠲除。水小则量为减赋。若水涸耕种有收。仍按额徵输"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月 · 庚戌",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "每遇积水未消时。村民捕鱼为业。水涸后普种稻粱"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月 · 庚戌",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "若将粮额概行豁除。则水涸人思报垦。转无定界。易启争端"
+        }
+      ],
+      "footprintId": "ql-6f5a82fca4ca2a38"
+    },
+    {
+      "place": "南苑",
+      "modernPlace": "北京市大兴区",
+      "coordinates": [
+        116.341483,
+        39.726917
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "tianjin-1773-342076f9d25869bb",
+      "year": "乾隆三十八年三月二十五日",
+      "date": "乾隆三十八年三月甲寅",
+      "phase": "巡天津与文安水乡",
+      "title": "北返到南苑行围",
+      "description": "车驾查完永定河下口后，回到京南的南苑行围。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "上幸南苑行围"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之九百二十九 乾隆三十八年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B70929.html",
+          "excerpt": "上阅视永定河下口堤"
+        }
+      ],
+      "footprintId": "ql-342076f9d25869bb"
+    },
+    {
+      "place": "京师",
+      "modernPlace": "北京市",
+      "coordinates": [
+        116.407387,
+        39.904179
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "shandong-1790-99d0c85d11b105f4",
+      "year": "乾隆五十五年二月初八",
+      "date": "乾隆五十五年二月己未",
+      "phase": "晚年巡山东与运河回銮",
+      "title": "出京前往山东，三位皇子随行",
+      "description": "乾隆启程后先谒东陵、西陵，再往山东。随驾的有永瑆、颙琰和永璘，其中皇十五子颙琰后来即位为嘉庆皇帝。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百四十八 乾隆五十五年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71348.html",
+          "excerpt": "己未。上启銮。谒东陵、西陵。巡幸山东。命皇十一子永瑆、皇十五子颙琰、皇十七子永璘、随驾"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百四十八 乾隆五十五年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71348.html",
+          "excerpt": "是日、驻跸烟郊行宫"
+        }
+      ],
+      "footprintId": "ql-99d0c85d11b105f4"
+    },
+    {
+      "place": "德州 · 运河浮桥",
+      "modernPlace": "山东省德州市德城区",
+      "coordinates": [
+        116.299558,
+        37.451051
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "shandong-1790-6a501ae33add81b0",
+      "year": "乾隆五十五年二月二十六日",
+      "date": "乾隆五十五年二月丁丑",
+      "phase": "晚年巡山东与运河回銮",
+      "title": "过德州浮桥，追查漕粮起卸",
+      "description": "乾隆过德州浮桥时，看见扬州运粮船已在北上，通州粮坝却迟迟没报卸粮数。他传旨责备仓场官员苏凌阿和刘秉恬，命运粮船随到随卸，卸完立即放空船返程，并逐批报数。后来奏报山东、河南两省的漕粮已在三月初十全部卸完，比上年早一个多月，乾隆命有关部门按功议赏。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百四十九 乾隆五十五年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71349.html",
+          "excerpt": "本日朕驻跸德州。经过运河浮桥"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百四十九 乾隆五十五年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71349.html",
+          "excerpt": "务须随到随卸。即日催令回空"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百四十九 乾隆五十五年二月 · 丁丑",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71349.html",
+          "excerpt": "苏凌阿、刘秉恬、俱著传旨申饬"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百四十九 乾隆五十五年二月 · 丁丑",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71349.html",
+          "excerpt": "务须随到随卸。即日催令回空"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百五十一 乾隆五十五年三月 · 丙申",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71351.html",
+          "excerpt": "于三月初十日、业经全数起竣。依限回空。比较上年。较早月余"
+        }
+      ],
+      "footprintId": "ql-6a501ae33add81b0"
+    },
+    {
+      "place": "泰安 · 泰山",
+      "modernPlace": "山东省泰安市泰山区泰山",
+      "coordinates": [
+        117.109215,
+        36.257296
+      ],
+      "precisionLevel": "site",
+      "confidence": "confirmed",
+      "id": "shandong-1790-39845a7e8ca3104f",
+      "year": "乾隆五十五年三月初五",
+      "date": "乾隆五十五年三月乙酉",
+      "phase": "晚年巡山东与运河回銮",
+      "title": "登泰山，让随行皇子同礼",
+      "description": "乾隆从泰安府行宫出发登山，命皇子随同到碧霞宫瞻礼。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百五十 乾隆五十五年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71350.html",
+          "excerpt": "上登岱。命诸皇子、随诣碧霞宫瞻礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百五十 乾隆五十五年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71350.html",
+          "excerpt": "是日、驻跸泰安府行宫。至丁亥皆如之"
+        }
+      ],
+      "footprintId": "ql-39845a7e8ca3104f",
+      "stay": "三月甲申到丁亥驻泰安府行宫，共4日。"
+    },
+    {
+      "place": "曲阜",
+      "modernPlace": "山东省济宁市曲阜市",
+      "coordinates": [
+        116.986212,
+        35.581933
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "shandong-1790-f77c827c111aefc3",
+      "year": "乾隆五十五年三月十三日",
+      "date": "乾隆五十五年三月癸巳",
+      "phase": "晚年巡山东与运河回銮",
+      "title": "到曲阜后增加山东入学名额",
+      "description": "乾隆到曲阜拜谒孔庙和周公庙，当天还下令增加山东当年的入学名额，大学加五名、中学加四名、小学加三名。这三种称呼是当时地方学校的等第。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百五十 乾隆五十五年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71350.html",
+          "excerpt": "至曲阜"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百五十 乾隆五十五年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71350.html",
+          "excerpt": "谒先师庙"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百五十 乾隆五十五年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71350.html",
+          "excerpt": "大学著增额五名。中学增额四名。小学增额三名"
+        }
+      ],
+      "footprintId": "ql-f77c827c111aefc3"
+    },
+    {
+      "place": "曲阜 · 孔林",
+      "modernPlace": "山东省济宁市曲阜市",
+      "coordinates": [
+        116.986212,
+        35.581933
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "shandong-1790-087c42438db24df7",
+      "year": "乾隆五十五年三月十六日",
+      "date": "乾隆五十五年三月丙申",
+      "phase": "晚年巡山东与运河回銮",
+      "title": "步入孔林，在孔子墓前奠酒",
+      "description": "抵曲阜后第三天，乾隆在孔庙行释奠礼。第四天，他在孔林下轿，步行到墓前奠酒三次、行三拜礼。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百五十 乾隆五十五年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71350.html",
+          "excerpt": "上诣先师庙释奠。至大成门。降舆步入。行三跪九拜礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百五十一 乾隆五十五年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71351.html",
+          "excerpt": "上谒孔林。至墓门。降舆、步入墓前。北面跪。三酹酒毕。行三拜礼"
+        }
+      ],
+      "footprintId": "ql-087c42438db24df7"
+    },
+    {
+      "place": "济宁 · 运河",
+      "modernPlace": "山东省济宁市任城区",
+      "coordinates": [
+        116.605763,
+        35.444226
+      ],
+      "precisionLevel": "county",
+      "confidence": "inferred",
+      "id": "shandong-1790-b2f3c95d769a3c36",
+      "year": "乾隆五十五年三月十八日",
+      "date": "乾隆五十五年三月戊戌",
+      "phase": "晚年巡山东与运河回銮",
+      "title": "由济宁登舟，还京时让漕运照常走",
+      "description": "乾隆按早前的上谕从济宁登舟。御舟经过时，运粮船与商船都可以在运河两岸暂泊，御舟一过就继续走，以免耽误粮货进入直隶。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百五十一 乾隆五十五年三月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71351.html",
+          "excerpt": "上自济宁登舟"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百四十九 乾隆五十五年二月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71349.html",
+          "excerpt": "著即照漕船之例准其于两岸暂泊。俟御舟一过即可遄行"
+        }
+      ],
+      "footprintId": "ql-b2f3c95d769a3c36"
+    },
+    {
+      "place": "天津府城 · 海神庙",
+      "modernPlace": "天津市",
+      "coordinates": [
+        117.201509,
+        39.085318
+      ],
+      "precisionLevel": "city",
+      "confidence": "inferred",
+      "id": "shandong-1790-857dfe16dadb23b9",
+      "year": "乾隆五十五年四月初七",
+      "date": "乾隆五十五年四月丁巳",
+      "phase": "晚年巡山东与运河回銮",
+      "title": "在天津骑马到海神庙",
+      "description": "北行抵天津后，乾隆骑马去府城海神庙行礼，随后继续返京。",
+      "sources": [
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百五十二 乾隆五十五年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71352.html",
+          "excerpt": "上策马至天津府城海神庙行礼"
+        },
+        {
+          "label": "《清实录》乾隆朝实录 卷之一千三百五十二 乾隆五十五年四月",
+          "url": "https://daizhige.org/%E5%8F%B2%E8%97%8F/%E5%88%AB%E5%8F%B2/%E6%B8%85%E5%AE%9E%E5%BD%95/%E4%B9%BE%E9%9A%86%E6%9C%9D%E5%AE%9E%E5%BD%95/%E5%8D%B71352.html",
+          "excerpt": "乙丑。上还圆明园"
+        }
+      ],
+      "footprintId": "ql-857dfe16dadb23b9"
+    }
+  ]
+}

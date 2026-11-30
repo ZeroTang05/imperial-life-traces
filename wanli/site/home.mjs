@@ -18,7 +18,7 @@ export function renderHome(profiles) {
   <main>
     <header class="masthead"><h1>人生经纬</h1><p>选择一位皇帝，沿史料记载查看他的行程。</p></header>
     <nav class="choices" aria-label="选择皇帝">${profiles.map((person) => `
-      <a class="person" href="/${person.id}/"><span class="dynasty">${person.dynasty}朝</span><h2>${person.name}</h2><p class="years">${person.years}</p><div class="entry"><span>查看地图 ↗</span><small class="status">${person.status ? `${person.status} · ` : ''}${person.events} 条足迹</small></div></a>`).join('')}
+      <a class="person" href="/${person.id}/"><span class="dynasty">${person.dynasty}朝</span><h2>${person.name}</h2><p class="years">${person.years}</p><div class="entry"><span>${person.journeys ? '查看出巡' : '查看地图'} ↗</span><small class="status">${person.journeys ? `${person.journeys} 次出巡` : `${person.status ? `${person.status} · ` : ''}${person.events} 条足迹`}</small></div></a>`).join('')}
     </nav>
     <footer><a href="https://github.com/ZeroTang05/imperial-life-traces" rel="noreferrer">开源项目</a></footer>
   </main>
