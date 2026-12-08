@@ -1,0 +1,2359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人生经纬：AI 考据与乾隆行踪的史学重构</title>
+
+    <!-- Google Fonts: 思源宋体 + Cormorant 古典衬线数字 + JetBrains 等宽技术标注 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ===========================================
+           THEME VARIABLES: 风格 A · 宣纸朱砂清代舆图古籍风
+           修改以下变量即可整体调整色彩与字号体系
+           =========================================== */
+        :root {
+            --stage-bg: #171411;
+            --slide-bg: #F5EFE4;
+            --paper-card: #FBF8F2;
+            --paper-silk: #EAE0CE;
+            --paper-tint: #EFE7D8;
+            --ink-primary: #1C1917;
+            --ink-secondary: #4E473E;
+            --ink-muted: #7C7265;
+            --cinnabar: #9E2A2B;
+            --cinnabar-deep: #7C1F20;
+            --cinnabar-soft: rgba(158, 42, 43, 0.09);
+            --ochre-gold: #8C6223;
+            --ochre-soft: rgba(140, 98, 35, 0.12);
+            --stone-teal: #1E5D68;
+            --teal-soft: rgba(30, 93, 104, 0.10);
+            --rule-outer: rgba(28, 25, 23, 0.34);
+            --rule-inner: rgba(28, 25, 23, 0.14);
+            --rule-gold: rgba(140, 98, 35, 0.32);
+
+            --font-serif: 'Noto Serif SC', 'Songti SC', serif;
+            --font-num: 'Cormorant Garamond', 'Noto Serif SC', serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --ease-ink: cubic-bezier(0.22, 1, 0.36, 1);
+            --duration-reveal: 0.8s;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* ===========================================
+           FIXED 16:9 STAGE: MANDATORY BASE STYLES
+           Include this ENTIRE file in every presentation.
+           Slides are authored at 1920×1080 and scaled as a whole.
+           =========================================== */
+
+        /* 1. Lock the browser viewport */
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            overflow: hidden;
+            background: var(--stage-bg, #000);
+        }
+
+        /* 2. Full-window deck viewport */
+        .deck-viewport {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            background: var(--stage-bg, #000);
+        }
+
+        /* 3. Fixed 16:9 design canvas.
+           JavaScript sets transform: translate(...) scale(...). */
+        .deck-stage {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 1920px;
+            height: 1080px;
+            overflow: hidden;
+            transform-origin: 0 0;
+            background: var(--slide-bg, #fff);
+        }
+
+        /* 4. Slides stack inside the fixed stage.
+           Content must be laid out at 1920×1080, not reflowed per device. */
+        .slide {
+            position: absolute;
+            inset: 0;
+            width: 1920px;
+            height: 1080px;
+            overflow: hidden;
+            display: block;
+            visibility: hidden;
+            opacity: 0;
+            pointer-events: none;
+            background: var(--slide-bg, #fff);
+        }
+
+        .slide.active,
+        .slide.visible {
+            visibility: visible;
+            opacity: 1;
+            pointer-events: auto;
+            z-index: 1;
+        }
+
+        /* 5. Keep media inside authored slide bounds */
+        img,
+        video,
+        canvas,
+        svg {
+            max-width: 100%;
+            max-height: 100%;
+        }
+
+        /* 6. Presentation chrome stays outside the slide design system */
+        .deck-controls {
+            position: fixed;
+            left: 50%;
+            bottom: 22px;
+            transform: translateX(-50%);
+            z-index: 1000;
+        }
+
+        /* 7. Print one fixed-size slide per page */
+        @media print {
+            html,
+            body {
+                width: 1920px;
+                height: auto;
+                overflow: visible;
+                background: #fff;
+            }
+
+            .deck-viewport {
+                position: static;
+                overflow: visible;
+                background: #fff;
+            }
+
+            .deck-stage {
+                position: static;
+                width: auto;
+                height: auto;
+                transform: none !important;
+                background: none;
+            }
+
+            .slide {
+                position: relative;
+                display: block !important;
+                visibility: visible !important;
+                opacity: 1 !important;
+                pointer-events: auto !important;
+                width: 1920px;
+                height: 1080px;
+                break-after: page;
+                page-break-after: always;
+            }
+
+            .slide:last-child {
+                break-after: auto;
+                page-break-after: auto;
+            }
+
+            .deck-controls {
+                display: none !important;
+            }
+        }
+
+        /* 8. Reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.2s !important;
+            }
+        }
+
+        /* ===========================================
+           PAPER TEXTURE & WOODBLOCK FOLIO CHROME
+           熟宣肌理、双线乌丝栏外框与右侧书耳
+           =========================================== */
+        .slide {
+            font-family: var(--font-serif);
+            color: var(--ink-primary);
+            background:
+                radial-gradient(ellipse at 14% 16%, rgba(140, 98, 35, 0.07) 0%, transparent 50%),
+                radial-gradient(ellipse at 86% 84%, rgba(158, 42, 43, 0.06) 0%, transparent 48%),
+                var(--slide-bg);
+            transition: opacity 0.45s ease;
+        }
+
+        .paper-grain {
+            position: absolute;
+            inset: 0;
+            opacity: 0.36;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.085'/%3E%3C/svg%3E");
+        }
+
+        .folio-frame {
+            position: absolute;
+            inset: 20px 28px 46px 28px;
+            border: 2px solid var(--rule-outer);
+            pointer-events: none;
+            z-index: 2;
+        }
+        .folio-frame::after {
+            content: '';
+            position: absolute;
+            inset: 5px;
+            border: 1px solid var(--rule-inner);
+        }
+
+        /* 古籍右侧版心书耳 */
+        .folio-ear {
+            position: absolute;
+            right: 28px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 38px;
+            padding: 16px 6px;
+            background: var(--paper-silk);
+            border-left: 1px solid var(--rule-outer);
+            border-top: 1px solid var(--rule-outer);
+            border-bottom: 1px solid var(--rule-outer);
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+            font-size: 18px;
+            letter-spacing: 0.16em;
+            color: var(--ink-secondary);
+            z-index: 3;
+            pointer-events: none;
+        }
+
+        /* 页面内部统一安全容器：1920x1080 紧凑饱满版心 */
+        .slide-inner {
+            position: relative;
+            z-index: 4;
+            width: 100%;
+            height: 100%;
+            padding: 36px 76px 60px 56px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--rule-inner);
+            margin-bottom: 14px;
+            flex-shrink: 0;
+        }
+        .top-kicker {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--cinnabar);
+            letter-spacing: 0.08em;
+        }
+        .diamond-dot {
+            width: 9px;
+            height: 9px;
+            background: var(--cinnabar);
+            transform: rotate(45deg);
+            display: inline-block;
+        }
+        .top-folio-meta {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            font-size: 19px;
+            color: var(--ink-muted);
+        }
+        .mono-badge {
+            font-family: var(--font-mono);
+            font-size: 18px;
+            color: var(--ochre-gold);
+            background: var(--ochre-soft);
+            padding: 3px 12px;
+            border: 1px solid var(--rule-gold);
+        }
+
+        /* 章节标题区 */
+        .slide-heading {
+            margin-bottom: 16px;
+            flex-shrink: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 24px;
+        }
+        .slide-heading h2 {
+            font-size: 46px;
+            font-weight: 700;
+            line-height: 1.18;
+            color: var(--ink-primary);
+            letter-spacing: 0.01em;
+            white-space: nowrap;
+        }
+        .slide-heading h2 .accent {
+            color: var(--cinnabar);
+        }
+        .slide-heading .sub-note {
+            font-size: 20px;
+            color: var(--ink-secondary);
+            line-height: 1.48;
+            max-width: 740px;
+            text-align: right;
+            text-wrap: balance;
+        }
+
+        /* ===========================================
+           REUSABLE HUMANITIES COMPONENTS
+           宋锦画框、白棉纸卡片、朱文印章、原典引文框
+           =========================================== */
+        .silk-frame {
+            background: var(--paper-silk);
+            padding: 12px;
+            border: 1px solid rgba(28, 25, 23, 0.22);
+            box-shadow: 0 14px 36px rgba(28, 22, 16, 0.10);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+        .silk-frame::before {
+            content: '';
+            position: absolute;
+            inset: 5px;
+            border: 1px solid var(--rule-gold);
+            pointer-events: none;
+        }
+        .artwork-box {
+            position: relative;
+            overflow: hidden;
+            background: var(--paper-card);
+            border: 1px solid rgba(28, 25, 23, 0.14);
+            flex: 1;
+            min-height: 0;
+            cursor: zoom-in;
+        }
+        .artwork-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.9s var(--ease-ink);
+        }
+        .artwork-box:hover img {
+            transform: scale(1.03);
+        }
+        /* 手卷慢速横移观赏效果 */
+        .artwork-box.pan-scroll img {
+            animation: slowScrollPan 22s ease-in-out infinite alternate;
+        }
+        @keyframes slowScrollPan {
+            0% { object-position: 0% 50%; transform: scale(1.04); }
+            100% { object-position: 100% 50%; transform: scale(1.04); }
+        }
+
+        .frame-caption {
+            margin-top: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            font-size: 19px;
+            color: var(--ink-secondary);
+            padding: 0 4px;
+            flex-shrink: 0;
+        }
+        .frame-caption b {
+            color: var(--cinnabar);
+            font-weight: 600;
+        }
+        .frame-caption .src-tag {
+            font-family: var(--font-mono);
+            font-size: 18px;
+            color: var(--stone-teal);
+            white-space: nowrap;
+        }
+
+        .paper-card {
+            background: var(--paper-card);
+            border: 1px solid rgba(28, 25, 23, 0.16);
+            padding: 20px 24px;
+            position: relative;
+            transition: transform 0.35s var(--ease-ink), border-color 0.35s ease;
+        }
+        .paper-card:hover {
+            border-color: rgba(158, 42, 43, 0.45);
+        }
+        .paper-card.accent-left {
+            border-left: 4px solid var(--cinnabar);
+        }
+        .paper-card.gold-left {
+            border-left: 4px solid var(--ochre-gold);
+        }
+        .paper-card.teal-left {
+            border-left: 4px solid var(--stone-teal);
+        }
+
+        .cinnabar-seal {
+            display: inline-grid;
+            grid-template-columns: 1fr 1fr;
+            width: 56px;
+            height: 56px;
+            padding: 4px;
+            border: 2.5px solid var(--cinnabar);
+            color: var(--cinnabar);
+            font-weight: 700;
+            font-size: 18px;
+            line-height: 1.15;
+            text-align: center;
+            align-items: center;
+            background: rgba(158, 42, 43, 0.04);
+            box-shadow: inset 0 0 0 1px rgba(158, 42, 43, 0.28);
+            transform: scale(1.18) rotate(-2deg);
+            opacity: 0;
+            flex-shrink: 0;
+            transition: transform 0.7s var(--ease-ink) 0.4s, opacity 0.7s var(--ease-ink) 0.4s;
+        }
+        .slide.visible .cinnabar-seal {
+            transform: scale(1) rotate(-2deg);
+            opacity: 1;
+        }
+
+        .classical-quote {
+            background: var(--paper-tint);
+            border-left: 3px solid var(--cinnabar);
+            padding: 14px 20px;
+            font-size: 21.5px;
+            line-height: 1.58;
+            color: var(--ink-primary);
+        }
+        .classical-quote cite {
+            display: block;
+            margin-top: 6px;
+            font-style: normal;
+            font-size: 19px;
+            color: var(--ochre-gold);
+        }
+
+        /* ===========================================
+           INK-WASH ANIMATIONS & SVG ROUTE STROKES
+           =========================================== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity var(--duration-reveal) var(--ease-ink),
+                        transform var(--duration-reveal) var(--ease-ink);
+        }
+        .slide.visible .reveal {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .d1 { transition-delay: 0.06s; }
+        .d2 { transition-delay: 0.16s; }
+        .d3 { transition-delay: 0.26s; }
+        .d4 { transition-delay: 0.36s; }
+        .d5 { transition-delay: 0.46s; }
+
+        .ink-route-bg {
+            position: absolute;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0.22;
+        }
+        .ink-route-path {
+            stroke-dasharray: 1400;
+            stroke-dashoffset: 1400;
+            transition: stroke-dashoffset 2.1s var(--ease-ink) 0.3s;
+        }
+        .slide.visible .ink-route-path {
+            stroke-dashoffset: 0;
+        }
+
+        /* ===========================================
+           SLIDE-SPECIFIC LAYOUTS (SLIDES 1 TO 10)
+           全部基于 1920×1080 严格像素高度预算设计
+           =========================================== */
+
+        /* --- SLIDE 1: 封面 --- */
+        .s1-grid {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 800px 1fr;
+            gap: 44px;
+            align-items: center;
+            min-height: 0;
+        }
+        .s1-seal-row {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 22px;
+        }
+        .s1-seal-row .label {
+            font-size: 23px;
+            font-weight: 600;
+            color: var(--cinnabar);
+            letter-spacing: 0.12em;
+        }
+        .s1-title {
+            font-size: 74px;
+            font-weight: 700;
+            line-height: 1.18;
+            margin-bottom: 24px;
+            letter-spacing: 0.01em;
+        }
+        .s1-title .accent { color: var(--cinnabar); }
+        .s1-lead {
+            font-size: 25px;
+            line-height: 1.68;
+            color: var(--ink-secondary);
+            margin-bottom: 34px;
+        }
+        .s1-metrics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding-top: 24px;
+            border-top: 1px solid var(--rule-outer);
+        }
+        .s1-metric {
+            border-left: 3px solid var(--cinnabar);
+            padding-left: 16px;
+        }
+        .s1-metric .num {
+            font-family: var(--font-num);
+            font-size: 56px;
+            font-weight: 600;
+            line-height: 1;
+            color: var(--ink-primary);
+        }
+        .s1-metric .unit {
+            font-size: 23px;
+            color: var(--ochre-gold);
+            margin-left: 4px;
+        }
+        .s1-metric .desc {
+            margin-top: 6px;
+            font-size: 20px;
+            color: var(--ink-secondary);
+        }
+        .s1-map-frame {
+            height: 760px;
+        }
+
+        /* --- SLIDE 2: 研究问题与双轮驱动 --- */
+        .s2-grid {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 760px 1fr;
+            gap: 34px;
+            min-height: 0;
+        }
+        .s2-art-pair {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            height: 100%;
+            min-height: 0;
+        }
+        .s2-right {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 16px;
+            min-height: 0;
+        }
+        .s2-right .paper-card {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 22px 26px;
+        }
+        .s2-card-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .s2-card-title h3 {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--ink-primary);
+        }
+        .s2-card-title .tag {
+            font-size: 18.5px;
+            font-weight: 600;
+            padding: 4px 12px;
+            background: var(--cinnabar-soft);
+            color: var(--cinnabar);
+        }
+        .s2-right p {
+            font-size: 22.5px;
+            line-height: 1.62;
+            color: var(--ink-secondary);
+        }
+
+        /* --- SLIDE 3: AI 数据管线（上）抽取与零幻觉复核 --- */
+        .s3-grid {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1160px 1fr;
+            gap: 28px;
+            min-height: 0;
+        }
+        .s3-steps {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+            gap: 16px;
+            min-height: 0;
+        }
+        .step-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .step-head {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+        .step-num {
+            font-family: var(--font-mono);
+            font-size: 19px;
+            font-weight: 500;
+            color: #fff;
+            background: var(--cinnabar);
+            padding: 3px 12px;
+        }
+        .step-head h3 {
+            font-size: 27px;
+            font-weight: 700;
+        }
+        .step-card p {
+            font-size: 21.5px;
+            line-height: 1.58;
+            color: var(--ink-secondary);
+            margin-bottom: 10px;
+        }
+        .step-meta {
+            font-family: var(--font-mono);
+            font-size: 18.5px;
+            line-height: 1.45;
+            color: var(--stone-teal);
+            background: var(--teal-soft);
+            padding: 9px 12px;
+            border-left: 3px solid var(--stone-teal);
+        }
+        .s3-right-col {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            min-height: 0;
+        }
+        .s3-art {
+            flex: 1;
+            min-height: 0;
+        }
+        .audit-summary {
+            background: var(--paper-card);
+            border: 1px solid var(--rule-outer);
+            padding: 16px 18px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            text-align: center;
+        }
+        .audit-summary b {
+            display: block;
+            font-family: var(--font-num);
+            font-size: 42px;
+            color: var(--cinnabar);
+            line-height: 1.05;
+        }
+        .audit-summary span {
+            font-size: 19px;
+            color: var(--ink-secondary);
+        }
+
+        /* --- SLIDE 4: AI 数据管线（下）历史地理与分级定位 --- */
+        .s4-grid {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 910px 1fr;
+            gap: 30px;
+            min-height: 0;
+        }
+        .s4-right {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 16px;
+            min-height: 0;
+        }
+        .tier-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+        .tier-box {
+            background: var(--paper-card);
+            border: 1px solid rgba(28, 25, 23, 0.16);
+            border-top: 3px solid var(--cinnabar);
+            padding: 16px 16px;
+        }
+        .tier-box.county { border-top-color: var(--ochre-gold); }
+        .tier-box.city { border-top-color: var(--stone-teal); }
+        .tier-box .t-title {
+            font-size: 21px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        .tier-box .t-count {
+            font-family: var(--font-num);
+            font-size: 44px;
+            font-weight: 600;
+            color: var(--cinnabar);
+            line-height: 1.05;
+        }
+        .tier-box.county .t-count { color: var(--ochre-gold); }
+        .tier-box.city .t-count { color: var(--stone-teal); }
+        .tier-box .t-desc {
+            margin-top: 6px;
+            font-size: 19px;
+            line-height: 1.5;
+            color: var(--ink-secondary);
+        }
+
+        /* --- SLIDE 5: 数据全景与二十次精选出巡 --- */
+        .s5-grid {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 790px 1fr;
+            gap: 32px;
+            min-height: 0;
+        }
+        .s5-left-scrolls {
+            display: grid;
+            grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+            gap: 18px;
+            min-height: 0;
+            height: 100%;
+        }
+        .s5-left-scrolls > .silk-frame {
+            min-height: 0;
+            height: 100%;
+        }
+        .s5-right-data {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 14px;
+            min-height: 0;
+        }
+        .phase-bars {
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+            margin-top: 12px;
+        }
+        .phase-row {
+            display: grid;
+            grid-template-columns: 142px 1fr 108px;
+            align-items: center;
+            gap: 14px;
+            font-size: 21px;
+        }
+        .phase-track {
+            height: 20px;
+            background: var(--paper-tint);
+            border: 1px solid rgba(28, 25, 23, 0.12);
+            overflow: hidden;
+        }
+        .phase-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--cinnabar), var(--ochre-gold));
+            transform-origin: left center;
+            transform: scaleX(0);
+            transition: transform 1.1s var(--ease-ink) 0.35s;
+        }
+        .slide.visible .phase-fill {
+            transform: scaleX(1);
+        }
+        .phase-val {
+            font-family: var(--font-mono);
+            font-size: 20px;
+            text-align: right;
+            color: var(--ink-primary);
+        }
+        .tour-groups {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+        }
+        .tour-pill {
+            background: var(--paper-card);
+            border: 1px solid rgba(28, 25, 23, 0.16);
+            padding: 14px 10px;
+            text-align: center;
+        }
+        .tour-pill b {
+            display: block;
+            font-family: var(--font-num);
+            font-size: 40px;
+            color: var(--cinnabar);
+            line-height: 1;
+            margin-bottom: 6px;
+        }
+        .tour-pill span {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--ink-primary);
+            display: block;
+        }
+        .tour-pill small {
+            font-size: 18.5px;
+            color: var(--ink-muted);
+            display: block;
+            margin-top: 4px;
+        }
+
+        /* --- SLIDE 6: 人文考据（一）字句细读与施动者辨析 --- */
+        .s6-grid {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 500px 1fr;
+            gap: 32px;
+            min-height: 0;
+            height: 100%;
+        }
+        .s6-card-shot {
+            min-height: 0;
+            height: 100%;
+        }
+        .s6-card-shot .artwork-box img {
+            object-fit: contain;
+            background: #F4EFE3;
+        }
+        .s6-analysis {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 16px;
+            min-height: 0;
+        }
+        .philology-box {
+            background: var(--paper-card);
+            border: 1px solid var(--rule-outer);
+            padding: 22px 26px;
+        }
+        .token-sentence {
+            font-size: 34px;
+            font-weight: 600;
+            line-height: 1.48;
+            letter-spacing: 0.03em;
+            margin: 10px 0 12px;
+            color: var(--ink-primary);
+        }
+        .token-key {
+            display: inline-block;
+            background: var(--cinnabar);
+            color: #fff;
+            padding: 2px 12px;
+            margin: 0 4px;
+            box-shadow: 0 4px 12px rgba(158, 42, 43, 0.25);
+        }
+        .token-actor {
+            border-bottom: 3px solid var(--ochre-gold);
+            padding-bottom: 2px;
+            color: var(--ochre-gold);
+        }
+        .s6-two-cols {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            flex: 1;
+        }
+        .s6-two-cols .paper-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .s6-two-cols h4 {
+            font-size: 27px;
+            margin-bottom: 12px;
+            color: var(--cinnabar);
+        }
+        .s6-two-cols p {
+            font-size: 23px;
+            line-height: 1.64;
+            color: var(--ink-secondary);
+        }
+
+        /* --- SLIDE 7: 人文考据（二）五道上谕连读与官场博弈 --- */
+        .s7-layout {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 18px;
+            min-height: 0;
+        }
+        .s7-scrolls {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            height: 350px;
+            flex-shrink: 0;
+            min-height: 0;
+        }
+        .s7-scrolls > .silk-frame {
+            height: 100%;
+            min-height: 0;
+        }
+        .edict-chain {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            flex: 1;
+            min-height: 0;
+        }
+        .edict-step {
+            background: var(--paper-card);
+            border: 1px solid rgba(28, 25, 23, 0.18);
+            border-top: 4px solid var(--ochre-gold);
+            padding: 20px 22px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            cursor: pointer;
+            transition: all 0.3s var(--ease-ink);
+        }
+        .edict-step.active-edict,
+        .edict-step:hover {
+            border-top-color: var(--cinnabar);
+            background: #FFFDF9;
+            transform: translateY(-4px);
+            box-shadow: 0 12px 26px rgba(28, 22, 16, 0.09);
+        }
+        .edict-date {
+            font-family: var(--font-mono);
+            font-size: 19px;
+            color: var(--cinnabar);
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .edict-step h4 {
+            font-size: 26px;
+            margin-bottom: 10px;
+            color: var(--ink-primary);
+        }
+        .edict-step p {
+            font-size: 21.5px;
+            line-height: 1.58;
+            color: var(--ink-secondary);
+            flex: 1;
+        }
+        .edict-quote {
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px dashed var(--rule-inner);
+            font-size: 18.5px;
+            line-height: 1.45;
+            color: var(--ochre-gold);
+        }
+
+        /* --- SLIDE 8: 人文考据（三）传说辨伪与多语种藏品互证 --- */
+        .s8-triptych {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            min-height: 0;
+        }
+        .evidence-col {
+            background: var(--paper-card);
+            border: 1px solid rgba(28, 25, 23, 0.18);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            min-height: 0;
+        }
+        .evidence-img {
+            height: 372px;
+            background: var(--paper-silk);
+            padding: 10px;
+            border-bottom: 1px solid var(--rule-inner);
+            flex-shrink: 0;
+        }
+        .evidence-img .artwork-box {
+            height: 100%;
+        }
+        .evidence-body {
+            padding: 20px 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex: 1;
+        }
+        .evidence-kicker {
+            font-size: 19px;
+            font-weight: 600;
+            color: var(--cinnabar);
+            margin-bottom: 6px;
+        }
+        .evidence-body h3 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            line-height: 1.28;
+        }
+        .evidence-body p {
+            font-size: 21.5px;
+            line-height: 1.6;
+            color: var(--ink-secondary);
+        }
+        .evidence-src {
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid var(--rule-inner);
+            font-size: 18.5px;
+            line-height: 1.45;
+            color: var(--stone-teal);
+        }
+
+        /* --- SLIDE 9: 结束页 · 致谢与线上访问 --- */
+        .end-layout {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 24px;
+            min-height: 0;
+        }
+        .end-scroll-hero {
+            height: 365px;
+            flex-shrink: 0;
+        }
+        .end-thanks-block {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 14px;
+            padding: 10px 40px 4px;
+        }
+        .end-title-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 22px;
+        }
+        .end-title-row h1 {
+            font-size: 70px;
+            font-weight: 700;
+            line-height: 1.15;
+            letter-spacing: 0.06em;
+            color: var(--ink-primary);
+        }
+        .end-title-row h1 .accent {
+            color: var(--cinnabar);
+        }
+        .end-subtitle {
+            font-size: 23px;
+            line-height: 1.6;
+            color: var(--ink-secondary);
+        }
+        .end-url-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 26px;
+        }
+        .url-card {
+            background: var(--paper-card);
+            border: 1px solid var(--rule-outer);
+            border-left: 5px solid var(--cinnabar);
+            padding: 24px 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .url-card.teal-card {
+            border-left-color: var(--stone-teal);
+        }
+        .url-card-label {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--ink-primary);
+        }
+        .url-card-desc {
+            font-size: 19px;
+            color: var(--ink-secondary);
+        }
+        .url-card-link {
+            margin-top: 4px;
+            font-family: var(--font-mono);
+            font-size: 23px;
+            font-weight: 500;
+            color: var(--stone-teal);
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .url-card-link:hover {
+            color: var(--cinnabar);
+            text-decoration: underline;
+        }
+
+        /* ===========================================
+           OUTSIDE-STAGE PRESENTATION CONTROLS
+           底部导航栏、全屏画卷灯箱与左上角在线编辑控件
+           =========================================== */
+        .deck-controls {
+            bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: rgba(24, 20, 17, 0.88);
+            backdrop-filter: blur(8px);
+            padding: 6px 18px;
+            border: 1px solid rgba(234, 224, 206, 0.22);
+            border-radius: 999px;
+            color: #EAE0CE;
+            font-family: var(--font-serif);
+            font-size: 15px;
+            user-select: none;
+        }
+        .ctrl-btn {
+            background: none;
+            border: none;
+            color: #EAE0CE;
+            font-size: 17px;
+            cursor: pointer;
+            padding: 2px 8px;
+            opacity: 0.85;
+            transition: opacity 0.2s, color 0.2s;
+        }
+        .ctrl-btn:hover {
+            opacity: 1;
+            color: #F5D08A;
+        }
+        .ctrl-dots {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .ctrl-dot {
+            width: 8px;
+            height: 8px;
+            background: rgba(234, 224, 206, 0.3);
+            border: none;
+            cursor: pointer;
+            transform: rotate(45deg);
+            transition: all 0.25s ease;
+        }
+        .ctrl-dot.active {
+            background: #C94A4A;
+            transform: rotate(45deg) scale(1.35);
+        }
+        .ctrl-counter {
+            font-family: var(--font-mono);
+            font-size: 14px;
+            color: rgba(234, 224, 206, 0.85);
+            min-width: 58px;
+            text-align: center;
+        }
+
+        /* Inline Editing (JS-controlled hover with 400ms grace timeout) */
+        .edit-hotzone {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 84px;
+            height: 84px;
+            z-index: 10000;
+            cursor: pointer;
+        }
+        .edit-toggle {
+            position: fixed;
+            top: 18px;
+            left: 18px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            z-index: 10001;
+            background: #1C1917;
+            color: #F5EFE4;
+            border: 1px solid #8C6223;
+            padding: 8px 14px;
+            font-family: var(--font-serif);
+            font-size: 14px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .edit-toggle.show,
+        .edit-toggle.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .edit-toggle.active {
+            background: var(--cinnabar);
+            border-color: #F5EFE4;
+        }
+        body.editing-active [data-editable="true"] {
+            outline: 1px dashed rgba(158, 42, 43, 0.55);
+            outline-offset: 3px;
+            cursor: text;
+        }
+
+        /* 全屏高清书画与舆图灯箱 */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(18, 15, 12, 0.92);
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+            cursor: zoom-out;
+        }
+        .lightbox.open {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+        .lightbox img {
+            max-width: 90vw;
+            max-height: 82vh;
+            object-fit: contain;
+            border: 8px solid #EAE0CE;
+            box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65);
+        }
+        .lightbox-caption {
+            margin-top: 16px;
+            color: #EAE0CE;
+            font-family: var(--font-serif);
+            font-size: 18px;
+            letter-spacing: 0.04em;
+        }
+    </style>
+</head>
+<body>
+    <!-- 左上角在线编辑热区与按钮 -->
+    <div class="edit-hotzone" id="editHotzone" title="进入文本编辑模式 (快捷键 E)"></div>
+    <button class="edit-toggle" id="editToggle" title="切换在线改稿模式 (E 键切换，Ctrl/Cmd+S 导出 HTML)">
+        <span>✎</span><span id="editLabel">编辑文字 (E)</span>
+    </button>
+
+    <div class="deck-viewport">
+        <main class="deck-stage" id="deckStage">
+
+            <!-- ===========================================
+                 SLIDE 1: 封面 · 人生经纬
+                 =========================================== -->
+            <section class="slide active visible" data-title="封面">
+                <div class="paper-grain"></div>
+                <div class="folio-frame"></div>
+                <div class="folio-ear">卷一 · 人生经纬总叙</div>
+
+                <svg class="ink-route-bg" style="left:60px;bottom:64px;width:780px;height:320px;" viewBox="0 0 780 320" fill="none">
+                    <path class="ink-route-path" d="M25 280 C 170 250, 240 160, 380 175 C 510 190, 600 85, 750 45" stroke="#9E2A2B" stroke-width="2.2"/>
+                    <path class="ink-route-path" d="M75 305 C 220 270, 320 220, 490 210 C 610 202, 680 135, 765 105" stroke="#8C6223" stroke-width="1.3" stroke-dasharray="6 6"/>
+                </svg>
+
+                <div class="slide-inner">
+                    <header class="top-bar reveal d1">
+                        <div class="top-kicker">
+                            <span class="diamond-dot"></span>
+                            <span>人生经纬 · 清高宗爱新觉罗·弘历（1711—1799）行踪重构</span>
+                        </div>
+                        <div class="top-folio-meta">
+                            <span>AI 与人文学科融合研究汇报</span>
+                            <span class="mono-badge">页 01 / 09</span>
+                        </div>
+                    </header>
+
+                    <div class="s1-grid">
+                        <div>
+                            <div class="s1-seal-row reveal d1">
+                                <div class="cinnabar-seal"><span>实录</span><span>寻踪</span></div>
+                                <span class="label">AI 史料数据工程 × 清史文献实证考辨</span>
+                            </div>
+                            <h1 class="s1-title reveal d2">
+                                人生经纬：<br>从实录字句到<span class="accent">乾隆行踪</span>
+                            </h1>
+                            <p class="s1-lead reveal d3">
+                                基于《清高宗实录》一千五百卷及相邻朝次史料，以大语言模型完成全量事件抽取、原句逐字核验与历史地理定位，顺着空间足迹还原清代河工治理、灾荒奏对与多民族外交的真实历史现场。
+                            </p>
+                            <div class="s1-metrics reveal d4">
+                                <div class="s1-metric">
+                                    <div><span class="num" data-count="1500">1,500</span><span class="unit">卷</span></div>
+                                    <div class="desc">《清高宗实录》全卷校核</div>
+                                </div>
+                                <div class="s1-metric">
+                                    <div><span class="num" data-count="6153">6,153</span><span class="unit">条</span></div>
+                                    <div class="desc">已定位乾隆亲临足迹</div>
+                                </div>
+                                <div class="s1-metric">
+                                    <div><span class="num" data-count="20">20</span><span class="unit">次</span></div>
+                                    <div class="desc">精选出巡与河工专题</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="silk-frame s1-map-frame reveal d3">
+                            <div class="artwork-box" data-caption="线上平台实景：《乾隆皇帝足迹》6,153 条已定位事件空间分布（点击任意图版可放大细览）">
+                                <img src="qianlong-assets/footprints-overview.jpg" alt="乾隆皇帝足迹全国分布总图" style="object-position: left center;">
+                            </div>
+                            <div class="frame-caption">
+                                <span><b>图一</b> 乾隆皇帝一生已定位足迹全国分布总图（272 处核心节点 · 五大人生阶段）</span>
+                                <span class="src-tag">GCJ-02（国测局坐标系）· 逐条附原句出处</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===========================================
+                 SLIDE 2: 缘起与命题 · AI 数据与史学追问如何协同
+                 =========================================== -->
+            <section class="slide" data-title="缘起与命题">
+                <div class="paper-grain"></div>
+                <div class="folio-frame"></div>
+                <div class="folio-ear">卷二 · 史源与问题意识</div>
+
+                <div class="slide-inner">
+                    <header class="top-bar reveal d1">
+                        <div class="top-kicker">
+                            <span class="diamond-dot"></span>
+                            <span>一、研究起点 · 面对浩瀚清宫编年史料</span>
+                        </div>
+                        <div class="top-folio-meta">
+                            <span>跨越康熙、雍正、乾隆、嘉庆四朝实录</span>
+                            <span class="mono-badge">页 02 / 09</span>
+                        </div>
+                    </header>
+
+                    <div class="slide-heading reveal d1">
+                        <h2>当一千五百卷《清高宗实录》遇上<span class="accent">数字人文</span></h2>
+                        <div class="sub-note">AI 负责从海量编年条文中结构化提纯时空线索，史学研究负责从空间坐标追问政治因果</div>
+                    </div>
+
+                    <div class="s2-grid">
+                        <div class="s2-art-pair reveal d2">
+                            <div class="silk-frame">
+                                <div class="artwork-box" data-caption="清·郎世宁绘《清高宗乾隆帝朝服像》（故宫博物院藏）">
+                                    <img src="qianlong-assets/qianlong-portrait.jpg" alt="清高宗乾隆帝朝服像" style="object-position: center top;">
+                                </div>
+                                <div class="frame-caption">
+                                    <span><b>图二</b> 郎世宁《乾隆帝朝服像》</span>
+                                    <span class="src-tag">故宫博物院藏</span>
+                                </div>
+                            </div>
+
+                            <div class="silk-frame">
+                                <div class="artwork-box" data-caption="《大清高宗纯皇帝实录》内页书影（卷一千四百二十 · 乾隆五十八年正月）">
+                                    <img src="qianlong-assets/qing-shilu-folio.jpg" alt="大清高宗纯皇帝实录书影" style="object-fit: contain; background: #fff;">
+                                </div>
+                                <div class="frame-caption">
+                                    <span><b>图三</b> 《大清高宗纯皇帝实录》书影</span>
+                                    <span class="src-tag">编年体日条原貌</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="s2-right">
+                            <div class="paper-card accent-left reveal d2">
+                                <div class="s2-card-title">
+                                    <h3>史料困境：编年巨帙中的真伪行踪混杂</h3>
+                                    <span class="tag">文献特征</span>
+                                </div>
+                                <p>
+                                    弘历生平横跨 89 年，《清高宗实录》多达 1,500 卷，另有康熙末、雍正朝与嘉庆初年实录记其即位前及太上皇时期活动。同一日条内往往交织皇帝驻跸、日常问安、臣工奏报外省水旱与遣官代行祭祀，人工逐句筛查极易遗漏或误收。
+                                </p>
+                            </div>
+
+                            <div class="paper-card gold-left reveal d3">
+                                <div class="s2-card-title">
+                                    <h3>数据维度：用大语言模型建立可核查的时空账本</h3>
+                                    <span class="tag" style="background:var(--ochre-soft);color:var(--ochre-gold);">AI 史料工程</span>
+                                </div>
+                                <p>
+                                    确立严格的抽取边界：完整保留弘历本人亲历的跨城与跨州县出发、途经、渡河、驻跸、巡察与重要亲祭；系统剔除宫内日常请安、常朝及京畿园居例行往返，让每一条坐标均绑定原始卷次与原句字面证据。
+                                </p>
+                            </div>
+
+                            <div class="paper-card teal-left reveal d4">
+                                <div class="s2-card-title">
+                                    <h3>人文维度：知道了「他在哪里」，接下来问什么？</h3>
+                                    <span class="tag" style="background:var(--teal-soft);color:var(--stone-teal);">清史考据问题</span>
+                                </div>
+                                <p>
+                                    标出 1757 年乾隆途经徐州韩庄闸，构成历史研究的起点。我们需要把当日河工记录与后续数日上谕连读：他在堤岸上看见了什么灾情？谁去暗访了邻省瞒报？突发政治案件又如何改写了官员革职令？
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===========================================
+                 SLIDE 3: AI 数据管线（上）抽取与零幻觉复核
+                 =========================================== -->
+            <section class="slide" data-title="AI抽取与复核">
+                <div class="paper-grain"></div>
+                <div class="folio-frame"></div>
+                <div class="folio-ear">卷三 · 智能抽取与证据校验</div>
+
+                <div class="slide-inner">
+                    <header class="top-bar reveal d1">
+                        <div class="top-kicker">
+                            <span class="diamond-dot"></span>
+                            <span>二、AI 史料数据工程（上） · 把模型输出关进证据笼子</span>
+                        </div>
+                        <div class="top-folio-meta">
+                            <span>代码管线：殆知阁.py → 中研院.py → 抽取.py → 范围核对.py</span>
+                            <span class="mono-badge">页 03 / 09</span>
+                        </div>
+                    </header>
+
+                    <div class="slide-heading reveal d1">
+                        <h2>四阶防幻觉管线：从原始文本到<span class="accent">双轮独立复核</span></h2>
+                        <div class="sub-note">每一批次强制绑定版本指纹、原句逐字还原与独立上下文交叉审查</div>
+                    </div>
+
+                    <div class="s3-grid">
+                        <div class="s3-steps">
+                            <div class="paper-card step-card accent-left reveal d2">
+                                <div>
+                                    <div class="step-head">
+                                        <span class="step-num">第一阶</span>
+                                        <h3>多源底本对齐与防篡改指纹</h3>
+                                    </div>
+                                    <p>
+                                        以中研院汉籍电子文献 1,500 卷目录为基准，结合殆知阁转录分卷切批，并用中研院正文补缺核对。每个分批输入计算 <b>SHA-256（文本防篡改数字指纹）</b>，一旦底本变动立即报错阻断，杜绝静默脏数据。
+                                    </p>
+                                </div>
+                                <div class="step-meta">史料范围：高宗实录 1,500 卷 + 圣祖 / 世宗 / 仁宗实录 + 故宫生卒资料</div>
+                            </div>
+
+                            <div class="paper-card step-card gold-left reveal d2">
+                                <div>
+                                    <div class="step-head">
+                                        <span class="step-num" style="background:var(--ochre-gold);">第二阶</span>
+                                        <h3>MiniMax 结构化语义抽取</h3>
+                                    </div>
+                                    <p>
+                                        调用 MiniMax 模型逐行扫描，通过 <b>Pydantic（数据结构自动校验工具）</b> 强制校验行号、原句引文、原文地名、年号干支及 12 类行动标签（出发、途经、驻留、巡察、亲祭、围猎等），结构缺失直接判败重跑。
+                                    </p>
+                                </div>
+                                <div class="step-meta">剔除规则：排除常朝听政、日常问安、宫内转殿等非出巡日常记录 1,421 条</div>
+                            </div>
+
+                            <div class="paper-card step-card teal-left reveal d3">
+                                <div>
+                                    <div class="step-head">
+                                        <span class="step-num" style="background:var(--stone-teal);">第三阶</span>
+                                        <h3>原句逐字硬匹配（零改写容忍）</h3>
+                                    </div>
+                                    <p>
+                                        编写 <code>match_quote</code>（引文逐字比对函数）：剥离古籍电子版句读差异后，在原卷对应段落中执行连续字符精确查找，并自动还原原书标点。凡模型自行概括、拼接或改写一字者，程序当场拦截拒收。
+                                    </p>
+                                </div>
+                                <div class="step-meta">硬性门槛：连续原文最短 ≥ 3 字且须同时包含地点与弘历到场证据</div>
+                            </div>
+
+                            <div class="paper-card step-card accent-left reveal d3">
+                                <div>
+                                    <div class="step-head">
+                                        <span class="step-num">第四阶</span>
+                                        <h3>独立复核代理（Agent 交叉质询）</h3>
+                                    </div>
+                                    <p>
+                                        开启无历史记忆的全新 <b>Agent（独立运行的复核模型代理）</b>，对通过字面校验的候选逐条审查：剔除「拟议未行」「命臣工代行」「外省奏报」「朝贡原籍地」等伪足迹，输出保留结论与判据说明。
+                                    </p>
+                                </div>
+                                <div class="step-meta">复核覆盖：1,490 卷模型整卷复核 + 其余 10 卷 14 个疑难片段人工直读原文</div>
+                            </div>
+                        </div>
+
+                        <div class="s3-right-col reveal d4">
+                            <div class="silk-frame s3-art">
+                                <div class="artwork-box" data-caption="清乾隆官修《钦定热河志图》木刻版画（项目历史地理核对 14 种权威参照文献之一）">
+                                    <img src="qianlong-assets/rehe-gazetteer-map.jpg" alt="钦定热河志图木刻版画">
+                                </div>
+                                <div class="frame-caption">
+                                    <span><b>图四</b> 《钦定热河志图》清宫版画</span>
+                                    <span class="src-tag">塞外行宫核对参照</span>
+                                </div>
+                            </div>
+
+                            <div class="audit-summary">
+                                <div>
+                                    <b data-count="1500">1,500</b>
+                                    <span>实录全卷覆盖</span>
+                                </div>
+                                <div>
+                                    <b data-count="1490">1,490</b>
+                                    <span>整卷模型复核</span>
+                                </div>
+                                <div>
+                                    <b data-count="0">0</b>
+                                    <span>未决范围遗留</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===========================================
+                 SLIDE 4: AI 数据管线（下）历史地理与分级定位
+                 =========================================== -->
+            <section class="slide" data-title="地理与纪日复校">
+                <div class="paper-grain"></div>
+                <div class="folio-frame"></div>
+                <div class="folio-ear">卷四 · 舆地考订与坐标降级</div>
+
+                <div class="slide-inner">
+                    <header class="top-bar reveal d1">
+                        <div class="top-kicker">
+                            <span class="diamond-dot"></span>
+                            <span>三、AI 史料数据工程（下） · 古今时空对齐方法</span>
+                        </div>
+                        <div class="top-folio-meta">
+                            <span>代码管线：日期复校.py → 地理核对.py → 编排.py</span>
+                            <span class="mono-badge">页 04 / 09</span>
+                        </div>
+                    </header>
+
+                    <div class="slide-heading reveal d1">
+                        <h2>十四种专书互证与<span class="accent">三级地理精度</span>降级机制</h2>
+                        <div class="sub-note">严禁凭现代同名村落猜测已湮灭的清代营站，证据能核实到哪一级就标到哪一级</div>
+                    </div>
+
+                    <div class="s4-grid">
+                        <div class="silk-frame reveal d2">
+                            <div class="artwork-box" data-caption="线上平台实景：《乾隆出巡地图》1757 年第二次南巡路线及沿途史事卡片">
+                                <img src="qianlong-assets/tour-1757-map.jpg" alt="乾隆第二次南巡地图系统实景" style="object-position: left top;">
+                            </div>
+                            <div class="frame-caption">
+                                <span><b>图五</b> 线上系统《乾隆出巡地图》1757 年第二次南巡实景（京师—天妃闸—海宁—江宁—韩庄闸）</span>
+                                <span class="src-tag">高德地图 · GCJ-02</span>
+                            </div>
+                        </div>
+
+                        <div class="s4-right">
+                            <div class="paper-card accent-left reveal d2" style="flex:1;display:flex;flex-direction:column;justify-content:center;">
+                                <h3 style="font-size:27px;margin-bottom:10px;">14 种权威清史与地理文献自动检索配对</h3>
+                                <p style="font-size:21.5px;line-height:1.58;color:var(--ink-secondary);">
+                                    程序自动解析《钦定南巡盛典》《钦定热河志》、台北故宫《南巡纪程图》考订、北京故宫木兰围场与塞外行宫论文、沈阳故宫东巡档案等 14 种文献 PDF 与网页，按旧地名提取前后文送交地理复核代理，结合前后数日里程排除异地同名干扰。
+                                </p>
+                            </div>
+
+                            <div class="paper-card gold-left reveal d3" style="flex:1;display:flex;flex-direction:column;justify-content:center;">
+                                <h3 style="font-size:27px;margin-bottom:10px;">农历纪年与日干支双重校勘</h3>
+                                <p style="font-size:21.5px;line-height:1.58;color:var(--ink-secondary);">
+                                    对齐中研院卷目纪年与日条干支，严格区分「现场发生日」与「军机事后追述日」。原句仅有干支无初几时保留干支原貌，农历岁末跨入公历次年时按实录农历年标号归档。
+                                </p>
+                            </div>
+
+                            <div class="tier-list reveal d4">
+                                <div class="tier-box">
+                                    <div class="t-title">地标级（Site）</div>
+                                    <div class="t-count" data-count="685">685</div>
+                                    <div class="t-desc">古今遗址确凿对应，如避暑山庄万树园、养心殿、金山</div>
+                                </div>
+                                <div class="tier-box county">
+                                    <div class="t-title">州县级（County）</div>
+                                    <div class="t-count" data-count="4829">4,829</div>
+                                    <div class="t-desc">行宫营站仅能核实所属今区县，如微山县韩庄闸、姑苏区</div>
+                                </div>
+                                <div class="tier-box city">
+                                    <div class="t-title">城市级（City）</div>
+                                    <div class="t-count" data-count="639">639</div>
+                                    <div class="t-desc">古辖境跨今多县（如木兰围场沿线），按地级行政区定位</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===========================================
+                 SLIDE 5: 数据全景 · 6153 条足迹与 20 次出巡
+                 =========================================== -->
+            <section class="slide" data-title="数据全景">
+                <div class="paper-grain"></div>
+                <div class="folio-frame"></div>
+                <div class="folio-ear">卷五 · 盛世巡幸空间账本</div>
+
+                <div class="slide-inner">
+                    <header class="top-bar reveal d1">
+                        <div class="top-kicker">
+                            <span class="diamond-dot"></span>
+                            <span>四、数据成果全景 · 八十九年人生经纬量化分布</span>
+                        </div>
+                        <div class="top-folio-meta">
+                            <span>总图供全量检索 · 精选行程供史事连读</span>
+                            <span class="mono-badge">页 05 / 09</span>
+                        </div>
+                    </header>
+
+                    <div class="slide-heading reveal d1">
+                        <h2>6,153 条已定位足迹与<span class="accent">五大巡幸空间体系</span></h2>
+                        <div class="sub-note">从江南运河水网到塞外木兰秋狝，数据清晰映射乾隆朝的国家治理重心</div>
+                    </div>
+
+                    <div class="s5-grid">
+                        <div class="s5-left-scrolls reveal d2">
+                            <div class="silk-frame">
+                                <div class="artwork-box pan-scroll" data-caption="清·徐扬《乾隆南巡图·第六卷：大运河至苏州》（大都会艺术博物馆藏）">
+                                    <img src="qianlong-assets/nanxun-suzhou.jpg" alt="乾隆南巡图第六卷大运河至苏州">
+                                </div>
+                                <div class="frame-caption">
+                                    <span><b>图六</b> 徐扬《乾隆南巡图·卷六：大运河至苏州》御舟行进实景</span>
+                                    <span class="src-tag">南巡与运河漕运</span>
+                                </div>
+                            </div>
+
+                            <div class="silk-frame">
+                                <div class="artwork-box" data-caption="清·宫廷画师绘《乾隆皇帝秋狝猎鹿图》（展现木兰围场塞外行围制度）">
+                                    <img src="qianlong-assets/mulan-hunting.jpg" alt="乾隆秋狝猎鹿图" style="object-position: center 35%;">
+                                </div>
+                                <div class="frame-caption">
+                                    <span><b>图七</b> 清宫《乾隆秋狝猎鹿图》（对应实录 967 条围猎目的记录）</span>
+                                    <span class="src-tag">北巡与木兰秋狝</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="s5-right-data">
+                            <div class="paper-card reveal d2">
+                                <div style="display:flex;justify-content:space-between;align-items:baseline;">
+                                    <h3 style="font-size:26px;">五个生命阶段的足迹密度演变</h3>
+                                    <span style="font-size:19px;color:var(--ink-muted);">乾隆中期（1760s—1770s）达出行峰值</span>
+                                </div>
+                                <div class="phase-bars">
+                                    <div class="phase-row">
+                                        <span>皇孙与皇子</span>
+                                        <div class="phase-track"><div class="phase-fill" style="width: 4%;"></div></div>
+                                        <span class="phase-val">48 条</span>
+                                    </div>
+                                    <div class="phase-row">
+                                        <span>乾隆前期</span>
+                                        <div class="phase-track"><div class="phase-fill" style="width: 69%;"></div></div>
+                                        <span class="phase-val">1,824 条</span>
+                                    </div>
+                                    <div class="phase-row">
+                                        <span style="font-weight:700;color:var(--cinnabar);">乾隆中期</span>
+                                        <div class="phase-track"><div class="phase-fill" style="width: 100%;"></div></div>
+                                        <span class="phase-val" style="font-weight:700;color:var(--cinnabar);">2,646 条</span>
+                                    </div>
+                                    <div class="phase-row">
+                                        <span>乾隆后期</span>
+                                        <div class="phase-track"><div class="phase-fill" style="width: 54%;"></div></div>
+                                        <span class="phase-val">1,440 条</span>
+                                    </div>
+                                    <div class="phase-row">
+                                        <span>太上皇时期</span>
+                                        <div class="phase-track"><div class="phase-fill" style="width: 11%;"></div></div>
+                                        <span class="phase-val">195 条</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="paper-card gold-left reveal d3" style="flex:1;display:flex;flex-direction:column;justify-content:center;">
+                                <h3 style="font-size:26px;margin-bottom:8px;">按政治功能划分的核心活动构成</h3>
+                                <p style="font-size:21.5px;line-height:1.58;color:var(--ink-secondary);">
+                                    在全部已核实记录中，<b>巡幸（1,999 条）</b>与<b>谒陵祭祀（1,501 条）</b>高居前两位，其次为<b>宫廷重要大典（1,211 条）</b>、<b>塞外围猎（967 条）</b>、<b>避暑驻跸（248 条）</b>、<b>河工与地方巡察（68 条）</b>及<b>外藩外使会见（43 条）</b>。
+                                </p>
+                            </div>
+
+                            <div class="reveal d4">
+                                <div style="font-size:20px;font-weight:600;color:var(--ink-secondary);margin-bottom:8px;">
+                                    20 次精选出巡专题（共精编 119 条具因果脉络的沿途史事卡片）：
+                                </div>
+                                <div class="tour-groups">
+                                    <div class="tour-pill">
+                                        <b>6</b>
+                                        <span>江南南巡</span>
+                                        <small>1751—1784</small>
+                                    </div>
+                                    <div class="tour-pill">
+                                        <b>4</b>
+                                        <span>盛京东巡</span>
+                                        <small>谒祖陵固根本</small>
+                                    </div>
+                                    <div class="tour-pill">
+                                        <b>4</b>
+                                        <span>北巡与木兰</span>
+                                        <small>热河万树园外交</small>
+                                    </div>
+                                    <div class="tour-pill">
+                                        <b>2</b>
+                                        <span>五台山西巡</span>
+                                        <small>拈香与察吏</small>
+                                    </div>
+                                    <div class="tour-pill">
+                                        <b>4</b>
+                                        <span>巡幸与河工</span>
+                                        <small>鲁豫津淀治水</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===========================================
+                 SLIDE 6: 人文考据（一）字句细读与施动者判断
+                 =========================================== -->
+            <section class="slide" data-title="字句细读">
+                <div class="paper-grain"></div>
+                <div class="folio-frame"></div>
+                <div class="folio-ear">卷六 · 训诂细读与轨迹归属</div>
+
+                <div class="slide-inner">
+                    <header class="top-bar reveal d1">
+                        <div class="top-kicker">
+                            <span class="diamond-dot"></span>
+                            <span>五、人文学科研究（一） · 回归古文语法细读</span>
+                        </div>
+                        <div class="top-folio-meta">
+                            <span>《清高宗实录》卷五百三十七 · 乾隆二十二年四月己卯</span>
+                            <span class="mono-badge">页 06 / 09</span>
+                        </div>
+                    </header>
+
+                    <div class="slide-heading reveal d1">
+                        <h2>谁在微服查灾？一个<span class="accent">「遣」字</span>决定地图轨迹</h2>
+                        <div class="sub-note">历史人物轨迹图的准确性，建立在对古汉语施动关系与官制称谓的严密辨读之上</div>
+                    </div>
+
+                    <div class="s6-grid">
+                        <div class="silk-frame s6-card-shot reveal d2">
+                            <div class="artwork-box" data-caption="线上平台实拍：乾隆二十二年四月初六韩庄闸卡片与《清实录》七条连续原文出处">
+                                <img src="qianlong-assets/hanzhuang-card.jpg" alt="韩庄闸史料卡片及原文截图">
+                            </div>
+                            <div class="frame-caption">
+                                <span><b>图八</b> 线上系统「韩庄闸」卡片原文溯源实拍</span>
+                                <span class="src-tag">卷 536—537</span>
+                            </div>
+                        </div>
+
+                        <div class="s6-analysis">
+                            <div class="philology-box reveal d2">
+                                <div style="font-size:19px;color:var(--ochre-gold);font-weight:600;letter-spacing:0.06em;">
+                                    《清高宗实录》卷五百三十七 · 上谕原句语法拆解
+                                </div>
+                                <div class="token-sentence">
+                                    「随<span class="token-key">遣</span><span class="token-actor">步军统领衙门员外观音保</span>、微服前往。密行访查。」
+                                </div>
+                                <p style="font-size:22px;line-height:1.6;color:var(--ink-secondary);">
+                                    同一段上谕密集出现「微服前往」「夏邑、商丘、虞城、永城」四县地名。若仅做表层地名共现抓取，算法会把河南四县直接连入乾隆本人的北返路线，制造出「乾隆微服私访豫东」的虚假空间轨迹。
+                                </p>
+                            </div>
+
+                            <div class="s6-two-cols reveal d3">
+                                <div class="paper-card accent-left">
+                                    <h4>文言施动辨析：皇权委派关系</h4>
+                                    <p>
+                                        动词「遣」标明主语（乾隆）发出指令，宾语「步军统领衙门员外郎观音保」承担后续「微服前往、密行访查」的实际位移。帝王本人的物理坐标停留在徐州至山东韩庄闸运河水路。
+                                    </p>
+                                </div>
+
+                                <div class="paper-card teal-left">
+                                    <h4>数字人文处理：空间与叙事分层</h4>
+                                    <p>
+                                        在地理图层上，我们将轨迹锚定于乾隆亲临的韩庄闸（今山东济宁微山县）；在史事卡片叙事中，完整收录观音保赴豫东四县暗访的经过，兼顾空间真实性与政治全貌。
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="classical-quote reveal d4">
+                                「上渡河、至荆山桥、韩庄闸、阅河工。」——「朕昨至徐州、见该处情形。灾黎实堪悯恻。」
+                                <cite>——《清高宗实录》卷五百三十六 · 乾隆二十二年四月丁卯、戊辰连续记录</cite>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===========================================
+                 SLIDE 7: 人文考据（二）连读上谕看制度运作
+                 =========================================== -->
+            <section class="slide" data-title="连读上谕">
+                <div class="paper-grain"></div>
+                <div class="folio-frame"></div>
+                <div class="folio-ear">卷七 · 河工赈务与政治博弈</div>
+
+                <div class="slide-inner">
+                    <header class="top-bar reveal d1">
+                        <div class="top-kicker">
+                            <span class="diamond-dot"></span>
+                            <span>六、人文学科研究（二） · 多卷上谕时序连读</span>
+                        </div>
+                        <div class="top-folio-meta">
+                            <span>以 1757 年第二次南巡回程徐州阅河为例（点击卡片可切换焦点）</span>
+                            <span class="mono-badge">页 07 / 09</span>
+                        </div>
+                    </header>
+
+                    <div class="slide-heading reveal d1">
+                        <h2>从一条河工坐标，连读出<span class="accent">豫东四县赈灾</span>的政局转折</h2>
+                        <div class="sub-note">将孤立的地理驻留点放回连续十余日的上谕链条，观察清代皇权如何在治河、恤灾与维稳间权衡</div>
+                    </div>
+
+                    <div class="s7-layout">
+                        <div class="s7-scrolls reveal d2">
+                            <div class="silk-frame">
+                                <div class="artwork-box" data-caption="清·徐扬《乾隆南巡图·第四卷：黄淮交流》乾隆亲临堤岸阅视水势（大都会艺术博物馆藏）">
+                                    <img src="qianlong-assets/nanxun-huanghuai-1.jpg" alt="乾隆南巡图第四卷黄淮交流阅河">
+                                </div>
+                                <div class="frame-caption">
+                                    <span><b>图九</b> 徐扬《乾隆南巡图·卷四：黄淮交流》清口阅视水工</span>
+                                    <span class="src-tag">大都会艺术博物馆藏 · 1984.16</span>
+                                </div>
+                            </div>
+
+                            <div class="silk-frame">
+                                <div class="artwork-box" data-caption="清·徐扬《乾隆南巡图·第四卷：黄淮交流》河兵挑土筑坝与柳埽护岸施工细节">
+                                    <img src="qianlong-assets/nanxun-huanghuai-2.jpg" alt="乾隆南巡图第四卷筑堤河工细节">
+                                </div>
+                                <div class="frame-caption">
+                                    <span><b>图十</b> 《乾隆南巡图·卷四》河兵担土筑坝与埽工抢修现场</span>
+                                    <span class="src-tag">清代河工实录图像</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="edict-chain reveal d3" id="edictChain">
+                            <div class="edict-step active-edict">
+                                <div>
+                                    <div class="edict-date">01 · 四月初六（丁卯）</div>
+                                    <h4>亲阅河工，目击流民</h4>
+                                    <p>乾隆北返渡黄河，实地勘察徐州荆山桥疏浚与微山湖韩庄闸泄水，亲眼见到徐州沿途灾民困顿失所。</p>
+                                </div>
+                                <div class="edict-quote">卷 536：「朕昨至徐州、见该处情形。灾黎实堪悯恻」</div>
+                            </div>
+
+                            <div class="edict-step">
+                                <div>
+                                    <div class="edict-date">02 · 四月初七后</div>
+                                    <h4>百姓拦舆，揭破瞒报</h4>
+                                    <p>河南巡抚图勒炳阿此前奏称邻省四县灾轻；夏邑百姓张钦却在御道旁拦驾申诉赈济不周，触发观音保密访。</p>
+                                </div>
+                                <div class="edict-quote">密访范围：夏邑、商丘、虞城、永城四县</div>
+                            </div>
+
+                            <div class="edict-step">
+                                <div>
+                                    <div class="edict-date">03 · 四月己卯至庚辰</div>
+                                    <h4>革职严惩，豁免旧欠</h4>
+                                    <p>观音保查实四县连年积水未消。乾隆震怒，先令将巡抚图勒炳阿及两县知县革职，次日全免四县历年旧欠银谷。</p>
+                                </div>
+                                <div class="edict-quote">卷 537：「历年旧欠钱粮银谷。著一并加恩概予豁免」</div>
+                            </div>
+
+                            <div class="edict-step">
+                                <div>
+                                    <div class="edict-date">04 · 四月辛巳（次日陡转）</div>
+                                    <h4>突发逆案，改令留任</h4>
+                                    <p>夏邑另案突然查获吴三桂伪檄抄本。为稳住地方弹压局势，乾隆撤回革职令，命巡抚与知县留任协同直隶总督办赈。</p>
+                                </div>
+                                <div class="edict-quote">卷 537：「其四邑灾务。仍著方观承、会同图勒炳阿、妥协查办」</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===========================================
+                 SLIDE 8: 人文考据（三）传说辨伪与多语种藏品互证
+                 =========================================== -->
+            <section class="slide" data-title="多元史料互证">
+                <div class="paper-grain"></div>
+                <div class="folio-frame"></div>
+                <div class="folio-ear">卷八 · 辨伪考信与中西互证</div>
+
+                <div class="slide-inner">
+                    <header class="top-bar reveal d1">
+                        <div class="top-kicker">
+                            <span class="diamond-dot"></span>
+                            <span>七、人文学科研究（三） · 多源档案与物质文化互证</span>
+                        </div>
+                        <div class="top-folio-meta">
+                            <span>结合清宫《上谕档》、英国图书馆文书与故宫文物题记</span>
+                            <span class="mono-badge">页 08 / 09</span>
+                        </div>
+                    </header>
+
+                    <div class="slide-heading reveal d1">
+                        <h2>走出单一实录：传说辨伪、<span class="accent">中西礼仪对读</span>与图像证史</h2>
+                        <div class="sub-note">将官方编年实录置于多语种档案与传世文物的交叉火力之下，揭示历史书写的立场与边界</div>
+                    </div>
+
+                    <div class="s8-triptych">
+                        <article class="evidence-col reveal d2">
+                            <div class="evidence-img">
+                                <div class="artwork-box" data-caption="清·郎世宁等绘《万树园赐宴图》（故宫博物院藏 · 避暑山庄万树园御帐礼仪空间）">
+                                    <img src="qianlong-assets/wanshuyuan-banquet.jpg" alt="郎世宁万树园赐宴图">
+                                </div>
+                            </div>
+                            <div class="evidence-body">
+                                <div>
+                                    <div class="evidence-kicker">案例一 · 1765 第四次南巡与清宫档案对读</div>
+                                    <h3>微服夜游传说与时空错位辨伪</h3>
+                                    <p>
+                                        后世通俗小说渲染乾隆深夜换装登岸、继后劝阻遭遣返。核对行程坐标与清宫《上谕档》可见，小说将江宁与杭州的到访先后完全写颠倒；档案确凿可考者为闰二月十八日命福隆安护送继后自杭州先行回京，夜游争执纯属文学附会。
+                                    </p>
+                                </div>
+                                <div class="evidence-src">对读文献：《清高宗实录》· 清宫《上谕档》· 故宫博物院考证论文</div>
+                            </div>
+                        </article>
+
+                        <article class="evidence-col reveal d3">
+                            <div class="evidence-img">
+                                <div class="artwork-box" data-caption="英·随团画师威廉·亚历山大绘《1793 年乾隆驾临热河万树园御帐接见英国使臣马戛尔尼》">
+                                    <img src="qianlong-assets/macartney-1793.jpg" alt="1793年乾隆在万树园接见马戛尔尼水彩画">
+                                </div>
+                            </div>
+                            <div class="evidence-body">
+                                <div>
+                                    <div class="evidence-kicker">案例二 · 1793 热河万树园中西双视角记录</div>
+                                    <h3>马戛尔尼入觐礼节的记载流变</h3>
+                                    <p>
+                                        《实录》卷 1434 记正使马戛尔尼、副使斯当东于万树园大幄次入觐赐宴，御制诗书为「效荩诚」（进献忠诚），礼仪动作记述简略；对读大英图书馆藏使团亲历文书、随团写生画作及清宫后出文献，可清晰追踪双方围绕跪拜礼节的叙事差异与措辞演变。
+                                    </p>
+                                </div>
+                                <div class="evidence-src">对读文献：《实录》卷 1434 · 英国图书馆使团档案 · 威廉·亚历山大画作</div>
+                            </div>
+                        </article>
+
+                        <article class="evidence-col reveal d4">
+                            <div class="evidence-img">
+                                <div class="artwork-box" data-caption="清乾隆时期宫廷藏品《清人画六世班禅洛桑巴丹益西像轴》（故宫博物院藏）">
+                                    <img src="qianlong-assets/sixth-panchen-lama.jpg" alt="清人画六世班禅像轴" style="object-position: center 22%;">
+                                </div>
+                            </div>
+                            <div class="evidence-body">
+                                <div>
+                                    <div class="evidence-kicker">案例三 · 1780 热河七旬万寿文字与实物互证</div>
+                                    <h3>依清旷殿召见与唐卡四体题记</h3>
+                                    <p>
+                                        《实录》卷 1111 记载乾隆四十五年七月在避暑山庄依清旷殿召见六世班禅，赐坐赐茶；故宫藏《六世班禅唐卡》背面留存满、汉、蒙、藏四体文字题记，实证乾隆当日命宫廷画院当场写像留存，实现文本记录与宫廷传世文物的闭环互证。
+                                    </p>
+                                </div>
+                                <div class="evidence-src">对读文献：《清高宗实录》卷 1111 · 故宫博物院《六世班禅唐卡》画背题记</div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===========================================
+                 SLIDE 9: 结束页 · 感谢大家的倾听与线上地址
+                 =========================================== -->
+            <section class="slide" data-title="感谢倾听">
+                <div class="paper-grain"></div>
+                <div class="folio-frame"></div>
+                <div class="folio-ear">卷九 · 致谢与线上访问</div>
+
+                <div class="slide-inner">
+                    <header class="top-bar reveal d1">
+                        <div class="top-kicker">
+                            <span class="diamond-dot"></span>
+                            <span>人生经纬 · 清高宗爱新觉罗·弘历（1711—1799）行踪重构</span>
+                        </div>
+                        <div class="top-folio-meta">
+                            <span>AI 与人文学科融合研究汇报</span>
+                            <span class="mono-badge">页 09 / 09</span>
+                        </div>
+                    </header>
+
+                    <div class="end-layout">
+                        <div class="silk-frame end-scroll-hero reveal d2">
+                            <div class="artwork-box pan-scroll" data-caption="清·徐扬《乾隆南巡图·第四卷》卷尾宋锦装裱留白（大都会艺术博物馆藏）">
+                                <img src="qianlong-assets/nanxun-confluence-end.jpg" alt="乾隆南巡图卷尾宋锦留白">
+                            </div>
+                            <div class="frame-caption">
+                                <span><b>图十一</b> 徐扬《乾隆南巡图·卷四》卷尾水岸与宋锦拖尾留白</span>
+                                <span class="src-tag">大都会艺术博物馆藏 · 1984.16</span>
+                            </div>
+                        </div>
+
+                        <div class="end-thanks-block reveal d3">
+                            <div class="end-title-row">
+                                <div class="cinnabar-seal"><span>敬请</span><span>指正</span></div>
+                                <h1>感谢大家的<span class="accent">倾听</span></h1>
+                            </div>
+                            <p class="end-subtitle">
+                                AI 负责在千卷实录中穷尽线索，人文考据负责为历史叙事划定证据边界。欢迎通过下方线上地址在线体验与交流指正。
+                            </p>
+                        </div>
+
+                        <div class="end-url-grid reveal d4">
+                            <div class="url-card">
+                                <div class="url-card-label">乾隆出巡专题地图</div>
+                                <div class="url-card-desc">精选 20 次南巡、东巡、木兰、五台山与河工行程，附逐条原文与史料辨读</div>
+                                <a class="url-card-link" href="https://life-coordinates.vercel.app/qianlong/" target="_blank" rel="noopener">https://life-coordinates.vercel.app/qianlong/</a>
+                            </div>
+
+                            <div class="url-card teal-card">
+                                <div class="url-card-label">乾隆全量足迹检索</div>
+                                <div class="url-card-desc">完整收录 6,153 条已定位乾隆足迹，支持五大生命阶段筛选与时序动态播放</div>
+                                <a class="url-card-link" href="https://life-coordinates.vercel.app/qianlong/footprints/" target="_blank" rel="noopener">https://life-coordinates.vercel.app/qianlong/footprints/</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- 舞台外底部导航控制条 -->
+    <nav class="deck-controls" aria-label="幻灯片导航">
+        <button class="ctrl-btn" id="prevBtn" title="上一页 (←)">‹</button>
+        <div class="ctrl-dots" id="ctrlDots"></div>
+        <span class="ctrl-counter" id="ctrlCounter">01 / 09</span>
+        <button class="ctrl-btn" id="nextBtn" title="下一页 (→)">›</button>
+    </nav>
+
+    <!-- 全屏高清书画与舆图灯箱 -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="高清图版预览">
+        <img id="lightboxImg" src="" alt="">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <script>
+        /* ===========================================
+           SLIDE PRESENTATION CONTROLLER
+           1920×1080 等比缩放、键盘/滚轮/触控翻页与数字缓升动效
+           =========================================== */
+        class SlidePresentation {
+            constructor() {
+                this.slides = Array.from(document.querySelectorAll('.slide'));
+                this.stage = document.getElementById('deckStage');
+                this.dotsWrap = document.getElementById('ctrlDots');
+                this.counterEl = document.getElementById('ctrlCounter');
+                this.currentSlide = 0;
+                this.wheelLocked = false;
+
+                this.buildDots();
+                this.setupStageScale();
+                this.setupKeyboardNav();
+                this.setupWheelNav();
+                this.setupTouchNav();
+                this.setupInteractiveEdicts();
+                this.setupLightbox();
+
+                const hashMatch = window.location.hash.match(/^#slide-(\d+)$/);
+                const startIdx = hashMatch ? Math.max(0, Math.min(this.slides.length - 1, parseInt(hashMatch[1], 10) - 1)) : 0;
+                this.showSlide(startIdx, true);
+            }
+
+            setupStageScale() {
+                const viewport = document.querySelector('.deck-viewport');
+                const scale = () => {
+                    const vw = viewport.clientWidth || document.documentElement.clientWidth || window.innerWidth;
+                    const vh = viewport.clientHeight || document.documentElement.clientHeight || window.innerHeight;
+                    const factor = Math.min(vw / 1920, vh / 1080);
+                    const x = (vw - 1920 * factor) / 2;
+                    const y = (vh - 1080 * factor) / 2;
+                    this.stage.style.transform = `translate(${x}px, ${y}px) scale(${factor})`;
+                };
+                scale();
+                window.addEventListener('resize', scale);
+            }
+
+            buildDots() {
+                this.slides.forEach((slide, idx) => {
+                    const btn = document.createElement('button');
+                    btn.className = 'ctrl-dot';
+                    btn.title = `第 ${idx + 1} 页：${slide.dataset.title || ''}`;
+                    btn.setAttribute('aria-label', btn.title);
+                    btn.addEventListener('click', () => this.showSlide(idx));
+                    this.dotsWrap.appendChild(btn);
+                });
+                document.getElementById('prevBtn').addEventListener('click', () => this.prev());
+                document.getElementById('nextBtn').addEventListener('click', () => this.next());
+            }
+
+            setupKeyboardNav() {
+                document.addEventListener('keydown', (e) => {
+                    if (e.target.getAttribute('contenteditable') === 'true') return;
+                    const lightbox = document.getElementById('lightbox');
+                    if (lightbox.classList.contains('open')) {
+                        if (e.key === 'Escape' || e.key === ' ') {
+                            e.preventDefault();
+                            lightbox.classList.remove('open');
+                        }
+                        return;
+                    }
+
+                    if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(e.key)) {
+                        e.preventDefault();
+                        this.next();
+                    } else if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) {
+                        e.preventDefault();
+                        this.prev();
+                    } else if (e.key === 'Home') {
+                        e.preventDefault();
+                        this.showSlide(0);
+                    } else if (e.key === 'End') {
+                        e.preventDefault();
+                        this.showSlide(this.slides.length - 1);
+                    }
+                });
+            }
+
+            setupWheelNav() {
+                window.addEventListener('wheel', (e) => {
+                    if (document.body.classList.contains('editing-active')) return;
+                    if (document.getElementById('lightbox').classList.contains('open')) return;
+                    if (Math.abs(e.deltaY) < 28 || this.wheelLocked) return;
+                    this.wheelLocked = true;
+                    if (e.deltaY > 0) this.next();
+                    else this.prev();
+                    setTimeout(() => { this.wheelLocked = false; }, 650);
+                }, { passive: true });
+            }
+
+            setupTouchNav() {
+                let startX = 0;
+                let startY = 0;
+                window.addEventListener('touchstart', (e) => {
+                    startX = e.touches[0].clientX;
+                    startY = e.touches[0].clientY;
+                }, { passive: true });
+
+                window.addEventListener('touchend', (e) => {
+                    if (document.body.classList.contains('editing-active')) return;
+                    const dx = e.changedTouches[0].clientX - startX;
+                    const dy = e.changedTouches[0].clientY - startY;
+                    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) {
+                        if (dx < 0) this.next();
+                        else this.prev();
+                    }
+                }, { passive: true });
+            }
+
+            setupInteractiveEdicts() {
+                const steps = document.querySelectorAll('#edictChain .edict-step');
+                steps.forEach((step) => {
+                    step.addEventListener('click', () => {
+                        steps.forEach((s) => s.classList.remove('active-edict'));
+                        step.classList.add('active-edict');
+                    });
+                });
+            }
+
+            setupLightbox() {
+                const lightbox = document.getElementById('lightbox');
+                const lbImg = document.getElementById('lightboxImg');
+                const lbCap = document.getElementById('lightboxCaption');
+
+                document.querySelectorAll('.artwork-box').forEach((box) => {
+                    box.addEventListener('click', () => {
+                        if (document.body.classList.contains('editing-active')) return;
+                        const img = box.querySelector('img');
+                        if (!img) return;
+                        lbImg.src = img.src;
+                        lbImg.alt = img.alt;
+                        lbCap.textContent = box.dataset.caption || img.alt;
+                        lightbox.classList.add('open');
+                    });
+                });
+
+                lightbox.addEventListener('click', () => {
+                    lightbox.classList.remove('open');
+                });
+            }
+
+            animateCounters(slideEl) {
+                if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+                slideEl.querySelectorAll('[data-count]').forEach((el) => {
+                    const target = parseInt(el.dataset.count, 10);
+                    if (Number.isNaN(target)) return;
+                    const duration = 900;
+                    const start = performance.now();
+                    const tick = (now) => {
+                        const progress = Math.min(1, (now - start) / duration);
+                        const eased = 1 - Math.pow(1 - progress, 3);
+                        const val = Math.round(target * eased);
+                        el.textContent = val.toLocaleString('en-US');
+                        if (progress < 1) requestAnimationFrame(tick);
+                    };
+                    requestAnimationFrame(tick);
+                });
+            }
+
+            next() {
+                if (this.currentSlide < this.slides.length - 1) {
+                    this.showSlide(this.currentSlide + 1);
+                }
+            }
+
+            prev() {
+                if (this.currentSlide > 0) {
+                    this.showSlide(this.currentSlide - 1);
+                }
+            }
+
+            showSlide(index) {
+                this.currentSlide = Math.max(0, Math.min(index, this.slides.length - 1));
+                this.slides.forEach((slide, i) => {
+                    const active = i === this.currentSlide;
+                    slide.classList.toggle('active', active);
+                    slide.classList.toggle('visible', active);
+                });
+                Array.from(this.dotsWrap.children).forEach((dot, i) => {
+                    dot.classList.toggle('active', i === this.currentSlide);
+                });
+                const pageStr = String(this.currentSlide + 1).padStart(2, '0');
+                const totalStr = String(this.slides.length).padStart(2, '0');
+                this.counterEl.textContent = `${pageStr} / ${totalStr}`;
+                history.replaceState(null, '', `#slide-${this.currentSlide + 1}`);
+                this.animateCounters(this.slides[this.currentSlide]);
+            }
+        }
+
+        /* ===========================================
+           INLINE TEXT EDITOR
+           支持左上角悬停唤出、E 键开启编辑、localStorage 自动保存与 Ctrl/Cmd+S 导出
+           =========================================== */
+        class InlineSlideEditor {
+            constructor() {
+                this.isActive = false;
+                this.storageKey = 'qianlong-humanities-slides-v1';
+                this.editableSelector = 'h1, h2, h3, h4, p, .classical-quote, .step-meta, .frame-caption span:first-child, .s10-coda-quote';
+                this.targets = Array.from(document.querySelectorAll('.slide ' + this.editableSelector));
+                this.targets.forEach((el, idx) => {
+                    el.dataset.editId = `ed-${idx}`;
+                    el.dataset.editable = 'true';
+                });
+                this.restoreEdits();
+                this.bindControls();
+            }
+
+            toggleEditMode() {
+                this.isActive = !this.isActive;
+                document.body.classList.toggle('editing-active', this.isActive);
+                const btn = document.getElementById('editToggle');
+                const label = document.getElementById('editLabel');
+                btn.classList.toggle('active', this.isActive);
+                if (this.isActive) btn.classList.add('show');
+                label.textContent = this.isActive ? '退出编辑 (Ctrl+S 保存文件)' : '编辑文字 (E)';
+
+                this.targets.forEach((el) => {
+                    el.setAttribute('contenteditable', this.isActive ? 'true' : 'false');
+                });
+            }
+
+            restoreEdits() {
+                try {
+                    const saved = JSON.parse(localStorage.getItem(this.storageKey) || '{}');
+                    this.targets.forEach((el) => {
+                        const key = el.dataset.editId;
+                        if (saved[key] !== undefined) {
+                            el.innerHTML = saved[key];
+                        }
+                        el.addEventListener('input', () => this.persistEdit(key, el.innerHTML));
+                    });
+                } catch (_) {}
+            }
+
+            persistEdit(key, html) {
+                try {
+                    const saved = JSON.parse(localStorage.getItem(this.storageKey) || '{}');
+                    saved[key] = html;
+                    localStorage.setItem(this.storageKey, JSON.stringify(saved));
+                } catch (_) {}
+            }
+
+            exportHTML() {
+                const wasActive = this.isActive;
+                if (wasActive) this.toggleEditMode();
+                const clone = document.documentElement.cloneNode(true);
+                clone.querySelectorAll('[contenteditable]').forEach((el) => el.removeAttribute('contenteditable'));
+                const blob = new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
+                const a = document.createElement('a');
+                a.href = URL.createObjectURL(blob);
+                a.download = '乾隆行踪｜AI与人文研究汇报.html';
+                a.click();
+                URL.revokeObjectURL(a.href);
+                if (wasActive) this.toggleEditMode();
+            }
+
+            bindControls() {
+                const hotzone = document.getElementById('editHotzone');
+                const editToggle = document.getElementById('editToggle');
+                let hideTimeout = null;
+
+                editToggle.addEventListener('click', () => this.toggleEditMode());
+                hotzone.addEventListener('click', () => this.toggleEditMode());
+
+                hotzone.addEventListener('mouseenter', () => {
+                    clearTimeout(hideTimeout);
+                    editToggle.classList.add('show');
+                });
+                hotzone.addEventListener('mouseleave', () => {
+                    hideTimeout = setTimeout(() => {
+                        if (!this.isActive) editToggle.classList.remove('show');
+                    }, 400);
+                });
+                editToggle.addEventListener('mouseenter', () => {
+                    clearTimeout(hideTimeout);
+                });
+                editToggle.addEventListener('mouseleave', () => {
+                    hideTimeout = setTimeout(() => {
+                        if (!this.isActive) editToggle.classList.remove('show');
+                    }, 400);
+                });
+
+                document.addEventListener('keydown', (e) => {
+                    if ((e.key === 'e' || e.key === 'E') && e.target.getAttribute('contenteditable') !== 'true') {
+                        e.preventDefault();
+                        this.toggleEditMode();
+                    }
+                    if ((e.ctrlKey || e.metaKey) && (e.key === 's' || e.key === 'S')) {
+                        e.preventDefault();
+                        this.exportHTML();
+                    }
+                });
+            }
+        }
+
+        const deck = new SlidePresentation();
+        const editor = new InlineSlideEditor();
+    </script>
+</body>
+</html>

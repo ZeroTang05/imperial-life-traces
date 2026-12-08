@@ -1,0 +1,11 @@
+beautifulsoup4
+cn2an
+eviltransform
+lxml
+mwparserfromhell
+openai
+opencc-python-reimplemented
+pydantic
+pymupdf
+requests
+lunar_python

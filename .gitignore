@@ -1,16 +1,29 @@
 .env
 .env.*
+!.env.example
 .DS_Store
 .wrangler/
 node_modules/
+__pycache__/
+*.py[cod]
+*.part
 
-# 本地史料与处理目录。
-/qianlong/
-/wanli/*
-!/wanli/site/
-/wanli/site/build-local.mjs
-/wanli/site/examples/
+# 本地原始史料与大模型批次缓存（由脚本在本地生成，不纳入版本库）
+/qianlong/史料/
+/qianlong/MiniMax结果/
+/qianlong/地理核对结果/
+/qianlong/日期复校结果/
+/qianlong/范围核对结果/
+/qianlong/qianlong.json
+/qianlong/跨城行程.json
+/qianlong/史料覆盖.json
 
-# 构建产物包含本地地图配置。
-/wanli/site/dist/
-/wanli/site/dist-sample/
+/wanli/史料/
+/wanli/MiniMax结果/
+/wanli/wanli.json
+/wanli/万历足迹.json
+/wanli/跨城行程.json
+
+# 构建产物包含本地地图配置
+/site/dist/
+/site/dist-sample/

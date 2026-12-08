@@ -1,0 +1,20 @@
+{
+  "name": "imperial-life-traces",
+  "version": "0.2.0",
+  "description": "人生经纬 · 明万历与清乾隆帝王足迹数字人文地图渲染器与构建工具",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZeroTang05/imperial-life-traces.git"
+  },
+  "homepage": "https://life-coordinates.vercel.app/",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "build:local": "node build-local.mjs",
+    "build:sample": "node build-local.mjs --sample"
+  }
+}

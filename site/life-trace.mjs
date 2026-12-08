@@ -263,7 +263,7 @@ function renderHtml(data) {
   <main class="shell" data-theme="light"${featured ? ' data-journeys' : ''}>
     <section class="map-stage" data-map-theme="light" aria-label="${escapeHtml(data.person.name)}足迹地图">
       <header>
-        <div>${profile ? '<nav class="person-nav" aria-label="人物切换"><a href="/">人生经纬</a><a href="/wanli/"' + (profile === 'wanli' ? ' aria-current="page"' : '') + '>万历</a><a href="/qianlong/"' + (profile === 'qianlong' ? ' aria-current="page"' : '') + '>乾隆</a></nav>' : '<div class="eyebrow">LifeTrace · 人生经纬</div>'}<h1 class="title">${escapeHtml(data.person.title || data.person.name)}</h1><p class="subtitle">${escapeHtml(data.person.name)} ${escapeHtml(data.person.courtesyName ? '· 字' + data.person.courtesyName : '')} ${escapeHtml(data.person.years || '')}</p></div>
+        <div>${profile ? '<nav class="person-nav" aria-label="人物切换"><a href="/home/">人生经纬</a><a href="/qianlong/"' + (profile === 'qianlong' ? ' aria-current="page"' : '') + '>乾隆</a><a href="/wanli/"' + (profile === 'wanli' ? ' aria-current="page"' : '') + '>万历</a></nav>' : '<div class="eyebrow">LifeTrace · 人生经纬</div>'}<h1 class="title">${escapeHtml(data.person.title || data.person.name)}</h1><p class="subtitle">${escapeHtml(data.person.name)} ${escapeHtml(data.person.courtesyName ? '· 字' + data.person.courtesyName : '')} ${escapeHtml(data.person.years || '')}</p></div>
         <div class="map-tools"><div class="amap-badge" id="amapBadge">正在连接高德地图 · ${escapeHtml(data.coordinateSystem || 'GCJ-02')}</div><div class="theme-switch" role="group" aria-label="地图颜色"><button type="button" class="theme-button" data-map-theme-option="dark" aria-pressed="false">暗色</button><button type="button" class="theme-button active" data-map-theme-option="light" aria-pressed="true">白色</button></div></div>
       </header>
       <div id="amapMap" role="application" aria-label="真实高德地图上的人生足迹"></div>
@@ -281,7 +281,7 @@ function renderHtml(data) {
           + (profile === 'qianlong' ? ' · <a href="/qianlong/">查看乾隆出巡</a>' : '')
           + '</p><div class="filters" aria-label="按阶段筛选">' + filters + '</div>' + tripFilter}</div>
       <div class="timeline">${renderPortraitGallery(data.person, data.events)}${featured ? '<section class="journey-intro" id="journeyIntro" aria-label="行程导读">' + renderJourney(featured) + '</section>' : ''}<div class="timeline-heading"><span>${featured ? '沿途史事' : '足迹时间线'}</span><b id="visibleCount" aria-live="polite">${initialEvents.length} 条${featured ? '史事' : '记录'}</b></div><div id="timelineCards">${initialEvents.slice(0, pageSize).map(renderCard).join('')}</div><button class="load-more" id="loadMore" type="button"${initialEvents.length <= pageSize ? ' hidden' : ''}>显示更多足迹</button>${unmappedList}</div>
-      <div class="footnote"><a href="https://github.com/ZeroTang05/imperial-life-traces" rel="noreferrer">开源项目</a> · <a href="/LICENSE">MIT 许可证</a></div>
+      <div class="footnote"><a href="https://github.com/ZeroTang05/imperial-life-traces" rel="noreferrer">开源项目</a> · <a href="/slides/">研究汇报幻灯片</a> · <a href="/LICENSE">MIT 许可证</a></div>
     </aside>
   </main>
   <script src="/lifetrace-amap-config.js"></script>

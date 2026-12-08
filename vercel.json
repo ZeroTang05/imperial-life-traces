@@ -2,8 +2,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "true",
-  "buildCommand": "npm --prefix wanli/site run build",
-  "outputDirectory": "wanli/site/dist",
+  "buildCommand": "npm --prefix site run build",
+  "outputDirectory": "site/dist",
   "cleanUrls": true,
   "trailingSlash": true,
   "headers": [

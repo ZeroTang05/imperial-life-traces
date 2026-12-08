@@ -1,7 +1,0 @@
-{
-  "name": "imperial-life-traces",
-  "private": true,
-  "scripts": {
-    "build": "node build.mjs"
-  }
-}

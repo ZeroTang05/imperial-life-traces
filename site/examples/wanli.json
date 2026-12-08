@@ -1,0 +1,131 @@
+{
+  "dataset": {
+    "person": {
+      "name": "朱翊钧",
+      "years": "1563—1620",
+      "title": "万历皇帝足迹",
+      "summary": "本地构建样例展示三条有出处的足迹。连线表示已选记录的先后顺序。",
+      "status": "样例"
+    },
+    "coordinateSystem": "GCJ-02",
+    "coordinateProvider": "Wikidata（WGS-84 转 GCJ-02）",
+    "events": [
+      {
+        "id": "卷批-002-0010",
+        "year": "1572 · 隆庆六年七月甲申朔",
+        "place": "太庙",
+        "title": "初享太庙",
+        "description": "朱翊钧亲行初享太庙礼；遇雷雨，待雨止后成礼还宫。\n《实录》原文：隆庆六年七月甲申朔初享  太庙  上驾及门雷雨大作湏雨止成礼乃还宫。地点定位：建筑群。",
+        "phase": "京城礼仪",
+        "confidence": "confirmed",
+        "precisionLevel": "site",
+        "modernPlace": "北京太庙",
+        "coordinates": [
+          116.399854,
+          39.911402
+        ],
+        "sources": [
+          {
+            "label": "《明神宗实录》卷三　隆慶六年七月（卷起页 p.65）",
+            "url": "https://www.shidianguji.com/zh/book/LS0026/chapter/1k6q5axwpmryy"
+          },
+          {
+            "label": "今地坐标 · Wikidata Q1347866",
+            "url": "https://www.wikidata.org/wiki/Q1347866"
+          }
+        ]
+      },
+      {
+        "id": "重点卷-0001",
+        "year": "1580 · 万历八年三月辛亥",
+        "place": "京师",
+        "title": "奉两宫皇太后率后妃发京",
+        "description": "《明神宗实录》记载朱翊钧奉两宫皇太后、率后妃从京师启程。地图使用北京市示意点。",
+        "phase": "第一次谒陵",
+        "confidence": "inferred",
+        "precisionLevel": "city",
+        "modernPlace": "北京市（城市示意点）",
+        "coordinates": [
+          116.413768,
+          39.905433
+        ],
+        "sources": [
+          {
+            "label": "《明神宗实录》卷九十七　萬曆八年三月（卷起页 p.1941）",
+            "url": "https://www.shidianguji.com/zh/book/LS0026/chapter/1k6q5codmq3uy"
+          },
+          {
+            "label": "今地坐标 · Wikidata Q956",
+            "url": "https://www.wikidata.org/wiki/Q956"
+          }
+        ]
+      },
+      {
+        "id": "重点卷-0005",
+        "year": "1580 · 万历八年三月癸丑",
+        "place": "长陵",
+        "title": "亲祭长陵",
+        "description": "奉两宫皇太后率后妃亲诣长陵行春祭礼。\n《实录》原文：上奉兩宮皇太后率后妃詣長陵、永陵、昭陵，行春祭禮。地点定位：陵址。",
+        "phase": "第一次谒陵",
+        "confidence": "confirmed",
+        "precisionLevel": "site",
+        "modernPlace": "明长陵",
+        "coordinates": [
+          116.249138,
+          40.302367
+        ],
+        "sources": [
+          {
+            "label": "《明神宗实录》卷九十七　萬曆八年三月（卷起页 p.1941）",
+            "url": "https://www.shidianguji.com/zh/book/LS0026/chapter/1k6q5codmq3uy"
+          },
+          {
+            "label": "今地坐标 · Wikidata Q11088234",
+            "url": "https://www.wikidata.org/wiki/Q11088234"
+          }
+        ]
+      }
+    ]
+  },
+  "itinerary": {
+    "subject": "明神宗朱翊钧",
+    "routes": [
+      {
+        "name": "第一次谒陵（节选）",
+        "year": 1580,
+        "from": "京师",
+        "destination": null,
+        "modernCities": [
+          "北京市"
+        ],
+        "stops": [
+          {
+            "id": "重点卷-0001",
+            "date": "万历八年三月辛亥",
+            "place": "京师",
+            "title": "奉两宫皇太后率后妃发京",
+            "kind": "出发",
+            "location": null,
+            "source": {
+              "label": "《明神宗实录》卷九十七　萬曆八年三月（卷起页 p.1941）",
+              "url": "https://www.shidianguji.com/zh/book/LS0026/chapter/1k6q5codmq3uy"
+            }
+          },
+          {
+            "id": "重点卷-0005",
+            "date": "万历八年三月癸丑",
+            "place": "长陵",
+            "title": "亲祭长陵",
+            "kind": "亲祭",
+            "location": null,
+            "source": {
+              "label": "《明神宗实录》卷九十七　萬曆八年三月（卷起页 p.1941）",
+              "url": "https://www.shidianguji.com/zh/book/LS0026/chapter/1k6q5codmq3uy"
+            }
+          }
+        ]
+      }
+    ],
+    "retrospective": []
+  }
+}

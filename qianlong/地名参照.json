@@ -1,0 +1,20 @@
+[
+  {
+    "names": ["赵北口行宫", "趙北口行宮", "赵北口", "趙北口"],
+    "canonical": "赵北口行宫",
+    "province": "河北省",
+    "city": "保定市",
+    "county": "安新县",
+    "site": null,
+    "sources": [{"label": "中国雄安官网 · 安新县赵北口镇及清代行宫", "url": "https://www.xiongan.gov.cn/2020-10/16/c_1210844322.htm"}]
+  },
+  {
+    "names": ["雍亲王府", "雍親王府", "雍和宫", "雍和宮"],
+    "canonical": "雍亲王府旧址",
+    "province": "北京市",
+    "city": "北京市",
+    "county": "东城区",
+    "site": "雍和宫",
+    "sources": [{"label": "北京市民族宗教事务委员会 · 雍亲王府旧址", "url": "https://mzzjw.beijing.gov.cn/zwgk/mzdt/202212/t20221210_2877439.html"}]
+  }
+]
